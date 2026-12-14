@@ -1,0 +1,7 @@
+# Local source footage and regenerated files
+/vid_2019-10-09_17-04-17.mp4
+/input/
+/rebuilt/
+.venv/
+__pycache__/
+*.py[cod]

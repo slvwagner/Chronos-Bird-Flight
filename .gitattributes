@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mp4 binary
+*.png binary
+# Preserve the exact study exports recorded in SHA256SUMS.txt
+*.csv -text
+/*.html -text
+/Flight-notes.md -text
