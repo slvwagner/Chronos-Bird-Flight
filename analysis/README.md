@@ -10,7 +10,13 @@ Run this command from the repository root with Python 3.11 or later.
 python analysis/verify.py
 ```
 
-The check verifies all 17 original files against their SHA-256 digests, checks frame alignment, and recalculates the mean wingbeat frequency for both capture rates. The checksums cover the preserved collection. Regenerated videos can differ in metadata or encoding even when their decoded pixels agree.
+The check verifies the 17 preserved study files, both updated pages and the viewer ZIP against their SHA-256 digests, checks frame alignment, and recalculates the mean wingbeat frequency for both capture rates. The checksums cover the preserved collection. Regenerated videos can differ in metadata or encoding even when their decoded pixels agree.
+
+## Rebuild just the combined viewer
+
+Run `python analysis/report.py` from the repository root with Python 3.11 or newer and FFmpeg on PATH. This regenerates `Wing-motion.html` and `Flight-viewer.zip` from the published files. It reuses the v2 wing traces, the original trajectory and tail tables, and three exported MP4s. The camera recording and Python packages are unnecessary for this step.
+
+The three panels are tiled into one 60 fps stream. The report reads the stabilized crop, annotated tail close-up and full camera view from the same decoded frame. Projected lengths share a 228-pixel reference. Position offsets are measured from (640, 512), positive right and up. The CSV retains raw image coordinates, with Y increasing downward. Height, tilt, wing and body measurements have independent visibility flags.
 
 ## Rebuild from the camera recording
 
@@ -31,7 +37,7 @@ The output directory must be new to prevent overwriting existing studies. Interm
 
 1. `extract.py` decodes the original luma plane. Each frame gets a brightness threshold relative to the sky. `detect.py` and `track.py` locate the bill and tail, and `results.py` estimates the body position and wing peaks.
 2. `export.py` writes the trajectory and cycle measurements. `tailraw.py` extracts the original pixels around the tail. `tailmeasure.py` and `flighttail.py` fit the local tail axis and withhold uncertain angles.
-3. `render.py` produces a translation-stabilized crop. `scalemetrics.py` derives the pixel reference from the first two clear cycles. `buildmetrics.py` combines the video preview, measurement data and HTML and JavaScript templates into a standalone interactive plot.
-4. `panel.py`, `motionvideo.py`, `tailplate.py` and `tailfilm.py` render the three illustrated studies. The driver also creates both natural-speed clips and copies the library and notes into the new collection.
+3. `render.py` produces a translation-stabilized crop. `scalemetrics.py` derives the pixel reference from the first two clear cycles. The calibrated wing data feed the final report.
+4. `panel.py`, `motionvideo.py`, `tailplate.py` and `tailfilm.py` render the three illustrated studies. After rendering, `buildmetrics.py` and `report.py` combine the panels and data into the viewer. The driver also creates both natural-speed clips and copies the library and notes into the new collection.
 
 Frame indices start at zero. Time in the stored video is frame index divided by 60. Elapsed time in flight is frame index divided by the assumed recording rate.

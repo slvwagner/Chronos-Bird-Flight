@@ -1,38 +1,67 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wing motion · Chronos 1.4</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bird flight · Wing, tail &amp; center motion</title>
 <style>
-:root{--ink:#102532;--b:#172f40;--line:#345062;--muted:#b8cdd8;--light:#f4f9fb;--mint:#77e8cf;--blue:#99cdff;--orange:#f7c879;color-scheme:dark}
+:root{color-scheme:dark;--ink:#0b1b26;--well:#132b3a;--rule:#304b5c;--dim:#b5cad6;--white:#f3f8fa;--mint:#77e8cf;--blue:#99cdff;--gold:#ffcd81;--lilac:#cebcff;--side:33%}
 *{box-sizing:border-box}
-body{margin:0;background:#0b1b26;color:var(--light);font:15px/1.45 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
-main{max-width:1392px;margin:0 auto;padding:28px 4% 50px}h1,h2,p{margin:0}h1{font-size:clamp(29px,3.3vw,46px);letter-spacing:-1.2px;font-weight:650}h2{font-size:19px;font-weight:600}
-small,p,.legend,summary,label,.sub{color:var(--muted)}small,.legend,.sub{font-size:13px}
-header,.settings,.legend,.between,.controls{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
-header,.between{justify-content:space-between}.cap{font-size:12px;font-weight:650;letter-spacing:1.6px;color:var(--mint)}
-.settings{align-items:end;gap:12px}label{font-size:13px}input,select,button{background:var(--b);color:var(--light);border:1px solid #436072;padding:7px 10px;font:inherit;border-radius:6px;min-height:36px}
-input[type=number],select{display:block;font-size:15px;margin-top:4px}input[type=number]{width:94px}
-button,select,input[type=range],summary{cursor:pointer}button:hover,select:hover,button.active{border-color:var(--mint);color:var(--mint)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0;gap:14px;border-block:1px solid var(--line);padding:15px 0 18px}
-.stats b{display:block;font-size:clamp(22px,2.1vw,31px);font-weight:600;letter-spacing:-.45px}
-.stats b i{font-size:17px;font-style:normal;font-weight:400}.stats div:nth-child(n+3) b,.mint,a{color:var(--mint)}.blue{color:var(--blue)}.orange{color:var(--orange)}
-.grid{display:grid;grid-template-columns:minmax(240px,32%) 1fr;gap:26px}video{display:block;width:100%;background:var(--ink);aspect-ratio:512/432;border-radius:6px;object-fit:contain}
-.video{position:relative}#stamp{position:absolute;top:10px;left:10px;background:#091a26cf;border-radius:4px;padding:4px 9px;color:white;pointer-events:none;font-size:13px}
-#status{font-size:13px;margin-top:8px;line-height:1.5;min-height:2em}
-.legend{gap:12px}canvas{display:block;width:100%;height:248px;cursor:crosshair;touch-action:none}#velocity{height:111px}
-#cursor{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 0;font-size:14px}
-.controls{border-block:1px solid var(--line);padding:14px 0;gap:7px;margin:17px 0 25px}
-input[type=range]{flex:1;min-width:120px;accent-color:var(--mint);height:28px;padding:0;border:none;margin:0 8px}
-#play{min-width:84px;font-weight:650;background:var(--mint);color:var(--ink)}#clock{font-family:Consolas,monospace;font-size:14px}
-.group{display:flex;gap:7px}.group button{font-size:13px;min-height:29px;padding:3px 10px}
-.table{overflow-x:auto}table{margin:14px 0 0;width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}
-td,th{padding:9px 12px;border-bottom:1px solid var(--line)}th{font-weight:500;font-size:13px;color:var(--muted);background:var(--ink)}
-td:first-child,th:first-child{text-align:left}tr.current{background:#183a46}td button{min-height:26px;padding:2px 10px;font-size:14px}
-#note{margin-top:15px;max-width:96ch;color:var(--muted)}details{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
-details p{margin-top:10px;max-width:105ch;font-size:14px}summary{font-weight:600}#scale{color:var(--mint)}a{text-underline-offset:3px}
-@media(max-width:860px){.grid{display:flex;flex-direction:column;gap:12px}.video{max-width:400px;margin:auto}#status{text-align:center}.stats{grid-template-columns:repeat(2,1fr)}main{padding:17px 4%}canvas{height:216px}.between{gap:6px}.controls{margin-top:8px}#clock{width:100%;text-align:center}label{font-size:12px}.settings{gap:8px}.settings input,.settings select{font-size:14px;padding:5px 7px}#species{max-width:170px}}
+body{background:var(--ink);margin:0;font:15px/1.45 "Segoe UI",system-ui,sans-serif;color:var(--white);font-variant-numeric:tabular-nums}
+main{max-width:1440px;margin:auto;padding:23px 4% 56px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(29px,3.1vw,43px);font-weight:650;letter-spacing:-1.4px}h2{font-size:18px;font-weight:600}
+header,.row,.controls,.settings,figcaption,.legend,.chips{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,.row,figcaption{justify-content:space-between}.settings{align-items:flex-end}
+.kicker{font-size:12px;letter-spacing:1.65px;font-weight:650;color:var(--mint)}
+label,small,.dim,.legend,figcaption{font-size:13px;color:var(--dim)}
+input,select,button{font:inherit;font-size:14px;background:var(--well);padding:7px 10px;border:1px solid #405d70;border-radius:6px;color:var(--white);min-height:36px}
+select,input[type=number]{display:block;margin-top:4px}input[type=number]{width:96px}
+button,select,input[type=range],summary{cursor:pointer}
+button:hover,button[aria-pressed=true]{border-color:var(--mint);color:var(--mint);background:#19383e}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+a,.mint{color:var(--mint)}a{text-underline-offset:3px}.blue{color:var(--blue)}.gold{color:var(--gold)}.lilac{color:var(--lilac)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:13px 0 15px;margin-top:18px;border-top:1px solid var(--rule)}
+.stats b{display:block;font-size:clamp(21px,2vw,29px);letter-spacing:-.4px;font-weight:600}.stats b i{font-size:16px;font-weight:400;font-style:normal}
+.controls{position:sticky;top:0;z-index:4;border-block:1px solid var(--rule);padding:11px 0;background:var(--ink);gap:7px}
+#play{background:var(--mint);color:#0d2632;min-width:73px;font-weight:650}
+#seek{accent-color:var(--mint);flex:1;min-width:120px;margin:0 7px;padding:0}
+#stamp{font:14px Consolas,monospace;min-width:190px}#clock{min-width:110px}
+#units{display:flex;gap:4px;margin-left:12px}#units button{min-height:32px}
+.block{display:grid;grid-template-columns:minmax(0,var(--side)) minmax(0,1fr);gap:28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--rule)}
+.footage{display:block;width:100%;height:auto;background:#122c39;border-radius:6px}
+figcaption{margin-top:7px;gap:3px}figcaption strong{font-weight:600;color:var(--white)}
+canvas.plot{display:block;width:100%;height:170px;cursor:crosshair;touch-action:none}
+#velocity{height:108px}#heightPlot,#tiltPlot{height:99px}#centerPlot{height:212px}
+.row{gap:6px;margin-bottom:4px}.legend{gap:14px}output{font-size:15px;font-weight:600}
+.chips{gap:7px;margin-top:10px}.chips button,.small{font-size:13px;min-height:28px;padding:4px 8px}
+p{color:var(--dim);margin-top:9px;font-size:14px}.info{color:var(--white)}
+#tailSummary{margin:8px 0 0}.labels{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin:4px 0 7px}
+.labels span{font-size:13px}.data{padding-top:22px}
+.table{overflow-x:auto}table{width:100%;margin-top:10px;border-collapse:collapse;font-size:14px;text-align:right;white-space:nowrap}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule)}th{background:#122938;color:var(--dim);font-size:13px;font-weight:500}
+td:first-child,th:first-child{text-align:left}td button{padding:2px 9px;min-height:24px}tr.current{background:#183c47}
+details{margin-top:22px;border-top:1px solid var(--rule);padding-top:14px}summary{font-weight:600}details p{max-width:110ch}
+video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
+#problem{color:var(--gold)}
+@media(max-width:1100px){:root{--side:35%}header{gap:10px}.legend{gap:8px}.block{gap:20px}#stamp{min-width:0}}
+@media(max-width:870px){
+ main{padding:15px 4% 40px}.block{grid-template-columns:minmax(0,1fr);gap:16px}.stats{grid-template-columns:1fr 1fr;gap:9px}.stats b i{font-size:13px}
+ .controls{gap:5px;padding:8px 0}.controls{display:grid;grid-template-columns:auto auto auto minmax(0,1fr) auto auto}
+ #seek{grid-column:4/-1;width:100%;min-width:0;margin:0}
+ #stamp{grid-column:1/5;font-size:12px;white-space:nowrap}
+ #units{grid-column:6;grid-row:2}
+ #clock{grid-column:5;grid-row:2}#clock{font-size:12px;min-width:0}
+ #units{margin-left:auto}#units button{font-size:12px;padding:4px 7px;min-height:28px}
+ .controls button{padding:5px 8px;min-height:32px}#play{min-width:58px}
+ .settings{gap:8px}select,input[type=number]{font-size:13px;padding:6px}input[type=number]{width:77px}
+ figure{width:100%;max-width:490px;margin:auto}h2{font-size:17px}#centerPlot{height:170px}
+ .row{gap:4px}.legend{font-size:12px}.kicker{font-size:11px}#stamp{font-size:11px}#units button{font-size:12px;padding:3px 6px}.chips{gap:6px}.labels{gap:5px}
+}
+@media(max-width:520px){#clock{display:none}#species{width:150px}select,input[type=number]{padding:4px}label{font-size:12px}.stats small{font-size:12px}.stats b{font-size:19px}.chips button{font-size:12px}}
 </style></head>
 <body><main>
-<header><div><div class="cap">CHRONOS 1.4 &nbsp; / &nbsp; 2,559 FRAMES</div><h1>Wing motion</h1></div>
+<header>
+<div><div class="kicker">CHRONOS 1.4 &nbsp; / &nbsp; 2,559 FRAMES &nbsp; / &nbsp; 04</div><h1>Wing, tail &amp; body motion</h1></div>
 <div class="settings">
 <label>Size reference<select id="species"><option value="crow">Rabenkrähe · 44–51 cm</option><option value="rook">Saatkrähe · 41–49 cm</option><option value="own">Custom length</option></select></label>
 <label>Length (cm)<input id="length" type="number" min="1" max="200" step="0.5" value="47.5"></label>
@@ -41,33 +70,63 @@ details p{margin-top:10px;max-width:105ch;font-size:14px}summary{font-weight:600
 <section class="stats">
 <div><small>Mean frequency · six cycles</small><b id="frequency"></b></div>
 <div><small>Down / up time · first two</small><b id="timing"></b></div>
-<div><small>Est. downward sweep · first two</small><b id="distance"></b></div>
-<div><small>Est. down / up speed · first two</small><b id="speed"></b></div>
+<div><small>Downward sweep · first two</small><b class="mint" id="distance"></b></div>
+<div><small>Down / up speed · first two</small><b class="mint" id="speed"></b></div>
 </section>
-<div class="grid">
-<div><div class="video"><video muted playsinline preload="auto" id="vid" src="data:video/mp4;base64,@@MOVIE@@"></video><span id="stamp"></span></div>
-<div class="sub" id="status"></div></div>
-<section><div class="between"><h2 id="chartTitle">Vertical reach</h2><div class="group"><button id="cm" class="active">Est. cm</button><button id="px">Pixels</button></div></div>
-<div id="cursor"><span class="mint" id="upper"></span><span class="blue" id="lower"></span><span class="orange">Amber = clipped</span></div>
-<canvas id="profile" aria-label="Upper and lower edges of the bird relative to its body over capture time"></canvas>
-<div class="between"><h2 id="speedTitle"></h2><div class="legend"><span class="blue">■ Down</span><span class="mint">■ Up</span><span>Time in ms</span></div></div>
-<canvas id="velocity" aria-label="Average apparent vertical speed for each half wingbeat"></canvas>
-</section></div>
+<video muted playsinline preload="auto" id="vid" aria-hidden="true" src="data:video/mp4;base64,@@MOVIE@@"></video>
 <div class="controls">
 <button id="play">Play</button><button id="prev" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button>
-<input id="seek" type="range" min="0" max="2558" step="1" value="460" aria-label="Frame">
-<span id="clock"></span></div>
-<section>
-<div class="between"><h2>Stroke measurements</h2><button id="export">Save CSV</button></div>
-<div class="sub">Select a cycle or drag on either plot to inspect a frame.</div>
+<input id="seek" type="range" min="0" max="2558" value="250" step="1" aria-label="Frame">
+<span id="stamp"></span><small id="clock"></small>
+<div id="units" role="group" aria-label="Length units"><button id="cm">Est. cm</button><button id="px">Pixels</button></div>
+</div>
+<div id="problem" role="alert"></div>
+<section class="block">
+<figure><canvas class="footage" id="bodyView" width="512" height="432" aria-label="Stabilized bird"></canvas>
+<figcaption><strong>Stabilized view</strong><span id="status"></span></figcaption></figure>
+<div>
+<div class="row"><h2>Wing reach</h2><div class="legend"><output class="mint" id="upper"></output><output class="blue" id="lower"></output></div></div>
+<div class="row dim"><span>Relative to the body</span><span class="gold">Amber marks clipped frames</span></div>
+<canvas class="plot" id="profile" aria-label="Upper and lower silhouette heights over time"></canvas>
+<div class="row"><h2 id="speedTitle">Mean vertical speed</h2><div class="legend"><span class="blue">■ Down</span><span class="mint">■ Up</span><span>Capture time (ms)</span></div></div>
+<canvas class="plot" id="velocity" aria-label="Mean projected speed for each half stroke"></canvas>
+</div></section>
+<section class="block">
+<figure><canvas class="footage" id="tailView" width="512" height="242" aria-label="Tracked and magnified tail with a height bracket and angle reference"></canvas>
+<figcaption><strong>Tail detail</strong><span class="gold">Height</span><span class="mint">Tail axis</span><span class="blue">Bill–tail line</span></figcaption>
+<div class="chips" aria-label="Jump to a tail event"><button data-jump="250">First dip</button><button data-jump="564">Second dip</button><button data-jump="730">Broad</button><button data-jump="1145">Thin</button></div></figure>
+<div>
+<div class="row"><h2>Visible tail height</h2><output class="gold" id="tailHeight"></output></div>
+<canvas class="plot" id="heightPlot" aria-label="Projected height near the tail tip over capture time"></canvas>
+<div class="row"><h2>Tail tilt <small>· tip down is negative</small></h2><output class="lilac" id="tailTilt"></output></div>
+<canvas class="plot" id="tiltPlot" aria-label="Angle of the tail to the bill to tail reference, in degrees"></canvas>
+<p id="tailSummary"></p>
+</div></section>
+<section class="block">
+<figure><canvas class="footage" id="cameraView" width="540" height="432" aria-label="Camera view with the tracked body, its path and an image-center crosshair"></canvas>
+<figcaption><strong>Camera view</strong><span id="rawPosition"></span></figcaption></figure>
+<div>
+<div class="row"><h2>Body position from image center</h2><small id="quality"></small></div>
+<div class="labels"><output class="mint" id="cx"></output><output class="blue" id="cy"></output><output id="radius"></output></div>
+<canvas class="plot" id="centerPlot" aria-label="Horizontal and vertical offset from image center over capture time"></canvas>
+<p id="centerNote"></p>
+<div class="chips"><button id="closest">Nearest center</button><button id="leftmost">Farthest left</button><button id="highest">Highest in frame</button></div>
+</div></section>
+<section class="data">
+<div class="row"><h2>Tail and position at mid-downstroke</h2><button class="small" id="framesExport">Save all frames CSV</button></div>
+<p class="dim">Click any plot or select a frame below. All charts use capture time in milliseconds. Missing values stay blank in the export.</p>
+<div class="table"><table><thead id="midLabels"></thead><tbody id="midRows"></tbody></table></div>
+</section>
+<section class="data">
+<div class="row"><h2>Wingbeat measurements</h2><button class="small" id="export">Save strokes CSV</button></div>
 <div class="table"><table><thead id="labels"></thead><tbody id="cycles"></tbody></table></div>
 <p id="note"></p></section>
 <details open><summary>Scale and interpretation</summary>
-<p id="scale"></p>
-<p>The green and blue lines follow the visible top and bottom of the silhouette relative to a point on the body. The vertical sweep runs from the highest visible reach to the next lowest, or back again. Speed equals that projected distance divided by elapsed time. Individual feathers can overlap or trade places in this view. These measurements cannot establish a wingtip’s full 3D speed, wingspan or speed over the ground.</p>
-<p>I used a fixed reference from frames 124–805, when the bird appears nearly side-on. The apparent bill-to-tail length changes as the bird turns, and the object in its bill obscures the exact tip. Estimates are strongest for the first two cycles. Later differences may reflect viewing angle or distance. The shaded intervals mark a clipped silhouette. Cycles 4 and 5 retain approximate timing only.</p>
-<p>The curves use Gaussian smoothing over time (σ = 6 frames) within each continuous visible segment. The average frequency uses six cycles over 2,045 frame intervals. The two stroke speeds above use total sweep divided by total time for each direction across the first two cycles. The original file plays at 60 fps. Real time assumes one exported frame per exposure.</p>
-<p>Body lengths come from the Swiss Ornithological Institute’s <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/rabenkraehe/">Rabenkrähe</a> and <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/saatkraehe/">Saatkrähe</a> accounts. The starting values are range midpoints. Neither the species nor the individual length is confirmed. The supplied rate was 1,000 fps. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">Chronos 1.4</a> supports up to 1,069 fps at this resolution.</p>
+<p id="scale" class="mint"></p>
+<p><b class="info">Tail.</b> The yellow bracket measures the vertical silhouette 21–27 pixels forward of the tail tip, smoothed with a 21-frame median. The green line follows the local tail axis. Tilt is measured against the dashed bill–tail reference. I withheld tilt when the profile was too thin, the bird was clipped, or the reference was unreliable. The first two dips coincide with downstrokes. The wings overlap more as the tail narrows. A change in viewing angle or feather position could explain that pattern. This single view cannot establish steering force or direction.</p>
+<p><b class="info">Position.</b> The tracked point is about 56% of the way from tail to bill. The image center is (640, 512) in the original 1280 × 1024 pixels. Raw coordinates increase right and down from the upper left. Offsets increase right and up from the center. The distance is the straight-line offset from that center. Camera motion contributes to every position. The centimetre scale assumes a fixed plane at the bird’s distance from the camera.</p>
+<p><b class="info">Wings.</b> The upper and lower traces show the silhouette relative to the body. A stroke spans one vertical extreme to the next. Its average projected speed is that distance divided by the elapsed time. Wing traces use Gaussian smoothing (σ = 6 frames). The frequency covers six cycles in 2,045 frame intervals. Clipping limits cycles 4 and 5 to approximate timing.</p>
+<p>The scale comes from the first two nearly side-on cycles. Perspective, the carried object and unknown body size add uncertainty. The assumed lengths are the midpoints of the ranges published for the <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/rabenkraehe/">Rabenkrähe</a> and <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/saatkraehe/">Saatkrähe</a> by the Swiss Ornithological Institute. The recording rate was reported as 1,000 fps. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">Chronos 1.4</a> supports 1,069 fps at this resolution. Playback is 60 fps.</p>
 </details></main>
 <script type="application/json" id="measurements">@@DATA@@</script>
 <script>

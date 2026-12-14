@@ -1,101 +1,295 @@
 'use strict';
-// Embedded data and video keep the report usable offline.
 const $ = id => document.getElementById(id);
-const video = $('vid');
+const show = (id, text) => { $(id).textContent = text; };
 const D = JSON.parse($('measurements').textContent);
-const P = D.phases;
-const last = D.v.length - 1;
-const cycleCount = P.length / 2;
-const periodFrames = (P[P.length - 1].end - P[0].start) / cycleCount;
-let f=460,metric=true,F=1000,L=47.5,k=47.5/D.reference,unit='cm',csv='';
-const num=(x,n=1)=>x.toFixed(n),show=(id,t)=>$(id).textContent=t;
+const video = $('vid'), phases = D.phases, last = D.v.length - 1;
+const cycleCount = phases.length / 2;
+const interval = (phases.at(-1).end - phases[0].start) / cycleCount;
+const shades = {mint:'#77e8cf',blue:'#99cdff',gold:'#ffcd81',lilac:'#cebcff',dim:'#b5cad6'};
+const colors = [shades.mint, shades.blue];
+const positionNames = {
+  no_detection:'Outside frame',partial_no_center:'Center unavailable',
+  bill_and_tail:'Bill and tail visible',edge_clipped:'Partial view',
+  tail_x_interpolated:'Horizontal interpolation',tail_estimate:'Estimated from tail'
+};
+const offset = D.center.map(([x,y]) => x == null || y == null ? null :
+  [x-640,512-y,Math.hypot(x-640,512-y)]);
+const clipped = D.center.map((_,i) => D.clip.some(([a,b]) => i>=a && i<b));
+const limit = n => Math.min(last,Math.max(0,Math.round(n)));
+let frame = limit(Number(location.hash.match(/^#frame=(\d+)$/)?.[1] ?? 250));
+let metric = true, fps = 1000, lengthCM = 47.5, scale, unit, speedFactor, speedUnit;
+let strokes = [];
+const fmt = (val, digits=1) => val == null ? '—' : val.toFixed(digits);
+const signed = v => (v>0 ? '+' : '') + fmt(v);
+const sizeText = (v, sign=false) => v == null ? '—' :
+  (sign ? signed(v*scale) : fmt(v*scale)) + ' '+unit;
+const ms = i => i*1000/fps;
+const cell = (n,digits=3) => n == null ? '' : n.toFixed(digits);
+const toCM = px => px == null ? null : px*lengthCM/D.reference;
+const tiltText = v => v == null ? '—' : signed(v)+'°';
+const tableHeader = labels => '<tr>'+labels.map(t=>'<th>'+t+'</th>').join('')+'</tr>';
+const cells = values => values.map(v=>'<td>'+v+'</td>').join('');
+const jump = (i,label) => '<td><button data-jump="'+i+'">'+label+'</button></td>';
+const charts = ['profile','velocity','heightPlot','tiltPlot','centerPlot'];
+const left=46, right=13;
+const xAt = (w,i) => left+i*(w-left-right)/last;
+const cache = new Map();
 
-// Recompute measurements when the viewer changes the scale or frame rate.
+// Reuse the same bill-to-tail reference for every projected distance.
 function update(){
- F=+$('fps').value;L=+$('length').value;k=metric?L/D.reference:1;unit=metric?'cm':'px';
- const speedUnit=metric?'m/s':'px/s',speedScale=metric?0.01:1;
- const mean=i=>(P[i].sweep+P[i+2].sweep)/2, dt=i=>(P[i].frames+P[i+2].frames)/2/F;
- const stat=(id,value,u)=>$(id).innerHTML=value+' <i>'+u+'</i>';
- stat('frequency',num(F/periodFrames,2),'Hz');stat('timing',Math.round(dt(0)*1000)+' / '+Math.round(dt(1)*1000),'ms');
- stat('distance',num(mean(0)*k,0),unit);
- stat('speed',[0,1].map(i=>num(mean(i)*k/dt(i)*speedScale,+metric)).join(' / '),speedUnit);
- show('speedTitle',(metric?'Est. ':'')+'Mean vertical speed ('+speedUnit+')');
- show('chartTitle','Vertical reach ('+unit+')');
- ['cm','px'].forEach((id,i)=>{let on=metric===!i;$(id).classList.toggle('active',on);$(id).setAttribute('aria-pressed',String(on))});
- show('scale','Assumed scale of '+L+' cm across '+D.reference+' pixels, or '+num(L*10/D.reference,2)+' mm per pixel. The size reference changes distance and speed. The capture rate changes time, frequency and speed.');
- let ref=$('species').value,range=ref==='crow'?[44,51]:[41,49];
- show('note','First two downstrokes averaged '+num(mean(0))+' px. '+(ref==='own'?'At the chosen length this gives about '+Math.round(mean(0)*L/D.reference)+' cm.':'Using the full '+(ref==='crow'?'Rabenkrähe':'Saatkrähe')+' length range gives about '+range.map(v=>Math.round(mean(0)*v/D.reference)).join('–')+' cm. This range covers body size alone.')+' Camera angle and distance add uncertainty.');
- $('labels').innerHTML='<tr>'+['Cycle','Period (ms)','Hz','Down (ms)','Up (ms)','Down ('+unit+')','Up ('+unit+')','Down ('+speedUnit+')','Up ('+speedUnit+')'].map(t=>'<th>'+t+'</th>').join('')+'</tr>';
- let rows='',lines=['cycle,phase,start_frame,end_frame,capture_fps,assumed_length_cm,reference_px,period_ms,beat_hz,phase_ms,vertical_sweep_px,estimated_sweep_cm,estimated_mean_vertical_m_s,clipped_cycle'];
- for(let j=0;j<cycleCount;j++){
-  let a=P[2*j],b=P[2*j+1],t=a.frames+b.frames;
-  let fields=[num(t*1000/F),num(F/t,2),num(a.frames*1000/F),num(b.frames*1000/F)];
-  rows+='<tr><td><button data-f="'+a.start+'">'+(j+1)+'</button></td>'+fields.map(n=>'<td>'+n+'</td>').join('')+(a.complete?[a,b].map(p=>'<td>'+num(p.sweep*k)+'</td>').join('')+[a,b].map(p=>'<td>'+num(p.sweep*k*F*speedScale/p.frames,metric?2:0)+'</td>').join(''):'<td class="orange" colspan="4">Clipped · approximate timing</td>')+'</tr>';
-  for(let p of [a,b])lines.push([j+1,p.phase,p.start,p.end,F,L,D.reference,num(t*1000/F,3),num(F/t,4),num(p.frames*1000/F,3),...(p.complete?[num(p.sweep,2),num(p.sweep*L/D.reference,2),num(p.sweep*L/D.reference*F/p.frames/100,3)]:['','','']),+!p.complete].join(','));
- }
- csv=lines.join('\r\n');$('cycles').innerHTML=rows;
- $('cycles').querySelectorAll('button').forEach(b=>b.onclick=()=>seek(+b.dataset.f));
- render();
+  fps = Number($('fps').value);
+  lengthCM = Number($('length').value);
+  scale = metric ? lengthCM/D.reference : 1;
+  unit = metric ? 'cm' : 'px';
+  speedUnit = metric ? 'm/s' : 'px/s';
+  speedFactor = scale*fps*(metric ? .01 : 1);
+  const mean = i => (phases[i].sweep+phases[i+2].sweep)/2;
+  const time = i => (phases[i].frames+phases[i+2].frames)/2;
+  const stat = (id,v,u) => { $(id).innerHTML=v+' <i>'+u+'</i>'; };
+  stat('frequency',fmt(fps/interval,2),'Hz');
+  stat('timing',[0,1].map(i=>Math.round(ms(time(i)))).join(' / '),'ms');
+  stat('distance',fmt(mean(0)*scale,0),unit);
+  stat('speed',[0,1].map(i=>fmt(mean(i)*speedFactor/time(i),+metric)).join(' / '),speedUnit);
+  show('speedTitle',(metric?'Estimated mean speed':'Mean speed')+' ('+speedUnit+')');
+  $('cm').setAttribute('aria-pressed',String(metric));
+  $('px').setAttribute('aria-pressed',String(!metric));
+  show('scale','Assumed length of '+lengthCM+' cm over '+D.reference+' pixels gives '+fmt(10*lengthCM/D.reference,2)+' mm per pixel. Changing the frame rate affects timing and speed only.');
+  const ref=$('species').value, range=ref==='crow'?[44,51]:[41,49];
+  show('note','The first two downstrokes averaged '+fmt(mean(0))+' px. '+
+    (ref==='own'?'The chosen scale gives about '+Math.round(toCM(mean(0)))+' cm.':
+    'The full '+(ref==='crow'?'Rabenkrähe':'Saatkrähe')+' length range gives about '+
+    range.map(v=>Math.round(mean(0)*v/D.reference)).join('–')+' cm. This range covers body size alone.'));
+  show('tailSummary','The tail dips about 8° twice. Its visible height then falls from '+
+    sizeText(D.tail[730][0])+' to '+sizeText(D.tail[1145][0])+
+    '. Rotation can make the tail look thinner even if the feathers stay spread.');
+  show('centerNote','The cross marks frame center. Positive X points right and positive Y points up. '+
+    (metric?'Centimetres use the same approximate scale as the wings. ':'')+
+    'Offsets include camera motion and cannot establish distance flown.');
+  buildTables();
+  drawGraphs();
+  render();
 }
 
-// Both plots share the same timeline in original frame coordinates.
-function graph(id){
- const el=$(id),w=el.clientWidth,h=el.clientHeight,r=devicePixelRatio||1;
- if(el.width!==Math.round(w*r)||el.height!==Math.round(h*r)){el.width=Math.round(w*r);el.height=Math.round(h*r)}
- const c=el.getContext('2d');c.setTransform(r,0,0,r,0,0);c.clearRect(0,0,w,h);
- const x=i=>45+i*(w-57)/last,bot=h-24,top=10,mid=(bot+top)/2,y=v=>mid-v*(bot-top)/420;
- const line=(u,v,a,b,col,width=1)=>{c.beginPath();c.moveTo(u,v);c.lineTo(a,b);c.strokeStyle=col;c.lineWidth=width;c.stroke()};
- const ink=(s,u,v,col='#b8cdd8',align='center')=>{c.fillStyle=col;c.font='12px Segoe UI, sans-serif';c.textAlign=align;c.fillText(s,u,v)};
- const mint='#77e8cf',blue='#99cdff';
- for(let t=0;t*F/1000<=last;t+=w<650?500:250){
-   let u=x(t*F/1000);line(u,top,u,bot,'#284351');ink(t,u,h-6)
- }
- if(id==='profile'){
-  const step=metric?Math.max(1,Math.round(98*k/5)*5):100;
-  for(let v=-2;v<=2;v++){let pos=y(v*step/k);if(pos<0||pos>bot+3)continue;line(x(0),pos,x(last),pos,v?'#284351':'#69828e');ink(v*step,37,pos+4,undefined,'right')}
-  for(const [a,b] of D.clip){c.fillStyle='#f7c87924';c.fillRect(x(a),top,x(b)-x(a),bot-top);line(x(a),top,x(b),top,'#f7c879',3)}
-  for(let j of [0,1]){
-   let col=j?blue:mint;
-   for(let [a,b] of D.ok){
-    c.beginPath();for(let i=a;i<b;i++)c.lineTo(x(i),y(D.v[i][j]));c.strokeStyle=col;c.lineWidth=2;c.stroke();c.lineTo(x(b-1),mid);c.lineTo(x(a),mid);c.closePath();c.fillStyle=col+'1c';c.fill();
-   }
+function buildTables(){
+  const u = ' ('+unit+')', su=' ('+speedUnit+')';
+  $('midLabels').innerHTML=tableHeader(['Frame','Time (ms)','Height'+u,'Tilt','X offset'+u,'Y offset'+u,'Distance'+u]);
+  $('midRows').innerHTML=D.midpoints.map(i=>{
+    const [h,a]=D.tail[i], values=offset[i]||[null,null,null];
+    return '<tr>'+jump(i,i)+cells([fmt(ms(i)),h==null?'—':fmt(h*scale),tiltText(a),
+      ...values.map((v,j)=>v==null?'—':j<2?signed(v*scale):fmt(v*scale))])+'</tr>';
+  }).join('');
+  $('labels').innerHTML=tableHeader(['Cycle','Period (ms)','Hz','Down (ms)','Up (ms)','Down'+u,'Up'+u,'Down'+su,'Up'+su]);
+  let rows='';
+  strokes=[['cycle','phase','start_frame','end_frame','capture_fps','assumed_length_cm','reference_px',
+    'period_ms','beat_hz','phase_ms','vertical_sweep_px','estimated_sweep_cm','estimated_mean_vertical_m_s','clipped_cycle']];
+  for(let j=0;j<cycleCount;j++){
+    const a=phases[2*j], b=phases[2*j+1], t=a.frames+b.frames;
+    rows+='<tr>'+jump(a.start,j+1)+cells([fmt(ms(t)),fmt(fps/t,2),fmt(ms(a.frames)),fmt(ms(b.frames))]);
+    rows+=a.complete?cells([a,b].map(p=>fmt(p.sweep*scale)))+
+      cells([a,b].map(p=>fmt(p.sweep*speedFactor/p.frames,metric?2:0))):
+      '<td class="gold" colspan="4">Clipped · approximate timing</td>';
+    rows+='</tr>';
+    for(const p of [a,b])strokes.push([j+1,p.phase,p.start,p.end,fps,lengthCM,D.reference,cell(ms(t)),cell(fps/t,4),cell(ms(p.frames)),
+      cell(p.sweep,2),cell(toCM(p.sweep)),p.complete?cell(toCM(p.sweep)*fps/100/p.frames):'',+!p.complete]);
   }
- }else{
-  const factor=k*F*(metric ? 0.01 : 1),vmax=Math.max(...P.map(p=>p.sweep*factor/p.frames))*1.1;
-  line(x(0),bot,x(last),bot,'#69828e');ink('0',36,bot+3);ink(num(vmax,metric?1:0),38,top+4,undefined,'right');
-  for(let p of P)if(p.complete){
-    let s=p.sweep*factor/p.frames,u=x(p.start),a=x(p.end),height=s/vmax*(bot-top);
-    c.fillStyle=p.phase==='down'?blue:mint;c.fillRect(u+1,bot-height,a-u-2,height);
-    if(a-u>(metric?23:34))ink(num(s,+metric),(u+a)/2,bot-height/2+4,'#102532');
-  }
-  ink(w>470?'Clipped':'—',x(1493),mid,'#f7c879')
- }
- line(x(f),top,x(f),bot,'white',1.6);
+  $('cycles').innerHTML=rows;
 }
 
-// Match the playhead, values and current table row to the displayed frame.
+function exportFrames(){
+  const rows=[['frame','playback_s','capture_ms','capture_fps','assumed_length_cm','reference_px','edge_clipped',
+    'upper_px','lower_px','upper_est_cm','lower_est_cm','visible_tail_height_px','visible_tail_height_est_cm','tail_tilt_deg',
+    'body_x_px','body_y_px','x_right_px','y_up_px','radial_offset_px','x_right_est_cm','y_up_est_cm','radial_offset_est_cm','tracking']];
+  for(let i=0;i<=last;i++){
+    const [hi,lo]=D.v[i]||[null,null], [h,tilt]=D.tail[i], [x,y,quality]=D.center[i];
+    const distances=offset[i]||[null,null,null];
+    rows.push([i,cell(i/60,6),cell(ms(i)),fps,lengthCM,D.reference,+clipped[i],
+      cell(hi),cell(lo),cell(toCM(hi)),cell(toCM(lo)),cell(h,2),cell(toCM(h)),cell(tilt,2),cell(x,2),cell(y,2),
+      ...distances.map(n=>cell(n)),...distances.map(n=>cell(toCM(n))),quality]);
+  }
+  return rows;
+}
+function downloadCSV(name,rows){
+  const csv=rows.map(row=>row.join(',')).join('\r\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download=name+'-'+fps+'fps-'+lengthCM+'cm.csv';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+
+// Cache the data traces at device resolution. Only the playhead moves during playback.
+function drawGraphs(){
+  for(const id of charts){
+    const el=$(id),w=el.clientWidth,h=el.clientHeight,r=devicePixelRatio||1;
+    const layer=document.createElement('canvas');
+    layer.width=el.width=Math.round(w*r);layer.height=el.height=Math.round(h*r);
+    const c=layer.getContext('2d');c.scale(r,r);
+    const x=i=>xAt(w,i), bottom=h-22,top=10, mid=(bottom+top)/2;
+    function line(x1,y1,x2,y2,color,width=1){
+      c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);
+      c.strokeStyle=color;c.lineWidth=width;c.stroke();
+    }
+    function text(s,u,v,col=shades.dim,align='center'){
+      c.fillStyle=col;c.font='12px Segoe UI, sans-serif';c.textAlign=align;c.fillText(s,u,v);
+    }
+    const axis=(z,label,zero=false)=>{
+      line(x(0),z,x(last),z,zero?'#6d8895':'#284351');
+      text(label,left-7,z+4,shades.dim,'right');
+    };
+    for(let t=0;t<=ms(last);t+=w<650?500:250){
+      const u=x(t*fps/1000);
+      line(u,top,u,bottom,'#284351');text(t,u,h-5);
+    }
+    if(id==='profile'||id==='centerPlot'){
+      for(const [a,b] of D.clip){
+        c.fillStyle='#f7c8791f';c.fillRect(x(a),top,x(b)-x(a),bottom-top);
+        line(x(a),top,x(b),top,shades.gold,2);
+      }
+    }
+    function trace(value,y,color,fill=false){
+      // Start a new path on each valid stretch, never join missing samples.
+      let first=null;
+      for(let i=0;i<=last+1;i++){
+        const v=i<=last?value(i):null;
+        if(v!=null){
+          if(first==null){first=i;c.beginPath();c.moveTo(x(i),y(v))}
+          else c.lineTo(x(i),y(v));
+        }else if(first!=null){
+          c.strokeStyle=color;c.lineWidth=2.1;c.stroke();
+          if(fill){
+            c.lineTo(x(i-1),y(0));c.lineTo(x(first),y(0));
+            c.closePath();c.fillStyle=color+'1c';c.fill();
+          }
+          first=null;
+        }
+      }
+    }
+    if(id==='profile'||id==='centerPlot'){
+      const wing=id==='profile', span=wing?210:660;
+      const y=v=>mid-v*(bottom-top)/(2*span);
+      const step=wing?100:300;
+      for(let n=-2;n<=2;n++)axis(y(step*n),fmt(n*step*scale,metric&&lengthCM<15?1:0),!n);
+      for(let j=0;j<2;j++)trace(i=>(wing?D.v[i]:offset[i])?.[j],y,colors[j],wing);
+    }else if(id==='heightPlot'){
+      const y=v=>bottom-v*(bottom-top)/32;
+      for(let n of [0,15,30])axis(y(n),fmt(n*scale,metric?(lengthCM<10?2:1):0),!n);
+      trace(i=>D.tail[i][0],y,shades.gold,true);
+    }else if(id==='tiltPlot'){
+      const y=v=>bottom-(v+10)*(bottom-top)/14;
+      for(let n of [-10,-5,0,4])axis(y(n),n+'°',!n);
+      trace(i=>D.tail[i][1],y,shades.lilac);
+      text(w<510?'Tilt unavailable':'Thin profile or uncertain reference',x(1770),mid+5,shades.dim);
+    }else{
+      const max=Math.max(...phases.filter(p=>p.complete).map(p=>p.sweep*speedFactor/p.frames))*1.1;
+      axis(bottom,'0',true);text(fmt(max,metric?1:0),left-7,top+4,shades.dim,'right');
+      for(const p of phases)if(p.complete){
+        const s=p.sweep*speedFactor/p.frames,u=x(p.start),a=x(p.end),height=s/max*(bottom-top);
+        c.fillStyle=p.phase==='down'?shades.blue:shades.mint;c.fillRect(u+1,bottom-height,a-u-2,height);
+        if(a-u>(metric?23:34))text(fmt(s,+metric),(u+a)/2,bottom-height/2+4,'#102532');
+      }
+      text('Clipped',x(1493),mid,shades.gold);
+    }
+    cache.set(id,{layer,w,r,top,bottom});
+  }
+}
+function drawCursors(){
+  for(const id of charts){
+    const {layer,w,r,top,bottom}=cache.get(id);
+    const c=$(id).getContext('2d'),u=xAt(w,frame);
+    c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,layer.width,layer.height);
+    c.drawImage(layer,0,0);c.scale(r,r);
+    c.fillStyle='#ffffff';c.fillRect(u-.8,top-3,1.6,bottom-top+4);
+    c.beginPath();c.moveTo(u-4,top-6);c.lineTo(u+4,top-6);c.lineTo(u,top);c.fill();
+  }
+}
+
+// All three image panels come from one tiled video frame.
+function drawViews(){
+  if(video.readyState<2||video.seeking)return;
+  const paint=(id,x,y)=>{
+    const canvas=$(id),c=canvas.getContext('2d');
+    c.drawImage(video,x,y,canvas.width,canvas.height,0,0,canvas.width,canvas.height);
+    return c;
+  };
+  paint('bodyView',0,0);paint('tailView',0,432);
+  const c=paint('cameraView',512,0);
+  c.save();c.translate(270,216);
+  if(offset[frame]){
+    const [dx,dy]=offset[frame],u=dx*540/1280,v=-dy*432/1024;
+    c.setLineDash([5,4]);c.strokeStyle='#122e40ab';c.lineWidth=1.5;
+    c.beginPath();c.moveTo(0,0);c.lineTo(u,v);c.stroke();c.setLineDash([]);
+    c.beginPath();c.arc(u,v,6,0,Math.PI*2);c.strokeStyle='#0a202a';c.lineWidth=3;c.stroke();
+    c.strokeStyle=clipped[frame]?shades.gold:shades.mint;c.lineWidth=1.7;c.stroke();
+  }
+  c.beginPath();c.moveTo(-9,0);c.lineTo(9,0);c.moveTo(0,-9);c.lineTo(0,9);
+  c.lineWidth=4;c.strokeStyle='#132432';c.stroke();c.lineWidth=1.7;c.strokeStyle='white';c.stroke();c.restore();
+}
 function render(){
- $('seek').value=f;show('stamp','Frame '+f+'  ·  '+num(f*1000/F,1)+' ms');
- show('clock',num(f/60,2)+' s playback');
- let v=D.v[f];for(let j of [0,1])show(j?'lower':'upper',(j?'Lower  ':'Upper  ')+(v?num(v[j]*k)+' '+unit:'—'));
- let p=P.find(s=>s.start<=f&&f<s.end);
- show('status',!v?'No reliable measurement at this frame':p?'Cycle '+p.cycle+'   ·   '+(p.phase==='down'?'Downstroke':'Upstroke')+(p.complete?'':'   ·   Partial cycle'):'Outside the six timed cycles');
- Array.from($('cycles').rows).forEach((row,i)=>row.classList.toggle('current',p&&p.cycle===i+1));
- graph('profile');graph('velocity')
+  $('seek').value=frame;
+  show('stamp','Frame '+frame+' · '+fmt(ms(frame))+' ms');
+  show('clock',fmt(frame/60,2)+' s playback');
+  const wing=D.v[frame], p=phases.find(s=>s.start<=frame&&frame<s.end);
+  show('upper','Upper '+sizeText(wing?.[0]));show('lower','Lower '+sizeText(wing?.[1]));
+  show('status',!wing?(clipped[frame]?'Wing view clipped':'Outside frame'):p?
+    'Cycle '+p.cycle+' · '+(p.phase==='down'?'Downstroke':'Upstroke'):'Outside the six timed cycles');
+  const [h,t]=D.tail[frame];
+  show('tailHeight',h==null?'Unavailable':sizeText(h)+(metric?' · '+fmt(h)+' px':''));
+  show('tailTilt',t==null?'Unavailable':tiltText(t));
+  const [x,y,state]=D.center[frame],v=offset[frame];
+  show('rawPosition',v?'x '+fmt(x)+' · y '+fmt(y)+' px':'No center sample');
+  show('quality',positionNames[state]||state);
+  show('cx','X '+sizeText(v?.[0],true));show('cy','Y '+sizeText(v?.[1],true));
+  show('radius','Distance '+sizeText(v?.[2]));
+  Array.from($('cycles').rows).forEach((row,i)=>row.classList.toggle('current',p?.cycle===i+1));
+  Array.from($('midRows').rows).forEach((row,i)=>row.classList.toggle('current',frame===D.midpoints[i]));
+  drawCursors();drawViews();
 }
-function seek(i){video.pause();f=Math.max(0,Math.min(last,Math.round(i)));video.currentTime=(f+.05)/60;render()}
-$('seek').oninput=e=>seek(e.target.value);$('prev').onclick=()=>seek(f-1);$('next').onclick=()=>seek(f+1);
-$('play').onclick=()=>{if(video.paused){if(f>=last)seek(0);video.play()}else video.pause()};
-function tick(){if(video.paused)return;let i=Math.min(last,Math.floor(video.currentTime*60));if(i!==f){f=i;render()}requestAnimationFrame(tick)}
-video.onplay=()=>{show('play','Pause');tick()};video.onpause=()=>show('play','Play');video.onended=()=>seek(last);
-for(const id of ['profile','velocity']){
- const el=$(id),move=e=>seek((e.clientX-el.getBoundingClientRect().left-45)/(el.clientWidth-57)*last);
- el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);move(e)};
- el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId))move(e)};
+function seek(n){
+  video.pause();frame=limit(n);
+  if(video.readyState>=1)video.currentTime=(frame+.05)/60;
+  render();
 }
+function tick(){
+  if(video.paused)return;
+  const i=limit(Math.floor(video.currentTime*60));
+  if(i!==frame){frame=i;render()}
+  requestAnimationFrame(tick);
+}
+video.onplay=()=>{show('play','Pause');tick()};
+video.onpause=()=>show('play','Play');
+video.onended=()=>seek(last);
+video.onseeked=drawViews;
+video.onloadeddata=drawViews;
+video.onerror=()=>show('problem','The video could not play. Try a browser with H.264 support. You can still inspect and export the measurements.');
+$('play').onclick=()=>{
+  if(!video.paused){video.pause();return}
+  if(frame===last)seek(0);
+  video.play().catch(()=>{if(video.error)video.onerror()});
+};
+$('seek').oninput=e=>seek(+e.target.value);
+$('prev').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);
+for(const id of charts){
+  const el=$(id), move=e=>seek((e.clientX-el.getBoundingClientRect().left-left)/(el.clientWidth-left-right)*last);
+  el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);move(e)};
+  el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId))move(e)};
+}
+document.addEventListener('click',e=>{
+  if(e.target.dataset.jump!=null)seek(+e.target.dataset.jump);
+});
+function extreme(score){
+  let best=Infinity,selected=0;
+  offset.forEach((v,i)=>{if(v&&score(v)<best){best=score(v);selected=i}});
+  seek(selected);
+}
+$('closest').onclick=()=>extreme(v=>v[2]);
+$('leftmost').onclick=()=>extreme(v=>v[0]);
+$('highest').onclick=()=>extreme(v=>-v[1]);
 $('cm').onclick=()=>{metric=true;update()};$('px').onclick=()=>{metric=false;update()};
 $('species').onchange=e=>{if(e.target.value!=='own')$('length').value=e.target.value==='rook'?45:47.5;update()};
-$('length').onchange=e=>{e.target.value=Math.min(200,Math.max(1,+e.target.value||L));$('species').value='own';update()};
-$('fps').onchange=update;window.onresize=render;
-$('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='Wing-motion-'+F+'fps-'+L+'cm.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
-update();if(video.readyState>=1)seek(f);else video.onloadedmetadata=()=>seek(f);
+$('length').onchange=e=>{e.target.value=Math.min(200,Math.max(1,+e.target.value||lengthCM));$('species').value='own';update()};
+$('fps').onchange=update;
+$('export').onclick=()=>downloadCSV('Wing-motion',strokes);
+$('framesExport').onclick=()=>downloadCSV('Flight-frames',exportFrames());
+window.onresize=()=>{drawGraphs();render()};
+update();
+if(video.readyState>=1)seek(frame);else video.onloadedmetadata=()=>seek(frame);

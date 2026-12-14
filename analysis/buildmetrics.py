@@ -1,16 +1,13 @@
 """Build the offline interactive report and export per-stroke estimates."""
-import base64
-import csv
-import json
-from pathlib import Path
 
+import csv
+from report import build_report as render_page
 from extract import dest
 from results import I, clipped, gaps
 from scalemetrics import phases, uu, ll, ok, anchor, avgSize
 
 
 def build_report():
-    templates = Path(__file__).resolve().parent
     data = {
         "phases": phases,
         "clip": gaps(clipped).tolist(),
@@ -18,13 +15,8 @@ def build_report():
         "reference": anchor,
         "v": [[round(uu[i], 3), -round(ll[i], 3)] if ok[i] else None for i in I],
     }
-    preview = base64.b64encode(Path("preview.mp4").read_bytes()).decode("ascii")
-    script = (templates / "motion.js").read_text(encoding="utf8")
-    page = (templates / "motion.html").read_text(encoding="utf8")
-    page = (page.replace("@@MOVIE@@", preview)
-                .replace("@@DATA@@", json.dumps(data, separators=(",", ":"), allow_nan=False))
-                .replace("@@SCRIPT@@", script))
-    (dest / "Wing-motion.html").write_text(page, encoding="utf8")
+
+    render_page(dest, data)
 
 
 def export_strokes():

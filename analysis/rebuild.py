@@ -45,19 +45,16 @@ def rebuild(source, output):
         for script in ("extract.py", "detect.py", "export.py", "tailraw.py", "flighttail.py"):
             run(script)
         run("render.py")
-        transcode("preview.mp4", "scale=512:432:flags=lanczos", 21, "-g", "15",
-                  "-metadata", "title=Bird flight | Stabilized preview")
-        run("buildmetrics.py")
         for rate in (1000, 1069):
             transcode(
                 output / f"Real-time-{rate}fps.mp4",
                 f"settb=1/{rate},setpts=N,fps=60:round=near,format=yuv420p", 15,
                 "-metadata", f"title=Bird flight | Natural speed assuming {rate} fps",
             )
-        for script in ("tailplate.py", "panel.py", "motionvideo.py", "tailfilm.py"):
+        for script in ("tailplate.py", "panel.py", "motionvideo.py", "tailfilm.py", "buildmetrics.py"):
             run(script)
 
-    for name in ("Flight-notes.md", "Flight-library.html"):
+    for name in ("Flight-notes.md", "Flight-library.html", "Wing-motion-v2.html", "Flight-library-v3.html"):
         shutil.copyfile(HERE.parent / name, output / name)
     print("Open", output / "Flight-library.html")
 

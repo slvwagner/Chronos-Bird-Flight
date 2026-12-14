@@ -1,7 +1,11 @@
 * text=auto eol=lf
 *.mp4 binary
 *.png binary
+*.zip binary
 # Preserve the exact study exports recorded in SHA256SUMS.txt
 *.csv -text
 /*.html -text
 /Flight-notes.md -text
+# Archived viewers retain their original Windows line endings.
+/Wing-motion-v2.html whitespace=cr-at-eol
+/Flight-library-v3.html whitespace=cr-at-eol

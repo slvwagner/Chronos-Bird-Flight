@@ -2,7 +2,11 @@
 
 import csv
 import hashlib
+import json
 from pathlib import Path
+from zipfile import ZipFile
+
+from report import add_measurements, archived_wings
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,6 +26,22 @@ def verify():
         if digest != actual:
             raise ValueError(f"Checksum mismatch for {name}")
     print(f"Verified {len(checks)} study files.")
+
+    viewer = (ROOT / "Wing-motion.html").read_bytes()
+    with ZipFile(ROOT / "Flight-viewer.zip") as bundle:
+        if bundle.namelist() != ["Wing-motion.html"] or bundle.read("Wing-motion.html") != viewer:
+            raise ValueError("Standalone ZIP differs from the viewer.")
+    embedded = viewer.split(b'id="measurements">', 1)[1].split(b"</script>", 1)[0]
+    data = json.loads(embedded)
+    expected = archived_wings(ROOT)
+    add_measurements(ROOT, expected)
+    if data != expected:
+        raise ValueError("Viewer data differ from the frame tables or archived wing measurements.")
+    if data["tail"][1500][0] is None or data["v"][1500] is not None:
+        raise ValueError("The clipped wing frame should retain its tail height.")
+    if data["tail"][2020][0] is not None or data["v"][2020] is None:
+        raise ValueError("A missing tail observation must not hide the wings.")
+    print("Verified the standalone viewer, frame measurements and independent visibility gaps.")
 
     trajectory = read_table("Trajectory.csv")
     tail = read_table("03-tail/Tail-frames.csv")
