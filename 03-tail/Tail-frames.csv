@@ -1,0 +1,2560 @@
+frame_zero_based,playback_s,ms_at_1000fps,ms_at_1069fps,wingbeat,phase,bird_edge_clipped,tail_profile_px,tail_tilt_deg_tip_up_positive,bird_silhouette_height_px,measurement_status
+0,0.000000,0,0.000,,Partial cycle,0,,,,No clear tail sample
+1,0.016667,1,0.935,,Partial cycle,1,,,,No clear tail sample
+2,0.033333,2,1.871,,Partial cycle,1,,,,No clear tail sample
+3,0.050000,3,2.806,,Partial cycle,1,,,,No clear tail sample
+4,0.066667,4,3.742,,Partial cycle,1,,,,No clear tail sample
+5,0.083333,5,4.677,,Partial cycle,1,,,,No clear tail sample
+6,0.100000,6,5.613,,Partial cycle,1,,,,No clear tail sample
+7,0.116667,7,6.548,,Partial cycle,1,,,,No clear tail sample
+8,0.133333,8,7.484,,Partial cycle,1,,,,No clear tail sample
+9,0.150000,9,8.419,,Partial cycle,1,,,,No clear tail sample
+10,0.166667,10,9.355,,Partial cycle,1,,,,No clear tail sample
+11,0.183333,11,10.290,,Partial cycle,1,,,,No clear tail sample
+12,0.200000,12,11.225,,Partial cycle,1,,,,No clear tail sample
+13,0.216667,13,12.161,,Partial cycle,1,,,,No clear tail sample
+14,0.233333,14,13.096,,Partial cycle,1,,,,No clear tail sample
+15,0.250000,15,14.032,,Partial cycle,1,,,,No clear tail sample
+16,0.266667,16,14.967,,Partial cycle,1,,,,No clear tail sample
+17,0.283333,17,15.903,,Partial cycle,1,,,,No clear tail sample
+18,0.300000,18,16.838,,Partial cycle,1,,,,No clear tail sample
+19,0.316667,19,17.774,,Partial cycle,1,,,,No clear tail sample
+20,0.333333,20,18.709,,Partial cycle,1,,,,No clear tail sample
+21,0.350000,21,19.645,,Partial cycle,1,,,,No clear tail sample
+22,0.366667,22,20.580,,Partial cycle,1,,,,No clear tail sample
+23,0.383333,23,21.515,,Partial cycle,1,,,,No clear tail sample
+24,0.400000,24,22.451,,Partial cycle,1,,,,No clear tail sample
+25,0.416667,25,23.386,,Partial cycle,1,,,,No clear tail sample
+26,0.433333,26,24.322,,Partial cycle,1,,,,No clear tail sample
+27,0.450000,27,25.257,,Partial cycle,1,,,,No clear tail sample
+28,0.466667,28,26.193,,Partial cycle,1,,,,No clear tail sample
+29,0.483333,29,27.128,,Partial cycle,1,,,,No clear tail sample
+30,0.500000,30,28.064,,Partial cycle,1,,,,No clear tail sample
+31,0.516667,31,28.999,,Partial cycle,1,,,,No clear tail sample
+32,0.533333,32,29.935,,Partial cycle,1,,,,No clear tail sample
+33,0.550000,33,30.870,,Partial cycle,1,,,,No clear tail sample
+34,0.566667,34,31.805,,Partial cycle,1,,,,No clear tail sample
+35,0.583333,35,32.741,,Partial cycle,1,,,,No clear tail sample
+36,0.600000,36,33.676,,Partial cycle,1,,,,No clear tail sample
+37,0.616667,37,34.612,,Partial cycle,1,,,,No clear tail sample
+38,0.633333,38,35.547,,Partial cycle,1,,,,No clear tail sample
+39,0.650000,39,36.483,,Partial cycle,1,,,,No clear tail sample
+40,0.666667,40,37.418,,Partial cycle,1,,,,No clear tail sample
+41,0.683333,41,38.354,,Partial cycle,1,,,,No clear tail sample
+42,0.700000,42,39.289,,Partial cycle,1,,,,No clear tail sample
+43,0.716667,43,40.225,,Partial cycle,1,,,,No clear tail sample
+44,0.733333,44,41.160,,Partial cycle,1,,,,No clear tail sample
+45,0.750000,45,42.095,,Partial cycle,1,,,,No clear tail sample
+46,0.766667,46,43.031,,Partial cycle,1,,,,No clear tail sample
+47,0.783333,47,43.966,,Partial cycle,1,,,,No clear tail sample
+48,0.800000,48,44.902,,Partial cycle,1,,,,No clear tail sample
+49,0.816667,49,45.837,,Partial cycle,1,,,,No clear tail sample
+50,0.833333,50,46.773,,Partial cycle,1,,,,No clear tail sample
+51,0.850000,51,47.708,,Partial cycle,1,,,,No clear tail sample
+52,0.866667,52,48.644,,Partial cycle,1,,,,No clear tail sample
+53,0.883333,53,49.579,,Partial cycle,1,,,,No clear tail sample
+54,0.900000,54,50.514,,Partial cycle,1,,,,No clear tail sample
+55,0.916667,55,51.450,,Partial cycle,1,,,,No clear tail sample
+56,0.933333,56,52.385,,Partial cycle,1,,,,No clear tail sample
+57,0.950000,57,53.321,,Partial cycle,1,,,,No clear tail sample
+58,0.966667,58,54.256,,Partial cycle,1,,,,No clear tail sample
+59,0.983333,59,55.192,,Partial cycle,1,,,,No clear tail sample
+60,1.000000,60,56.127,,Partial cycle,0,24.50,0.67,94,Profile and tilt
+61,1.016667,61,57.063,,Partial cycle,0,24.56,0.69,97,Profile and tilt
+62,1.033333,62,57.998,,Partial cycle,0,24.62,0.70,99,Profile and tilt
+63,1.050000,63,58.934,,Partial cycle,0,24.70,0.73,101,Profile and tilt
+64,1.066667,64,59.869,,Partial cycle,0,24.79,0.70,103,Profile and tilt
+65,1.083333,65,60.804,,Partial cycle,0,24.80,0.73,106,Profile and tilt
+66,1.100000,66,61.740,,Partial cycle,0,24.81,0.76,108,Profile and tilt
+67,1.116667,67,62.675,,Partial cycle,0,24.87,0.75,110,Profile and tilt
+68,1.133333,68,63.611,,Partial cycle,0,24.93,0.74,112,Profile and tilt
+69,1.150000,69,64.546,,Partial cycle,0,24.96,0.72,115,Profile and tilt
+70,1.166667,70,65.482,,Partial cycle,0,24.99,0.74,117,Profile and tilt
+71,1.183333,71,66.417,,Partial cycle,0,25.19,0.76,119,Profile and tilt
+72,1.200000,72,67.353,,Partial cycle,0,25.36,0.79,122,Profile and tilt
+73,1.216667,73,68.288,,Partial cycle,0,25.37,0.86,124,Profile and tilt
+74,1.233333,74,69.224,,Partial cycle,0,25.55,0.88,126,Profile and tilt
+75,1.250000,75,70.159,,Partial cycle,0,25.71,0.88,129,Profile and tilt
+76,1.266667,76,71.094,,Partial cycle,0,25.73,0.97,131,Profile and tilt
+77,1.283333,77,72.030,,Partial cycle,0,25.98,0.97,133,Profile and tilt
+78,1.300000,78,72.965,,Partial cycle,0,26.11,0.97,136,Profile and tilt
+79,1.316667,79,73.901,,Partial cycle,0,26.15,1.05,139,Profile and tilt
+80,1.333333,80,74.836,,Partial cycle,0,26.17,1.08,141,Profile and tilt
+81,1.350000,81,75.772,,Partial cycle,0,26.19,1.09,145,Profile and tilt
+82,1.366667,82,76.707,,Partial cycle,0,26.23,1.11,147,Profile and tilt
+83,1.383333,83,77.643,,Partial cycle,0,26.49,1.12,149,Profile and tilt
+84,1.400000,84,78.578,,Partial cycle,0,26.61,1.14,153,Profile and tilt
+85,1.416667,85,79.514,,Partial cycle,0,26.65,1.21,155,Profile and tilt
+86,1.433333,86,80.449,,Partial cycle,0,26.69,1.23,157,Profile and tilt
+87,1.450000,87,81.384,,Partial cycle,0,26.75,1.28,161,Profile and tilt
+88,1.466667,88,82.320,,Partial cycle,0,26.82,1.39,163,Profile and tilt
+89,1.483333,89,83.255,,Partial cycle,0,26.86,1.53,166,Profile and tilt
+90,1.500000,90,84.191,,Partial cycle,0,27.05,1.55,168,Profile and tilt
+91,1.516667,91,85.126,,Partial cycle,0,27.05,1.57,171,Profile and tilt
+92,1.533333,92,86.062,,Partial cycle,0,27.14,1.57,174,Profile and tilt
+93,1.550000,93,86.997,,Partial cycle,0,27.16,1.58,176,Profile and tilt
+94,1.566667,94,87.933,,Partial cycle,0,27.16,1.62,178,Profile and tilt
+95,1.583333,95,88.868,,Partial cycle,0,27.24,1.65,181,Profile and tilt
+96,1.600000,96,89.804,,Partial cycle,0,27.24,1.69,182,Profile and tilt
+97,1.616667,97,90.739,,Partial cycle,0,27.26,1.69,185,Profile and tilt
+98,1.633333,98,91.674,,Partial cycle,0,27.30,1.70,187,Profile and tilt
+99,1.650000,99,92.610,,Partial cycle,0,27.30,1.70,189,Profile and tilt
+100,1.666667,100,93.545,,Partial cycle,0,27.30,1.72,191,Profile and tilt
+101,1.683333,101,94.481,,Partial cycle,0,27.30,1.72,192,Profile and tilt
+102,1.700000,102,95.416,,Partial cycle,0,27.30,1.78,194,Profile and tilt
+103,1.716667,103,96.352,,Partial cycle,0,27.30,1.78,196,Profile and tilt
+104,1.733333,104,97.287,,Partial cycle,0,27.30,1.78,197,Profile and tilt
+105,1.750000,105,98.223,,Partial cycle,0,27.29,1.79,199,Profile and tilt
+106,1.766667,106,99.158,,Partial cycle,0,27.28,1.81,201,Profile and tilt
+107,1.783333,107,100.094,,Partial cycle,0,27.27,1.90,202,Profile and tilt
+108,1.800000,108,101.029,,Partial cycle,0,27.26,1.91,203,Profile and tilt
+109,1.816667,109,101.964,,Partial cycle,0,27.26,1.91,204,Profile and tilt
+110,1.833333,110,102.900,,Partial cycle,0,27.24,1.91,205,Profile and tilt
+111,1.850000,111,103.835,,Partial cycle,0,27.18,1.91,206,Profile and tilt
+112,1.866667,112,104.771,,Partial cycle,0,27.18,1.91,207,Profile and tilt
+113,1.883333,113,105.706,,Partial cycle,0,27.15,1.91,208,Profile and tilt
+114,1.900000,114,106.642,,Partial cycle,0,26.84,1.90,208,Profile and tilt
+115,1.916667,115,107.577,,Partial cycle,0,26.81,1.90,209,Profile and tilt
+116,1.933333,116,108.513,,Partial cycle,0,26.76,1.90,209,Profile and tilt
+117,1.950000,117,109.448,,Partial cycle,0,26.73,1.79,209,Profile and tilt
+118,1.966667,118,110.384,,Partial cycle,0,26.70,1.78,209,Profile and tilt
+119,1.983333,119,111.319,,Partial cycle,0,26.69,1.75,210,Profile and tilt
+120,2.000000,120,112.254,,Partial cycle,0,26.62,1.66,211,Profile and tilt
+121,2.016667,121,113.190,,Partial cycle,0,26.56,1.55,210,Profile and tilt
+122,2.033333,122,114.125,,Partial cycle,0,26.52,1.41,210,Profile and tilt
+123,2.050000,123,115.061,,Partial cycle,0,26.43,1.40,211,Profile and tilt
+124,2.066667,124,115.996,1,Downstroke,0,26.37,1.15,210,Profile and tilt
+125,2.083333,125,116.932,1,Downstroke,0,26.29,1.06,210,Profile and tilt
+126,2.100000,126,117.867,1,Downstroke,0,26.28,0.95,211,Profile and tilt
+127,2.116667,127,118.803,1,Downstroke,0,26.27,0.93,211,Profile and tilt
+128,2.133333,128,119.738,1,Downstroke,0,26.24,0.92,209,Profile and tilt
+129,2.150000,129,120.674,1,Downstroke,0,26.23,0.84,209,Profile and tilt
+130,2.166667,130,121.609,1,Downstroke,0,26.21,0.84,209,Profile and tilt
+131,2.183333,131,122.544,1,Downstroke,0,26.20,0.66,209,Profile and tilt
+132,2.200000,132,123.480,1,Downstroke,0,26.12,0.53,207,Profile and tilt
+133,2.216667,133,124.415,1,Downstroke,0,26.12,0.45,207,Profile and tilt
+134,2.233333,134,125.351,1,Downstroke,0,26.11,0.44,207,Profile and tilt
+135,2.250000,135,126.286,1,Downstroke,0,26.11,0.28,206,Profile and tilt
+136,2.266667,136,127.222,1,Downstroke,0,26.08,0.18,206,Profile and tilt
+137,2.283333,137,128.157,1,Downstroke,0,25.93,0.05,205,Profile and tilt
+138,2.300000,138,129.093,1,Downstroke,0,25.86,-0.06,204,Profile and tilt
+139,2.316667,139,130.028,1,Downstroke,0,25.65,-0.15,203,Profile and tilt
+140,2.333333,140,130.964,1,Downstroke,0,25.62,-0.18,202,Profile and tilt
+141,2.350000,141,131.899,1,Downstroke,0,25.62,-0.22,201,Profile and tilt
+142,2.366667,142,132.834,1,Downstroke,0,25.62,-0.24,200,Profile and tilt
+143,2.383333,143,133.770,1,Downstroke,0,25.57,-0.24,199,Profile and tilt
+144,2.400000,144,134.705,1,Downstroke,0,25.51,-0.49,199,Profile and tilt
+145,2.416667,145,135.641,1,Downstroke,0,25.51,-0.64,198,Profile and tilt
+146,2.433333,146,136.576,1,Downstroke,0,25.42,-0.77,196,Profile and tilt
+147,2.450000,147,137.512,1,Downstroke,0,25.32,-0.83,196,Profile and tilt
+148,2.466667,148,138.447,1,Downstroke,0,25.15,-0.85,194,Profile and tilt
+149,2.483333,149,139.383,1,Downstroke,0,25.14,-0.86,193,Profile and tilt
+150,2.500000,150,140.318,1,Downstroke,0,25.06,-1.06,192,Profile and tilt
+151,2.516667,151,141.254,1,Downstroke,0,24.73,-1.07,191,Profile and tilt
+152,2.533333,152,142.189,1,Downstroke,0,24.51,-1.11,190,Profile and tilt
+153,2.550000,153,143.124,1,Downstroke,0,24.33,-1.32,189,Profile and tilt
+154,2.566667,154,144.060,1,Downstroke,0,24.12,-1.39,187,Profile and tilt
+155,2.583333,155,144.995,1,Downstroke,0,23.94,-1.40,186,Profile and tilt
+156,2.600000,156,145.931,1,Downstroke,0,23.72,-1.41,185,Profile and tilt
+157,2.616667,157,146.866,1,Downstroke,0,23.63,-1.53,184,Profile and tilt
+158,2.633333,158,147.802,1,Downstroke,0,23.45,-1.55,182,Profile and tilt
+159,2.650000,159,148.737,1,Downstroke,0,23.24,-1.57,181,Profile and tilt
+160,2.666667,160,149.673,1,Downstroke,0,22.99,-1.59,180,Profile and tilt
+161,2.683333,161,150.608,1,Downstroke,0,22.90,-1.62,179,Profile and tilt
+162,2.700000,162,151.543,1,Downstroke,0,22.71,-1.84,177,Profile and tilt
+163,2.716667,163,152.479,1,Downstroke,0,22.54,-1.89,177,Profile and tilt
+164,2.733333,164,153.414,1,Downstroke,0,22.40,-1.95,175,Profile and tilt
+165,2.750000,165,154.350,1,Downstroke,0,22.25,-2.05,174,Profile and tilt
+166,2.766667,166,155.285,1,Downstroke,0,22.06,-2.25,172,Profile and tilt
+167,2.783333,167,156.221,1,Downstroke,0,21.94,-2.27,172,Profile and tilt
+168,2.800000,168,157.156,1,Downstroke,0,21.88,-2.43,171,Profile and tilt
+169,2.816667,169,158.092,1,Downstroke,0,21.81,-2.58,169,Profile and tilt
+170,2.833333,170,159.027,1,Downstroke,0,21.67,-2.96,168,Profile and tilt
+171,2.850000,171,159.963,1,Downstroke,0,21.56,-3.04,167,Profile and tilt
+172,2.866667,172,160.898,1,Downstroke,0,21.34,-3.06,166,Profile and tilt
+173,2.883333,173,161.833,1,Downstroke,0,21.31,-3.06,166,Profile and tilt
+174,2.900000,174,162.769,1,Downstroke,0,21.10,-3.13,166,Profile and tilt
+175,2.916667,175,163.704,1,Downstroke,0,21.10,-3.23,166,Profile and tilt
+176,2.933333,176,164.640,1,Downstroke,0,21.05,-3.30,165,Profile and tilt
+177,2.950000,177,165.575,1,Downstroke,0,21.01,-3.30,166,Profile and tilt
+178,2.966667,178,166.511,1,Downstroke,0,20.99,-3.33,165,Profile and tilt
+179,2.983333,179,167.446,1,Downstroke,0,20.99,-3.36,165,Profile and tilt
+180,3.000000,180,168.382,1,Downstroke,0,20.99,-3.44,164,Profile and tilt
+181,3.016667,181,169.317,1,Downstroke,0,20.99,-3.45,164,Profile and tilt
+182,3.033333,182,170.253,1,Downstroke,0,20.99,-3.50,164,Profile and tilt
+183,3.050000,183,171.188,1,Downstroke,0,20.99,-3.58,163,Profile and tilt
+184,3.066667,184,172.123,1,Downstroke,0,20.99,-3.60,163,Profile and tilt
+185,3.083333,185,173.059,1,Downstroke,0,20.99,-3.64,163,Profile and tilt
+186,3.100000,186,173.994,1,Downstroke,0,21.01,-3.77,163,Profile and tilt
+187,3.116667,187,174.930,1,Downstroke,0,21.05,-3.85,163,Profile and tilt
+188,3.133333,188,175.865,1,Downstroke,0,21.06,-4.11,162,Profile and tilt
+189,3.150000,189,176.801,1,Downstroke,0,21.17,-4.15,161,Profile and tilt
+190,3.166667,190,177.736,1,Downstroke,0,21.19,-4.25,161,Profile and tilt
+191,3.183333,191,178.672,1,Downstroke,0,21.35,-4.25,161,Profile and tilt
+192,3.200000,192,179.607,1,Downstroke,0,21.37,-4.26,161,Profile and tilt
+193,3.216667,193,180.543,1,Downstroke,0,21.43,-4.40,162,Profile and tilt
+194,3.233333,194,181.478,1,Downstroke,0,21.45,-4.49,161,Profile and tilt
+195,3.250000,195,182.413,1,Downstroke,0,21.45,-4.55,162,Profile and tilt
+196,3.266667,196,183.349,1,Downstroke,0,21.50,-4.59,162,Profile and tilt
+197,3.283333,197,184.284,1,Downstroke,0,21.64,-4.78,162,Profile and tilt
+198,3.300000,198,185.220,1,Downstroke,0,21.76,-4.90,163,Profile and tilt
+199,3.316667,199,186.155,1,Downstroke,0,22.04,-4.93,163,Profile and tilt
+200,3.333333,200,187.091,1,Downstroke,0,22.04,-4.99,162,Profile and tilt
+201,3.350000,201,188.026,1,Downstroke,0,22.08,-5.19,163,Profile and tilt
+202,3.366667,202,188.962,1,Downstroke,0,22.12,-5.21,163,Profile and tilt
+203,3.383333,203,189.897,1,Downstroke,0,22.15,-5.24,163,Profile and tilt
+204,3.400000,204,190.833,1,Downstroke,0,22.16,-5.34,162,Profile and tilt
+205,3.416667,205,191.768,1,Downstroke,0,22.41,-5.36,162,Profile and tilt
+206,3.433333,206,192.703,1,Downstroke,0,22.54,-5.36,163,Profile and tilt
+207,3.450000,207,193.639,1,Downstroke,0,22.80,-5.47,163,Profile and tilt
+208,3.466667,208,194.574,1,Downstroke,0,22.99,-5.47,163,Profile and tilt
+209,3.483333,209,195.510,1,Downstroke,0,23.02,-5.54,162,Profile and tilt
+210,3.500000,210,196.445,1,Downstroke,0,23.40,-5.62,162,Profile and tilt
+211,3.516667,211,197.381,1,Downstroke,0,23.56,-5.64,163,Profile and tilt
+212,3.533333,212,198.316,1,Downstroke,0,23.69,-5.73,163,Profile and tilt
+213,3.550000,213,199.252,1,Downstroke,0,23.92,-5.99,162,Profile and tilt
+214,3.566667,214,200.187,1,Downstroke,0,24.03,-6.17,162,Profile and tilt
+215,3.583333,215,201.123,1,Downstroke,0,24.12,-6.35,162,Profile and tilt
+216,3.600000,216,202.058,1,Downstroke,0,24.32,-6.49,162,Profile and tilt
+217,3.616667,217,202.993,1,Downstroke,0,24.33,-6.51,162,Profile and tilt
+218,3.633333,218,203.929,1,Downstroke,0,24.65,-6.62,162,Profile and tilt
+219,3.650000,219,204.864,1,Downstroke,0,24.80,-6.67,162,Profile and tilt
+220,3.666667,220,205.800,1,Downstroke,0,24.85,-6.69,162,Profile and tilt
+221,3.683333,221,206.735,1,Downstroke,0,25.06,-7.03,162,Profile and tilt
+222,3.700000,222,207.671,1,Downstroke,0,25.30,-7.04,162,Profile and tilt
+223,3.716667,223,208.606,1,Downstroke,0,25.58,-7.07,162,Profile and tilt
+224,3.733333,224,209.542,1,Downstroke,0,25.75,-7.10,162,Profile and tilt
+225,3.750000,225,210.477,1,Downstroke,0,26.00,-7.16,162,Profile and tilt
+226,3.766667,226,211.413,1,Downstroke,0,26.23,-7.17,162,Profile and tilt
+227,3.783333,227,212.348,1,Downstroke,0,26.26,-7.21,162,Profile and tilt
+228,3.800000,228,213.283,1,Downstroke,0,26.43,-7.34,162,Profile and tilt
+229,3.816667,229,214.219,1,Downstroke,0,26.56,-7.42,161,Profile and tilt
+230,3.833333,230,215.154,1,Downstroke,0,26.59,-7.50,161,Profile and tilt
+231,3.850000,231,216.090,1,Downstroke,0,26.87,-7.50,161,Profile and tilt
+232,3.866667,232,217.025,1,Downstroke,0,26.89,-7.63,161,Profile and tilt
+233,3.883333,233,217.961,1,Downstroke,0,27.12,-7.64,161,Profile and tilt
+234,3.900000,234,218.896,1,Downstroke,0,27.19,-7.69,161,Profile and tilt
+235,3.916667,235,219.832,1,Downstroke,0,27.24,-7.72,160,Profile and tilt
+236,3.933333,236,220.767,1,Downstroke,0,27.33,-7.79,161,Profile and tilt
+237,3.950000,237,221.703,1,Downstroke,0,27.41,-7.89,160,Profile and tilt
+238,3.966667,238,222.638,1,Downstroke,0,27.63,-7.90,160,Profile and tilt
+239,3.983333,239,223.573,1,Downstroke,0,27.71,-7.97,160,Profile and tilt
+240,4.000000,240,224.509,1,Downstroke,0,27.72,-8.00,160,Profile and tilt
+241,4.016667,241,225.444,1,Downstroke,0,27.72,-8.04,159,Profile and tilt
+242,4.033333,242,226.380,1,Downstroke,0,27.75,-8.05,160,Profile and tilt
+243,4.050000,243,227.315,1,Downstroke,0,27.85,-8.16,159,Profile and tilt
+244,4.066667,244,228.251,1,Downstroke,0,27.87,-8.16,159,Profile and tilt
+245,4.083333,245,229.186,1,Downstroke,0,27.87,-8.17,158,Profile and tilt
+246,4.100000,246,230.122,1,Downstroke,0,27.98,-8.17,159,Profile and tilt
+247,4.116667,247,231.057,1,Downstroke,0,28.05,-8.17,158,Profile and tilt
+248,4.133333,248,231.993,1,Downstroke,0,28.07,-8.17,158,Profile and tilt
+249,4.150000,249,232.928,1,Downstroke,0,28.10,-8.17,157,Profile and tilt
+250,4.166667,250,233.863,1,Downstroke,0,28.10,-8.23,158,Profile and tilt
+251,4.183333,251,234.799,1,Downstroke,0,28.10,-8.17,157,Profile and tilt
+252,4.200000,252,235.734,1,Downstroke,0,28.12,-8.23,157,Profile and tilt
+253,4.216667,253,236.670,1,Downstroke,0,28.14,-8.17,157,Profile and tilt
+254,4.233333,254,237.605,1,Downstroke,0,28.15,-8.17,158,Profile and tilt
+255,4.250000,255,238.541,1,Downstroke,0,28.15,-8.17,157,Profile and tilt
+256,4.266667,256,239.476,1,Downstroke,0,28.15,-8.23,157,Profile and tilt
+257,4.283333,257,240.412,1,Downstroke,0,28.15,-8.23,156,Profile and tilt
+258,4.300000,258,241.347,1,Downstroke,0,28.15,-8.23,156,Profile and tilt
+259,4.316667,259,242.283,1,Downstroke,0,28.15,-8.23,156,Profile and tilt
+260,4.333333,260,243.218,1,Downstroke,0,28.14,-8.23,155,Profile and tilt
+261,4.350000,261,244.153,1,Downstroke,0,28.12,-8.10,155,Profile and tilt
+262,4.366667,262,245.089,1,Downstroke,0,28.12,-8.08,155,Profile and tilt
+263,4.383333,263,246.024,1,Downstroke,0,28.08,-8.07,155,Profile and tilt
+264,4.400000,264,246.960,1,Downstroke,0,28.07,-8.07,154,Profile and tilt
+265,4.416667,265,247.895,1,Downstroke,0,28.06,-8.07,156,Profile and tilt
+266,4.433333,266,248.831,1,Downstroke,0,28.06,-8.05,157,Profile and tilt
+267,4.450000,267,249.766,1,Downstroke,0,28.03,-7.99,158,Profile and tilt
+268,4.466667,268,250.702,1,Downstroke,0,28.02,-7.83,158,Profile and tilt
+269,4.483333,269,251.637,1,Downstroke,0,28.00,-7.80,160,Profile and tilt
+270,4.500000,270,252.572,1,Downstroke,0,27.98,-7.78,160,Profile and tilt
+271,4.516667,271,253.508,1,Downstroke,0,27.94,-7.78,162,Profile and tilt
+272,4.533333,272,254.443,1,Downstroke,0,27.91,-7.70,163,Profile and tilt
+273,4.550000,273,255.379,1,Downstroke,0,27.91,-7.68,164,Profile and tilt
+274,4.566667,274,256.314,1,Downstroke,0,27.91,-7.66,164,Profile and tilt
+275,4.583333,275,257.250,1,Downstroke,0,27.91,-7.64,166,Profile and tilt
+276,4.600000,276,258.185,1,Downstroke,0,27.91,-7.64,167,Profile and tilt
+277,4.616667,277,259.121,1,Downstroke,0,27.91,-7.62,167,Profile and tilt
+278,4.633333,278,260.056,1,Downstroke,0,27.91,-7.58,168,Profile and tilt
+279,4.650000,279,260.992,1,Downstroke,0,27.94,-7.55,169,Profile and tilt
+280,4.666667,280,261.927,1,Downstroke,0,27.94,-7.42,170,Profile and tilt
+281,4.683333,281,262.862,1,Downstroke,0,27.94,-7.38,171,Profile and tilt
+282,4.700000,282,263.798,1,Downstroke,0,27.94,-7.38,172,Profile and tilt
+283,4.716667,283,264.733,1,Downstroke,0,27.95,-7.38,173,Profile and tilt
+284,4.733333,284,265.669,1,Downstroke,0,27.97,-7.35,174,Profile and tilt
+285,4.750000,285,266.604,1,Downstroke,0,28.02,-7.20,175,Profile and tilt
+286,4.766667,286,267.540,1,Downstroke,0,28.09,-7.09,175,Profile and tilt
+287,4.783333,287,268.475,1,Downstroke,0,28.30,-7.07,176,Profile and tilt
+288,4.800000,288,269.411,1,Downstroke,0,28.32,-7.00,177,Profile and tilt
+289,4.816667,289,270.346,1,Downstroke,0,28.35,-6.99,178,Profile and tilt
+290,4.833333,290,271.282,1,Downstroke,0,28.40,-6.95,179,Profile and tilt
+291,4.850000,291,272.217,1,Downstroke,0,28.43,-6.82,180,Profile and tilt
+292,4.866667,292,273.152,1,Downstroke,0,28.44,-6.73,180,Profile and tilt
+293,4.883333,293,274.088,1,Downstroke,0,28.45,-6.60,180,Profile and tilt
+294,4.900000,294,275.023,1,Downstroke,0,28.47,-6.56,181,Profile and tilt
+295,4.916667,295,275.959,1,Downstroke,0,28.62,-6.56,182,Profile and tilt
+296,4.933333,296,276.894,1,Downstroke,0,28.76,-6.55,182,Profile and tilt
+297,4.950000,297,277.830,1,Downstroke,0,28.78,-6.54,183,Profile and tilt
+298,4.966667,298,278.765,1,Downstroke,0,28.78,-6.50,184,Profile and tilt
+299,4.983333,299,279.701,1,Downstroke,0,28.81,-6.35,184,Profile and tilt
+300,5.000000,300,280.636,1,Downstroke,0,28.82,-6.27,185,Profile and tilt
+301,5.016667,301,281.572,1,Downstroke,0,28.82,-6.11,185,Profile and tilt
+302,5.033333,302,282.507,1,Downstroke,0,28.82,-6.09,186,Profile and tilt
+303,5.050000,303,283.442,1,Downstroke,0,28.82,-5.93,186,Profile and tilt
+304,5.066667,304,284.378,1,Downstroke,0,28.82,-5.86,186,Profile and tilt
+305,5.083333,305,285.313,1,Downstroke,0,28.82,-5.73,185,Profile and tilt
+306,5.100000,306,286.249,1,Downstroke,0,28.82,-5.70,186,Profile and tilt
+307,5.116667,307,287.184,1,Downstroke,0,28.82,-5.59,186,Profile and tilt
+308,5.133333,308,288.120,1,Downstroke,0,28.82,-5.51,186,Profile and tilt
+309,5.150000,309,289.055,1,Upstroke,0,28.81,-5.33,187,Profile and tilt
+310,5.166667,310,289.991,1,Upstroke,0,28.81,-5.16,187,Profile and tilt
+311,5.183333,311,290.926,1,Upstroke,0,28.77,-4.98,187,Profile and tilt
+312,5.200000,312,291.862,1,Upstroke,0,28.76,-4.96,186,Profile and tilt
+313,5.216667,313,292.797,1,Upstroke,0,28.70,-4.95,186,Profile and tilt
+314,5.233333,314,293.732,1,Upstroke,0,28.67,-4.95,186,Profile and tilt
+315,5.250000,315,294.668,1,Upstroke,0,28.58,-4.86,186,Profile and tilt
+316,5.266667,316,295.603,1,Upstroke,0,28.53,-4.70,186,Profile and tilt
+317,5.283333,317,296.539,1,Upstroke,0,28.36,-4.67,185,Profile and tilt
+318,5.300000,318,297.474,1,Upstroke,0,28.30,-4.52,184,Profile and tilt
+319,5.316667,319,298.410,1,Upstroke,0,28.14,-3.71,184,Profile and tilt
+320,5.333333,320,299.345,1,Upstroke,0,27.96,-3.67,184,Profile and tilt
+321,5.350000,321,300.281,1,Upstroke,0,27.85,-3.67,184,Profile and tilt
+322,5.366667,322,301.216,1,Upstroke,0,27.72,-3.65,183,Profile and tilt
+323,5.383333,323,302.152,1,Upstroke,0,27.69,-3.56,183,Profile and tilt
+324,5.400000,324,303.087,1,Upstroke,0,27.64,-3.51,182,Profile and tilt
+325,5.416667,325,304.022,1,Upstroke,0,27.39,-3.47,181,Profile and tilt
+326,5.433333,326,304.958,1,Upstroke,0,27.18,-3.43,180,Profile and tilt
+327,5.450000,327,305.893,1,Upstroke,0,26.89,-3.35,179,Profile and tilt
+328,5.466667,328,306.829,1,Upstroke,0,26.79,-3.26,178,Profile and tilt
+329,5.483333,329,307.764,1,Upstroke,0,26.48,-2.28,177,Profile and tilt
+330,5.500000,330,308.700,1,Upstroke,0,26.40,-2.25,176,Profile and tilt
+331,5.516667,331,309.635,1,Upstroke,0,26.24,-2.22,175,Profile and tilt
+332,5.533333,332,310.571,1,Upstroke,0,26.12,-2.14,174,Profile and tilt
+333,5.550000,333,311.506,1,Upstroke,0,25.83,-1.99,173,Profile and tilt
+334,5.566667,334,312.442,1,Upstroke,0,25.50,-1.83,171,Profile and tilt
+335,5.583333,335,313.377,1,Upstroke,0,25.38,-1.73,170,Profile and tilt
+336,5.600000,336,314.312,1,Upstroke,0,25.05,-1.55,169,Profile and tilt
+337,5.616667,337,315.248,1,Upstroke,0,24.89,-1.42,168,Profile and tilt
+338,5.633333,338,316.183,1,Upstroke,0,24.64,-1.34,165,Profile and tilt
+339,5.650000,339,317.119,1,Upstroke,0,24.43,-1.33,164,Profile and tilt
+340,5.666667,340,318.054,1,Upstroke,0,24.06,-1.18,162,Profile and tilt
+341,5.683333,341,318.990,1,Upstroke,0,23.81,-1.09,161,Profile and tilt
+342,5.700000,342,319.925,1,Upstroke,0,23.61,-0.86,159,Profile and tilt
+343,5.716667,343,320.861,1,Upstroke,0,23.45,-0.83,158,Profile and tilt
+344,5.733333,344,321.796,1,Upstroke,0,23.10,-0.80,155,Profile and tilt
+345,5.750000,345,322.732,1,Upstroke,0,22.82,-0.53,154,Profile and tilt
+346,5.766667,346,323.667,1,Upstroke,0,22.36,-0.36,152,Profile and tilt
+347,5.783333,347,324.602,1,Upstroke,0,22.25,-0.06,151,Profile and tilt
+348,5.800000,348,325.538,1,Upstroke,0,22.06,-0.05,149,Profile and tilt
+349,5.816667,349,326.473,1,Upstroke,0,21.79,-0.02,148,Profile and tilt
+350,5.833333,350,327.409,1,Upstroke,0,21.50,0.01,146,Profile and tilt
+351,5.850000,351,328.344,1,Upstroke,0,21.30,0.23,145,Profile and tilt
+352,5.866667,352,329.280,1,Upstroke,0,20.94,0.23,143,Profile and tilt
+353,5.883333,353,330.215,1,Upstroke,0,20.74,0.36,142,Profile and tilt
+354,5.900000,354,331.151,1,Upstroke,0,20.33,0.49,140,Profile and tilt
+355,5.916667,355,332.086,1,Upstroke,0,20.14,0.60,139,Profile and tilt
+356,5.933333,356,333.022,1,Upstroke,0,19.67,0.66,137,Profile and tilt
+357,5.950000,357,333.957,1,Upstroke,0,19.28,0.66,136,Profile and tilt
+358,5.966667,358,334.892,1,Upstroke,0,19.10,0.69,134,Profile and tilt
+359,5.983333,359,335.828,1,Upstroke,0,18.78,0.71,133,Profile and tilt
+360,6.000000,360,336.763,1,Upstroke,0,18.50,0.71,131,Profile and tilt
+361,6.016667,361,337.699,1,Upstroke,0,18.17,0.71,129,Profile and tilt
+362,6.033333,362,338.634,1,Upstroke,0,18.15,0.71,128,Profile and tilt
+363,6.050000,363,339.570,1,Upstroke,0,17.90,0.73,127,Profile and tilt
+364,6.066667,364,340.505,1,Upstroke,0,17.59,0.73,125,Profile and tilt
+365,6.083333,365,341.441,1,Upstroke,0,17.55,0.71,124,Profile and tilt
+366,6.100000,366,342.376,1,Upstroke,0,17.37,0.71,122,Profile and tilt
+367,6.116667,367,343.312,1,Upstroke,0,17.06,0.71,121,Profile and tilt
+368,6.133333,368,344.247,1,Upstroke,0,16.89,0.71,119,Profile and tilt
+369,6.150000,369,345.182,1,Upstroke,0,16.69,0.71,118,Profile and tilt
+370,6.166667,370,346.118,1,Upstroke,0,16.57,0.69,115,Profile and tilt
+371,6.183333,371,347.053,1,Upstroke,0,16.35,0.66,114,Profile and tilt
+372,6.200000,372,347.989,1,Upstroke,0,16.05,0.64,112,Profile and tilt
+373,6.216667,373,348.924,1,Upstroke,0,15.99,0.63,111,Profile and tilt
+374,6.233333,374,349.860,1,Upstroke,0,15.96,0.61,109,Profile and tilt
+375,6.250000,375,350.795,1,Upstroke,0,15.91,0.59,107,Profile and tilt
+376,6.266667,376,351.731,1,Upstroke,0,15.83,0.52,106,Profile and tilt
+377,6.283333,377,352.666,1,Upstroke,0,15.81,0.41,103,Profile and tilt
+378,6.300000,378,353.601,1,Upstroke,0,15.74,0.30,102,Profile and tilt
+379,6.316667,379,354.537,1,Upstroke,0,15.74,0.27,101,Profile and tilt
+380,6.333333,380,355.472,1,Upstroke,0,15.74,0.18,98,Profile and tilt
+381,6.350000,381,356.408,1,Upstroke,0,15.74,0.16,97,Profile and tilt
+382,6.366667,382,357.343,1,Upstroke,0,15.74,0.06,95,Profile and tilt
+383,6.383333,383,358.279,1,Upstroke,0,15.74,0.01,93,Profile and tilt
+384,6.400000,384,359.214,1,Upstroke,0,15.74,-0.04,92,Profile and tilt
+385,6.416667,385,360.150,1,Upstroke,0,15.74,-0.04,90,Profile and tilt
+386,6.433333,386,361.085,1,Upstroke,0,15.74,-0.04,88,Profile and tilt
+387,6.450000,387,362.021,1,Upstroke,0,15.74,-0.05,87,Profile and tilt
+388,6.466667,388,362.956,1,Upstroke,0,15.74,-0.05,87,Profile and tilt
+389,6.483333,389,363.891,1,Upstroke,0,16.01,-0.05,87,Profile and tilt
+390,6.500000,390,364.827,1,Upstroke,0,16.15,-0.05,86,Profile and tilt
+391,6.516667,391,365.762,1,Upstroke,0,16.15,-0.06,86,Profile and tilt
+392,6.533333,392,366.698,1,Upstroke,0,16.29,-0.06,85,Profile and tilt
+393,6.550000,393,367.633,1,Upstroke,0,16.47,-0.06,85,Profile and tilt
+394,6.566667,394,368.569,1,Upstroke,0,16.68,-0.06,86,Profile and tilt
+395,6.583333,395,369.504,1,Upstroke,0,16.78,-0.05,89,Profile and tilt
+396,6.600000,396,370.440,1,Upstroke,0,16.89,-0.05,91,Profile and tilt
+397,6.616667,397,371.375,1,Upstroke,0,17.03,-0.05,93,Profile and tilt
+398,6.633333,398,372.311,1,Upstroke,0,17.10,0.01,95,Profile and tilt
+399,6.650000,399,373.246,1,Upstroke,0,17.34,0.01,98,Profile and tilt
+400,6.666667,400,374.181,1,Upstroke,0,17.54,0.03,101,Profile and tilt
+401,6.683333,401,375.117,1,Upstroke,0,17.61,0.03,103,Profile and tilt
+402,6.700000,402,376.052,1,Upstroke,0,17.85,0.03,106,Profile and tilt
+403,6.716667,403,376.988,1,Upstroke,0,17.93,0.03,108,Profile and tilt
+404,6.733333,404,377.923,1,Upstroke,0,18.03,0.03,111,Profile and tilt
+405,6.750000,405,378.859,1,Upstroke,0,18.30,0.03,113,Profile and tilt
+406,6.766667,406,379.794,1,Upstroke,0,18.42,0.03,116,Profile and tilt
+407,6.783333,407,380.730,1,Upstroke,0,18.66,0.02,118,Profile and tilt
+408,6.800000,408,381.665,1,Upstroke,0,18.77,0.02,121,Profile and tilt
+409,6.816667,409,382.601,1,Upstroke,0,18.77,0.01,124,Profile and tilt
+410,6.833333,410,383.536,1,Upstroke,0,19.20,0.01,126,Profile and tilt
+411,6.850000,411,384.471,1,Upstroke,0,19.25,0.01,129,Profile and tilt
+412,6.866667,412,385.407,1,Upstroke,0,19.35,0.01,132,Profile and tilt
+413,6.883333,413,386.342,1,Upstroke,0,19.62,-0.05,134,Profile and tilt
+414,6.900000,414,387.278,1,Upstroke,0,19.62,-0.05,136,Profile and tilt
+415,6.916667,415,388.213,1,Upstroke,0,19.94,-0.05,139,Profile and tilt
+416,6.933333,416,389.149,1,Upstroke,0,20.06,-0.05,142,Profile and tilt
+417,6.950000,417,390.084,1,Upstroke,0,20.45,-0.05,145,Profile and tilt
+418,6.966667,418,391.020,1,Upstroke,0,20.57,-0.05,147,Profile and tilt
+419,6.983333,419,391.955,1,Upstroke,0,20.67,-0.05,149,Profile and tilt
+420,7.000000,420,392.891,1,Upstroke,0,20.79,0.01,152,Profile and tilt
+421,7.016667,421,393.826,1,Upstroke,0,21.00,0.01,155,Profile and tilt
+422,7.033333,422,394.761,1,Upstroke,0,21.11,0.01,158,Profile and tilt
+423,7.050000,423,395.697,1,Upstroke,0,21.11,0.01,160,Profile and tilt
+424,7.066667,424,396.632,1,Upstroke,0,21.24,0.04,163,Profile and tilt
+425,7.083333,425,397.568,1,Upstroke,0,21.48,0.05,166,Profile and tilt
+426,7.100000,426,398.503,1,Upstroke,0,21.69,0.13,168,Profile and tilt
+427,7.116667,427,399.439,1,Upstroke,0,21.85,0.14,171,Profile and tilt
+428,7.133333,428,400.374,1,Upstroke,0,21.89,0.17,174,Profile and tilt
+429,7.150000,429,401.310,1,Upstroke,0,22.13,0.26,176,Profile and tilt
+430,7.166667,430,402.245,1,Upstroke,0,22.15,0.30,179,Profile and tilt
+431,7.183333,431,403.181,1,Upstroke,0,22.19,0.32,182,Profile and tilt
+432,7.200000,432,404.116,1,Upstroke,0,22.34,0.42,184,Profile and tilt
+433,7.216667,433,405.051,1,Upstroke,0,22.39,0.42,186,Profile and tilt
+434,7.233333,434,405.987,1,Upstroke,0,22.56,0.45,188,Profile and tilt
+435,7.250000,435,406.922,1,Upstroke,0,22.66,0.47,189,Profile and tilt
+436,7.266667,436,407.858,1,Upstroke,0,22.91,0.63,192,Profile and tilt
+437,7.283333,437,408.793,1,Upstroke,0,22.99,0.63,194,Profile and tilt
+438,7.300000,438,409.729,1,Upstroke,0,23.09,0.63,195,Profile and tilt
+439,7.316667,439,410.664,1,Upstroke,0,23.33,0.67,197,Profile and tilt
+440,7.333333,440,411.600,1,Upstroke,0,23.35,0.72,199,Profile and tilt
+441,7.350000,441,412.535,1,Upstroke,0,23.52,0.80,200,Profile and tilt
+442,7.366667,442,413.471,1,Upstroke,0,23.64,0.95,202,Profile and tilt
+443,7.383333,443,414.406,1,Upstroke,0,23.68,0.95,202,Profile and tilt
+444,7.400000,444,415.341,1,Upstroke,0,23.71,1.01,204,Profile and tilt
+445,7.416667,445,416.277,1,Upstroke,0,23.71,1.01,205,Profile and tilt
+446,7.433333,446,417.212,1,Upstroke,0,23.71,1.01,206,Profile and tilt
+447,7.450000,447,418.148,1,Upstroke,0,23.71,1.01,206,Profile and tilt
+448,7.466667,448,419.083,1,Upstroke,0,23.71,1.01,207,Profile and tilt
+449,7.483333,449,420.019,1,Upstroke,0,23.71,1.01,208,Profile and tilt
+450,7.500000,450,420.954,1,Upstroke,0,23.71,1.01,208,Profile and tilt
+451,7.516667,451,421.890,1,Upstroke,0,23.71,1.01,209,Profile and tilt
+452,7.533333,452,422.825,1,Upstroke,0,23.71,1.01,209,Profile and tilt
+453,7.550000,453,423.761,1,Upstroke,0,23.68,1.01,210,Profile and tilt
+454,7.566667,454,424.696,1,Upstroke,0,23.68,1.01,210,Profile and tilt
+455,7.583333,455,425.631,1,Upstroke,0,23.62,1.01,210,Profile and tilt
+456,7.600000,456,426.567,1,Upstroke,0,23.53,1.01,210,Profile and tilt
+457,7.616667,457,427.502,1,Upstroke,0,23.46,0.97,211,Profile and tilt
+458,7.633333,458,428.438,1,Upstroke,0,23.44,0.80,211,Profile and tilt
+459,7.650000,459,429.373,1,Upstroke,0,23.43,0.74,210,Profile and tilt
+460,7.666667,460,430.309,2,Downstroke,0,23.42,0.68,211,Profile and tilt
+461,7.683333,461,431.244,2,Downstroke,0,23.42,0.55,211,Profile and tilt
+462,7.700000,462,432.180,2,Downstroke,0,23.41,0.38,211,Profile and tilt
+463,7.716667,463,433.115,2,Downstroke,0,23.40,0.29,210,Profile and tilt
+464,7.733333,464,434.051,2,Downstroke,0,23.39,0.22,210,Profile and tilt
+465,7.750000,465,434.986,2,Downstroke,0,23.36,0.06,210,Profile and tilt
+466,7.766667,466,435.921,2,Downstroke,0,23.35,-0.05,209,Profile and tilt
+467,7.783333,467,436.857,2,Downstroke,0,23.35,-0.19,209,Profile and tilt
+468,7.800000,468,437.792,2,Downstroke,0,23.33,-0.19,208,Profile and tilt
+469,7.816667,469,438.728,2,Downstroke,0,23.25,-0.19,207,Profile and tilt
+470,7.833333,470,439.663,2,Downstroke,0,23.16,-0.21,207,Profile and tilt
+471,7.850000,471,440.599,2,Downstroke,0,23.12,-0.22,207,Profile and tilt
+472,7.866667,472,441.534,2,Downstroke,0,23.12,-0.40,206,Profile and tilt
+473,7.883333,473,442.470,2,Downstroke,0,23.02,-0.42,205,Profile and tilt
+474,7.900000,474,443.405,2,Downstroke,0,22.98,-0.56,204,Profile and tilt
+475,7.916667,475,444.341,2,Downstroke,0,22.96,-0.72,204,Profile and tilt
+476,7.933333,476,445.276,2,Downstroke,0,22.95,-0.77,203,Profile and tilt
+477,7.950000,477,446.211,2,Downstroke,0,22.94,-0.78,203,Profile and tilt
+478,7.966667,478,447.147,2,Downstroke,0,22.82,-0.97,202,Profile and tilt
+479,7.983333,479,448.082,2,Downstroke,0,22.81,-1.09,201,Profile and tilt
+480,8.000000,480,449.018,2,Downstroke,0,22.71,-1.25,200,Profile and tilt
+481,8.016667,481,449.953,2,Downstroke,0,22.67,-1.30,199,Profile and tilt
+482,8.033333,482,450.889,2,Downstroke,0,22.67,-1.38,199,Profile and tilt
+483,8.050000,483,451.824,2,Downstroke,0,22.64,-1.45,198,Profile and tilt
+484,8.066667,484,452.760,2,Downstroke,0,22.64,-1.51,197,Profile and tilt
+485,8.083333,485,453.695,2,Downstroke,0,22.63,-1.52,196,Profile and tilt
+486,8.100000,486,454.630,2,Downstroke,0,22.62,-1.56,195,Profile and tilt
+487,8.116667,487,455.566,2,Downstroke,0,22.62,-1.60,194,Profile and tilt
+488,8.133333,488,456.501,2,Downstroke,0,22.62,-1.61,194,Profile and tilt
+489,8.150000,489,457.437,2,Downstroke,0,22.62,-1.95,192,Profile and tilt
+490,8.166667,490,458.372,2,Downstroke,0,22.62,-2.01,191,Profile and tilt
+491,8.183333,491,459.308,2,Downstroke,0,22.62,-2.07,191,Profile and tilt
+492,8.200000,492,460.243,2,Downstroke,0,22.62,-2.07,189,Profile and tilt
+493,8.216667,493,461.179,2,Downstroke,0,22.62,-2.22,188,Profile and tilt
+494,8.233333,494,462.114,2,Downstroke,0,22.63,-2.22,187,Profile and tilt
+495,8.250000,495,463.050,2,Downstroke,0,22.63,-2.27,186,Profile and tilt
+496,8.266667,496,463.985,2,Downstroke,0,22.63,-2.32,184,Profile and tilt
+497,8.283333,497,464.920,2,Downstroke,0,22.63,-2.41,184,Profile and tilt
+498,8.300000,498,465.856,2,Downstroke,0,22.64,-2.47,183,Profile and tilt
+499,8.316667,499,466.791,2,Downstroke,0,22.65,-2.50,181,Profile and tilt
+500,8.333333,500,467.727,2,Downstroke,0,22.65,-2.58,181,Profile and tilt
+501,8.350000,501,468.662,2,Downstroke,0,22.67,-2.69,179,Profile and tilt
+502,8.366667,502,469.598,2,Downstroke,0,22.67,-3.13,178,Profile and tilt
+503,8.383333,503,470.533,2,Downstroke,0,22.77,-3.14,177,Profile and tilt
+504,8.400000,504,471.469,2,Downstroke,0,22.91,-3.19,175,Profile and tilt
+505,8.416667,505,472.404,2,Downstroke,0,22.93,-3.40,175,Profile and tilt
+506,8.433333,506,473.340,2,Downstroke,0,23.06,-3.42,173,Profile and tilt
+507,8.450000,507,474.275,2,Downstroke,0,23.06,-3.42,172,Profile and tilt
+508,8.466667,508,475.210,2,Downstroke,0,23.16,-3.42,171,Profile and tilt
+509,8.483333,509,476.146,2,Downstroke,0,23.21,-3.68,170,Profile and tilt
+510,8.500000,510,477.081,2,Downstroke,0,23.21,-3.79,169,Profile and tilt
+511,8.516667,511,478.017,2,Downstroke,0,23.23,-3.81,167,Profile and tilt
+512,8.533333,512,478.952,2,Downstroke,0,23.26,-3.87,166,Profile and tilt
+513,8.550000,513,479.888,2,Downstroke,0,23.29,-3.90,165,Profile and tilt
+514,8.566667,514,480.823,2,Downstroke,0,23.37,-3.90,164,Profile and tilt
+515,8.583333,515,481.759,2,Downstroke,0,23.52,-3.96,163,Profile and tilt
+516,8.600000,516,482.694,2,Downstroke,0,23.55,-4.01,162,Profile and tilt
+517,8.616667,517,483.630,2,Downstroke,0,23.63,-4.08,160,Profile and tilt
+518,8.633333,518,484.565,2,Downstroke,0,23.70,-4.24,160,Profile and tilt
+519,8.650000,519,485.500,2,Downstroke,0,23.71,-4.24,160,Profile and tilt
+520,8.666667,520,486.436,2,Downstroke,0,23.75,-4.43,160,Profile and tilt
+521,8.683333,521,487.371,2,Downstroke,0,23.88,-4.72,159,Profile and tilt
+522,8.700000,522,488.307,2,Downstroke,0,24.11,-5.14,158,Profile and tilt
+523,8.716667,523,489.242,2,Downstroke,0,24.31,-5.15,158,Profile and tilt
+524,8.733333,524,490.178,2,Downstroke,0,24.66,-5.36,159,Profile and tilt
+525,8.750000,525,491.113,2,Downstroke,0,24.92,-5.38,158,Profile and tilt
+526,8.766667,526,492.049,2,Downstroke,0,25.04,-5.40,157,Profile and tilt
+527,8.783333,527,492.984,2,Downstroke,0,25.10,-5.49,158,Profile and tilt
+528,8.800000,528,493.920,2,Downstroke,0,25.12,-5.83,157,Profile and tilt
+529,8.816667,529,494.855,2,Downstroke,0,25.20,-5.91,157,Profile and tilt
+530,8.833333,530,495.790,2,Downstroke,0,25.28,-6.13,156,Profile and tilt
+531,8.850000,531,496.726,2,Downstroke,0,25.34,-6.32,156,Profile and tilt
+532,8.866667,532,497.661,2,Downstroke,0,25.37,-6.43,156,Profile and tilt
+533,8.883333,533,498.597,2,Downstroke,0,25.40,-6.66,155,Profile and tilt
+534,8.900000,534,499.532,2,Downstroke,0,25.49,-6.66,156,Profile and tilt
+535,8.916667,535,500.468,2,Downstroke,0,25.75,-6.78,155,Profile and tilt
+536,8.933333,536,501.403,2,Downstroke,0,25.77,-6.81,154,Profile and tilt
+537,8.950000,537,502.339,2,Downstroke,0,25.86,-6.87,154,Profile and tilt
+538,8.966667,538,503.274,2,Downstroke,0,25.92,-6.93,153,Profile and tilt
+539,8.983333,539,504.210,2,Downstroke,0,26.03,-6.95,154,Profile and tilt
+540,9.000000,540,505.145,2,Downstroke,0,26.17,-7.22,153,Profile and tilt
+541,9.016667,541,506.080,2,Downstroke,0,26.21,-7.26,152,Profile and tilt
+542,9.033333,542,507.016,2,Downstroke,0,26.24,-7.27,152,Profile and tilt
+543,9.050000,543,507.951,2,Downstroke,0,26.27,-7.35,151,Profile and tilt
+544,9.066667,544,508.887,2,Downstroke,0,26.27,-7.49,151,Profile and tilt
+545,9.083333,545,509.822,2,Downstroke,0,26.27,-7.53,152,Profile and tilt
+546,9.100000,546,510.758,2,Downstroke,0,26.27,-7.61,151,Profile and tilt
+547,9.116667,547,511.693,2,Downstroke,0,26.27,-7.67,151,Profile and tilt
+548,9.133333,548,512.629,2,Downstroke,0,26.27,-7.67,151,Profile and tilt
+549,9.150000,549,513.564,2,Downstroke,0,26.27,-7.77,152,Profile and tilt
+550,9.166667,550,514.500,2,Downstroke,0,26.27,-7.78,151,Profile and tilt
+551,9.183333,551,515.435,2,Downstroke,0,26.24,-7.80,151,Profile and tilt
+552,9.200000,552,516.370,2,Downstroke,0,26.21,-7.78,152,Profile and tilt
+553,9.216667,553,517.306,2,Downstroke,0,26.21,-7.77,151,Profile and tilt
+554,9.233333,554,518.241,2,Downstroke,0,26.17,-7.77,151,Profile and tilt
+555,9.250000,555,519.177,2,Downstroke,0,26.17,-7.78,151,Profile and tilt
+556,9.266667,556,520.112,2,Downstroke,0,26.16,-7.78,151,Profile and tilt
+557,9.283333,557,521.048,2,Downstroke,0,26.07,-7.80,151,Profile and tilt
+558,9.300000,558,521.983,2,Downstroke,0,26.04,-7.80,151,Profile and tilt
+559,9.316667,559,522.919,2,Downstroke,0,25.95,-7.80,151,Profile and tilt
+560,9.333333,560,523.854,2,Downstroke,0,25.92,-7.78,151,Profile and tilt
+561,9.350000,561,524.790,2,Downstroke,0,25.91,-7.77,150,Profile and tilt
+562,9.366667,562,525.725,2,Downstroke,0,25.91,-7.78,151,Profile and tilt
+563,9.383333,563,526.660,2,Downstroke,0,25.88,-7.80,151,Profile and tilt
+564,9.400000,564,527.596,2,Downstroke,0,25.84,-7.81,150,Profile and tilt
+565,9.416667,565,528.531,2,Downstroke,0,25.79,-7.80,151,Profile and tilt
+566,9.433333,566,529.467,2,Downstroke,0,25.79,-7.81,150,Profile and tilt
+567,9.450000,567,530.402,2,Downstroke,0,25.79,-7.81,151,Profile and tilt
+568,9.466667,568,531.338,2,Downstroke,0,25.58,-7.81,150,Profile and tilt
+569,9.483333,569,532.273,2,Downstroke,0,25.47,-7.81,151,Profile and tilt
+570,9.500000,570,533.209,2,Downstroke,0,25.46,-7.81,150,Profile and tilt
+571,9.516667,571,534.144,2,Downstroke,0,25.41,-7.81,151,Profile and tilt
+572,9.533333,572,535.080,2,Downstroke,0,25.38,-7.81,150,Profile and tilt
+573,9.550000,573,536.015,2,Downstroke,0,25.21,-7.81,150,Profile and tilt
+574,9.566667,574,536.950,2,Downstroke,0,25.13,-7.81,149,Profile and tilt
+575,9.583333,575,537.886,2,Downstroke,0,25.12,-7.80,150,Profile and tilt
+576,9.600000,576,538.821,2,Downstroke,0,25.07,-7.76,149,Profile and tilt
+577,9.616667,577,539.757,2,Downstroke,0,25.04,-7.76,149,Profile and tilt
+578,9.633333,578,540.692,2,Downstroke,0,25.02,-7.75,149,Profile and tilt
+579,9.650000,579,541.628,2,Downstroke,0,25.01,-7.75,149,Profile and tilt
+580,9.666667,580,542.563,2,Downstroke,0,25.00,-7.67,148,Profile and tilt
+581,9.683333,581,543.499,2,Downstroke,0,24.98,-7.75,148,Profile and tilt
+582,9.700000,582,544.434,2,Downstroke,0,24.92,-7.75,148,Profile and tilt
+583,9.716667,583,545.370,2,Downstroke,0,24.84,-7.64,148,Profile and tilt
+584,9.733333,584,546.305,2,Downstroke,0,24.70,-7.64,147,Profile and tilt
+585,9.750000,585,547.240,2,Downstroke,0,24.54,-7.64,148,Profile and tilt
+586,9.766667,586,548.176,2,Downstroke,0,24.46,-7.65,147,Profile and tilt
+587,9.783333,587,549.111,2,Downstroke,0,24.38,-7.65,147,Profile and tilt
+588,9.800000,588,550.047,2,Downstroke,0,24.38,-7.64,147,Profile and tilt
+589,9.816667,589,550.982,2,Downstroke,0,24.33,-7.65,146,Profile and tilt
+590,9.833333,590,551.918,2,Downstroke,0,24.19,-7.75,146,Profile and tilt
+591,9.850000,591,552.853,2,Downstroke,0,24.11,-7.65,146,Profile and tilt
+592,9.866667,592,553.789,2,Downstroke,0,24.01,-7.63,147,Profile and tilt
+593,9.883333,593,554.724,2,Downstroke,0,23.86,-7.62,146,Profile and tilt
+594,9.900000,594,555.659,2,Downstroke,0,23.81,-7.62,145,Profile and tilt
+595,9.916667,595,556.595,2,Downstroke,0,23.64,-7.63,145,Profile and tilt
+596,9.933333,596,557.530,2,Downstroke,0,23.54,-7.63,146,Profile and tilt
+597,9.950000,597,558.466,2,Downstroke,0,23.52,-7.63,147,Profile and tilt
+598,9.966667,598,559.401,2,Downstroke,0,23.33,-7.63,148,Profile and tilt
+599,9.983333,599,560.337,2,Downstroke,0,23.15,-7.63,149,Profile and tilt
+600,10.000000,600,561.272,2,Downstroke,0,23.11,-7.62,151,Profile and tilt
+601,10.016667,601,562.208,2,Downstroke,0,23.09,-7.58,152,Profile and tilt
+602,10.033333,602,563.143,2,Downstroke,0,23.03,-7.57,153,Profile and tilt
+603,10.050000,603,564.079,2,Downstroke,0,22.91,-7.55,154,Profile and tilt
+604,10.066667,604,565.014,2,Downstroke,0,22.86,-7.40,155,Profile and tilt
+605,10.083333,605,565.949,2,Downstroke,0,22.80,-7.29,157,Profile and tilt
+606,10.100000,606,566.885,2,Downstroke,0,22.80,-7.15,158,Profile and tilt
+607,10.116667,607,567.820,2,Downstroke,0,22.60,-7.13,160,Profile and tilt
+608,10.133333,608,568.756,2,Downstroke,0,22.53,-7.11,161,Profile and tilt
+609,10.150000,609,569.691,2,Downstroke,0,22.47,-7.10,162,Profile and tilt
+610,10.166667,610,570.627,2,Downstroke,0,22.33,-7.03,163,Profile and tilt
+611,10.183333,611,571.562,2,Downstroke,0,22.21,-6.99,164,Profile and tilt
+612,10.200000,612,572.498,2,Downstroke,0,22.20,-6.93,165,Profile and tilt
+613,10.216667,613,573.433,2,Downstroke,0,22.07,-6.92,166,Profile and tilt
+614,10.233333,614,574.369,2,Downstroke,0,22.03,-6.81,168,Profile and tilt
+615,10.250000,615,575.304,2,Downstroke,0,21.82,-6.76,168,Profile and tilt
+616,10.266667,616,576.239,2,Downstroke,0,21.62,-6.50,171,Profile and tilt
+617,10.283333,617,577.175,2,Downstroke,0,21.48,-6.46,171,Profile and tilt
+618,10.300000,618,578.110,2,Downstroke,0,21.23,-6.40,171,Profile and tilt
+619,10.316667,619,579.046,2,Downstroke,0,21.12,-6.04,173,Profile and tilt
+620,10.333333,620,579.981,2,Downstroke,0,21.09,-5.99,173,Profile and tilt
+621,10.350000,621,580.917,2,Downstroke,0,20.96,-5.97,175,Profile and tilt
+622,10.366667,622,581.852,2,Downstroke,0,20.77,-5.88,176,Profile and tilt
+623,10.383333,623,582.788,2,Downstroke,0,20.70,-5.81,177,Profile and tilt
+624,10.400000,624,583.723,2,Downstroke,0,20.61,-5.69,177,Profile and tilt
+625,10.416667,625,584.659,2,Downstroke,0,20.56,-5.35,178,Profile and tilt
+626,10.433333,626,585.594,2,Downstroke,0,20.43,-5.28,179,Profile and tilt
+627,10.450000,627,586.529,2,Downstroke,0,20.32,-5.05,180,Profile and tilt
+628,10.466667,628,587.465,2,Downstroke,0,20.17,-4.96,180,Profile and tilt
+629,10.483333,629,588.400,2,Downstroke,0,20.16,-4.79,182,Profile and tilt
+630,10.500000,630,589.336,2,Downstroke,0,20.03,-4.79,182,Profile and tilt
+631,10.516667,631,590.271,2,Downstroke,0,20.00,-4.78,183,Profile and tilt
+632,10.533333,632,591.207,2,Downstroke,0,19.86,-4.78,183,Profile and tilt
+633,10.550000,633,592.142,2,Downstroke,0,19.72,-4.75,183,Profile and tilt
+634,10.566667,634,593.078,2,Downstroke,0,19.58,-4.71,183,Profile and tilt
+635,10.583333,635,594.013,2,Downstroke,0,19.56,-4.51,185,Profile and tilt
+636,10.600000,636,594.949,2,Downstroke,0,19.38,-4.49,185,Profile and tilt
+637,10.616667,637,595.884,2,Downstroke,0,19.33,-4.41,185,Profile and tilt
+638,10.633333,638,596.819,2,Downstroke,0,19.26,-4.19,185,Profile and tilt
+639,10.650000,639,597.755,2,Downstroke,0,19.22,-4.17,185,Profile and tilt
+640,10.666667,640,598.690,2,Downstroke,0,19.16,-4.15,186,Profile and tilt
+641,10.683333,641,599.626,2,Downstroke,0,19.14,-4.05,187,Profile and tilt
+642,10.700000,642,600.561,2,Downstroke,0,19.14,-3.70,186,Profile and tilt
+643,10.716667,643,601.497,2,Downstroke,0,19.04,-3.51,186,Profile and tilt
+644,10.733333,644,602.432,2,Downstroke,0,19.02,-3.36,186,Profile and tilt
+645,10.750000,645,603.368,2,Downstroke,0,19.02,-2.98,186,Profile and tilt
+646,10.766667,646,604.303,2,Upstroke,0,19.02,-2.87,187,Profile and tilt
+647,10.783333,647,605.239,2,Upstroke,0,19.02,-2.87,187,Profile and tilt
+648,10.800000,648,606.174,2,Upstroke,0,19.02,-2.81,187,Profile and tilt
+649,10.816667,649,607.109,2,Upstroke,0,19.02,-2.44,186,Profile and tilt
+650,10.833333,650,608.045,2,Upstroke,0,19.02,-2.38,187,Profile and tilt
+651,10.850000,651,608.980,2,Upstroke,0,19.02,-2.29,186,Profile and tilt
+652,10.866667,652,609.916,2,Upstroke,0,19.02,-2.29,185,Profile and tilt
+653,10.883333,653,610.851,2,Upstroke,0,19.02,-2.25,185,Profile and tilt
+654,10.900000,654,611.787,2,Upstroke,0,19.04,-2.23,185,Profile and tilt
+655,10.916667,655,612.722,2,Upstroke,0,19.31,-2.16,185,Profile and tilt
+656,10.933333,656,613.658,2,Upstroke,0,19.50,-2.10,185,Profile and tilt
+657,10.950000,657,614.593,2,Upstroke,0,19.75,-2.09,184,Profile and tilt
+658,10.966667,658,615.529,2,Upstroke,0,19.89,-2.05,184,Profile and tilt
+659,10.983333,659,616.464,2,Upstroke,0,20.06,-2.02,182,Profile and tilt
+660,11.000000,660,617.399,2,Upstroke,0,20.12,-1.99,182,Profile and tilt
+661,11.016667,661,618.335,2,Upstroke,0,20.43,-1.90,182,Profile and tilt
+662,11.033333,662,619.270,2,Upstroke,0,20.65,-1.88,180,Profile and tilt
+663,11.050000,663,620.206,2,Upstroke,0,21.12,-1.87,179,Profile and tilt
+664,11.066667,664,621.141,2,Upstroke,0,21.48,-1.87,178,Profile and tilt
+665,11.083333,665,622.077,2,Upstroke,0,21.61,-1.74,178,Profile and tilt
+666,11.100000,666,623.012,2,Upstroke,0,21.92,-1.71,177,Profile and tilt
+667,11.116667,667,623.948,2,Upstroke,0,22.29,-1.71,175,Profile and tilt
+668,11.133333,668,624.883,2,Upstroke,0,22.38,-1.71,174,Profile and tilt
+669,11.150000,669,625.819,2,Upstroke,0,22.79,-1.57,173,Profile and tilt
+670,11.166667,670,626.754,2,Upstroke,0,22.98,-1.55,171,Profile and tilt
+671,11.183333,671,627.689,2,Upstroke,0,23.37,-1.49,170,Profile and tilt
+672,11.200000,672,628.625,2,Upstroke,0,23.65,-1.49,169,Profile and tilt
+673,11.216667,673,629.560,2,Upstroke,0,23.95,-1.46,167,Profile and tilt
+674,11.233333,674,630.496,2,Upstroke,0,24.21,-1.45,166,Profile and tilt
+675,11.250000,675,631.431,2,Upstroke,0,24.30,-1.45,164,Profile and tilt
+676,11.266667,676,632.367,2,Upstroke,0,24.60,-1.44,163,Profile and tilt
+677,11.283333,677,633.302,2,Upstroke,0,24.98,-1.41,161,Profile and tilt
+678,11.300000,678,634.238,2,Upstroke,0,25.20,-1.41,159,Profile and tilt
+679,11.316667,679,635.173,2,Upstroke,0,25.64,-1.38,158,Profile and tilt
+680,11.333333,680,636.109,2,Upstroke,0,25.79,-1.38,156,Profile and tilt
+681,11.350000,681,637.044,2,Upstroke,0,26.17,-1.37,155,Profile and tilt
+682,11.366667,682,637.979,2,Upstroke,0,26.36,-1.34,153,Profile and tilt
+683,11.383333,683,638.915,2,Upstroke,0,26.71,-1.34,151,Profile and tilt
+684,11.400000,684,639.850,2,Upstroke,0,27.05,-1.32,150,Profile and tilt
+685,11.416667,685,640.786,2,Upstroke,0,27.19,-1.31,149,Profile and tilt
+686,11.433333,686,641.721,2,Upstroke,0,27.37,-1.31,147,Profile and tilt
+687,11.450000,687,642.657,2,Upstroke,0,27.63,-1.31,146,Profile and tilt
+688,11.466667,688,643.592,2,Upstroke,0,27.96,-1.30,144,Profile and tilt
+689,11.483333,689,644.528,2,Upstroke,0,28.07,-1.30,142,Profile and tilt
+690,11.500000,690,645.463,2,Upstroke,0,28.40,-1.28,142,Profile and tilt
+691,11.516667,691,646.399,2,Upstroke,0,28.50,-1.28,140,Profile and tilt
+692,11.533333,692,647.334,2,Upstroke,0,28.56,-1.28,138,Profile and tilt
+693,11.550000,693,648.269,2,Upstroke,0,28.79,-1.28,138,Profile and tilt
+694,11.566667,694,649.205,2,Upstroke,0,29.07,-1.28,136,Profile and tilt
+695,11.583333,695,650.140,2,Upstroke,0,29.08,-1.28,135,Profile and tilt
+696,11.600000,696,651.076,2,Upstroke,0,29.18,-1.28,133,Profile and tilt
+697,11.616667,697,652.011,2,Upstroke,0,29.28,-1.28,132,Profile and tilt
+698,11.633333,698,652.947,2,Upstroke,0,29.35,-1.28,130,Profile and tilt
+699,11.650000,699,653.882,2,Upstroke,0,29.51,-1.28,129,Profile and tilt
+700,11.666667,700,654.818,2,Upstroke,0,29.61,-1.30,128,Profile and tilt
+701,11.683333,701,655.753,2,Upstroke,0,29.63,-1.28,127,Profile and tilt
+702,11.700000,702,656.688,2,Upstroke,0,29.66,-1.28,125,Profile and tilt
+703,11.716667,703,657.624,2,Upstroke,0,29.76,-1.34,123,Profile and tilt
+704,11.733333,704,658.559,2,Upstroke,0,29.99,-1.34,121,Profile and tilt
+705,11.750000,705,659.495,2,Upstroke,0,30.00,-1.37,120,Profile and tilt
+706,11.766667,706,660.430,2,Upstroke,0,30.25,-1.38,118,Profile and tilt
+707,11.783333,707,661.366,2,Upstroke,0,30.32,-1.50,116,Profile and tilt
+708,11.800000,708,662.301,2,Upstroke,0,30.32,-1.51,115,Profile and tilt
+709,11.816667,709,663.237,2,Upstroke,0,30.33,-1.51,113,Profile and tilt
+710,11.833333,710,664.172,2,Upstroke,0,30.33,-1.51,111,Profile and tilt
+711,11.850000,711,665.108,2,Upstroke,0,30.33,-1.55,109,Profile and tilt
+712,11.866667,712,666.043,2,Upstroke,0,30.33,-1.57,108,Profile and tilt
+713,11.883333,713,666.978,2,Upstroke,0,30.33,-1.59,106,Profile and tilt
+714,11.900000,714,667.914,2,Upstroke,0,30.33,-1.59,104,Profile and tilt
+715,11.916667,715,668.849,2,Upstroke,0,30.33,-1.60,103,Profile and tilt
+716,11.933333,716,669.785,2,Upstroke,0,30.33,-1.61,100,Profile and tilt
+717,11.950000,717,670.720,2,Upstroke,0,30.32,-1.60,98,Profile and tilt
+718,11.966667,718,671.656,2,Upstroke,0,30.32,-1.60,97,Profile and tilt
+719,11.983333,719,672.591,2,Upstroke,0,30.32,-1.59,96,Profile and tilt
+720,12.000000,720,673.527,2,Upstroke,0,30.32,-1.59,94,Profile and tilt
+721,12.016667,721,674.462,2,Upstroke,0,30.32,-1.59,92,Profile and tilt
+722,12.033333,722,675.398,2,Upstroke,0,30.28,-1.59,89,Profile and tilt
+723,12.050000,723,676.333,2,Upstroke,0,30.24,-1.59,87,Profile and tilt
+724,12.066667,724,677.268,2,Upstroke,0,30.22,-1.59,85,Profile and tilt
+725,12.083333,725,678.204,2,Upstroke,0,30.21,-1.57,82,Profile and tilt
+726,12.100000,726,679.139,2,Upstroke,0,30.18,-1.57,80,Profile and tilt
+727,12.116667,727,680.075,2,Upstroke,0,30.14,-1.54,79,Profile and tilt
+728,12.133333,728,681.010,2,Upstroke,0,30.12,-1.51,77,Profile and tilt
+729,12.150000,729,681.946,2,Upstroke,0,30.09,-1.51,76,Profile and tilt
+730,12.166667,730,682.881,2,Upstroke,0,30.06,-1.51,76,Profile and tilt
+731,12.183333,731,683.817,2,Upstroke,0,30.06,-1.51,76,Profile and tilt
+732,12.200000,732,684.752,2,Upstroke,0,30.00,-1.49,76,Profile and tilt
+733,12.216667,733,685.688,2,Upstroke,0,29.99,-1.41,77,Profile and tilt
+734,12.233333,734,686.623,2,Upstroke,0,29.79,-1.26,79,Profile and tilt
+735,12.250000,735,687.558,2,Upstroke,0,29.74,-1.26,81,Profile and tilt
+736,12.266667,736,688.494,2,Upstroke,0,29.74,-1.26,84,Profile and tilt
+737,12.283333,737,689.429,2,Upstroke,0,29.73,-1.25,86,Profile and tilt
+738,12.300000,738,690.365,2,Upstroke,0,29.67,-1.14,87,Profile and tilt
+739,12.316667,739,691.300,2,Upstroke,0,29.66,-0.95,90,Profile and tilt
+740,12.333333,740,692.236,2,Upstroke,0,29.66,-0.94,92,Profile and tilt
+741,12.350000,741,693.171,2,Upstroke,0,29.63,-0.87,94,Profile and tilt
+742,12.366667,742,694.107,2,Upstroke,0,29.62,-0.86,96,Profile and tilt
+743,12.383333,743,695.042,2,Upstroke,0,29.60,-0.84,98,Profile and tilt
+744,12.400000,744,695.978,2,Upstroke,0,29.56,-0.84,100,Profile and tilt
+745,12.416667,745,696.913,2,Upstroke,0,29.53,-0.80,102,Profile and tilt
+746,12.433333,746,697.848,2,Upstroke,0,29.52,-0.76,104,Profile and tilt
+747,12.450000,747,698.784,2,Upstroke,0,29.49,-0.73,106,Profile and tilt
+748,12.466667,748,699.719,2,Upstroke,0,29.47,-0.72,108,Profile and tilt
+749,12.483333,749,700.655,2,Upstroke,0,29.47,-0.71,110,Profile and tilt
+750,12.500000,750,701.590,2,Upstroke,0,29.45,-0.71,112,Profile and tilt
+751,12.516667,751,702.526,2,Upstroke,0,29.43,-0.68,114,Profile and tilt
+752,12.533333,752,703.461,2,Upstroke,0,29.43,-0.68,116,Profile and tilt
+753,12.550000,753,704.397,2,Upstroke,0,29.40,-0.53,119,Profile and tilt
+754,12.566667,754,705.332,2,Upstroke,0,29.38,-0.45,120,Profile and tilt
+755,12.583333,755,706.268,2,Upstroke,0,29.37,-0.42,123,Profile and tilt
+756,12.600000,756,707.203,2,Upstroke,0,29.36,-0.39,124,Profile and tilt
+757,12.616667,757,708.138,2,Upstroke,0,29.34,-0.35,126,Profile and tilt
+758,12.633333,758,709.074,2,Upstroke,0,29.29,-0.27,128,Profile and tilt
+759,12.650000,759,710.009,2,Upstroke,0,29.24,-0.27,131,Profile and tilt
+760,12.666667,760,710.945,2,Upstroke,0,29.24,0.25,132,Profile and tilt
+761,12.683333,761,711.880,2,Upstroke,0,29.24,0.29,135,Profile and tilt
+762,12.700000,762,712.816,2,Upstroke,0,29.24,0.35,136,Profile and tilt
+763,12.716667,763,713.751,2,Upstroke,0,29.24,0.35,139,Profile and tilt
+764,12.733333,764,714.687,2,Upstroke,0,29.19,0.37,141,Profile and tilt
+765,12.750000,765,715.622,2,Upstroke,0,29.19,0.42,143,Profile and tilt
+766,12.766667,766,716.558,2,Upstroke,0,29.19,0.48,145,Profile and tilt
+767,12.783333,767,717.493,2,Upstroke,0,29.19,0.50,147,Profile and tilt
+768,12.800000,768,718.428,2,Upstroke,0,29.19,0.57,150,Profile and tilt
+769,12.816667,769,719.364,2,Upstroke,0,29.24,0.59,152,Profile and tilt
+770,12.833333,770,720.299,2,Upstroke,0,29.25,0.63,154,Profile and tilt
+771,12.850000,771,721.235,2,Upstroke,0,29.25,0.67,156,Profile and tilt
+772,12.866667,772,722.170,2,Upstroke,0,29.25,0.70,160,Profile and tilt
+773,12.883333,773,723.106,2,Upstroke,0,29.26,0.71,162,Profile and tilt
+774,12.900000,774,724.041,2,Upstroke,0,29.27,0.72,165,Profile and tilt
+775,12.916667,775,724.977,2,Upstroke,0,29.31,0.75,167,Profile and tilt
+776,12.933333,776,725.912,2,Upstroke,0,29.32,0.77,170,Profile and tilt
+777,12.950000,777,726.848,2,Upstroke,0,29.32,0.84,172,Profile and tilt
+778,12.966667,778,727.783,2,Upstroke,0,29.32,0.92,174,Profile and tilt
+779,12.983333,779,728.718,2,Upstroke,0,29.32,1.11,176,Profile and tilt
+780,13.000000,780,729.654,2,Upstroke,0,29.32,1.12,179,Profile and tilt
+781,13.016667,781,730.589,2,Upstroke,0,29.31,1.22,181,Profile and tilt
+782,13.033333,782,731.525,2,Upstroke,0,29.27,1.22,183,Profile and tilt
+783,13.050000,783,732.460,2,Upstroke,0,29.26,1.23,185,Profile and tilt
+784,13.066667,784,733.396,2,Upstroke,0,29.25,1.25,187,Profile and tilt
+785,13.083333,785,734.331,2,Upstroke,0,29.25,1.26,189,Profile and tilt
+786,13.100000,786,735.267,2,Upstroke,0,29.25,1.28,191,Profile and tilt
+787,13.116667,787,736.202,2,Upstroke,0,29.21,1.31,192,Profile and tilt
+788,13.133333,788,737.138,2,Upstroke,0,29.18,1.42,194,Profile and tilt
+789,13.150000,789,738.073,2,Upstroke,0,29.11,1.75,195,Profile and tilt
+790,13.166667,790,739.008,2,Upstroke,0,29.04,1.80,197,Profile and tilt
+791,13.183333,791,739.944,2,Upstroke,0,28.87,1.82,199,Profile and tilt
+792,13.200000,792,740.879,2,Upstroke,0,28.82,1.92,200,Profile and tilt
+793,13.216667,793,741.815,2,Upstroke,0,28.65,1.97,201,Profile and tilt
+794,13.233333,794,742.750,2,Upstroke,0,28.53,2.01,203,Profile and tilt
+795,13.250000,795,743.686,2,Upstroke,0,28.23,2.02,204,Profile and tilt
+796,13.266667,796,744.621,2,Upstroke,0,27.93,2.02,205,Profile and tilt
+797,13.283333,797,745.557,2,Upstroke,0,27.86,2.04,206,Profile and tilt
+798,13.300000,798,746.492,2,Upstroke,0,27.67,2.04,206,Profile and tilt
+799,13.316667,799,747.428,2,Upstroke,0,27.63,2.04,207,Profile and tilt
+800,13.333333,800,748.363,2,Upstroke,0,27.43,2.04,208,Profile and tilt
+801,13.350000,801,749.298,2,Upstroke,0,27.27,2.04,208,Profile and tilt
+802,13.366667,802,750.234,2,Upstroke,0,27.03,2.02,208,Profile and tilt
+803,13.383333,803,751.169,2,Upstroke,0,26.81,2.02,208,Profile and tilt
+804,13.400000,804,752.105,2,Upstroke,0,26.48,2.02,208,Profile and tilt
+805,13.416667,805,753.040,3,Downstroke,0,26.46,1.97,209,Profile and tilt
+806,13.433333,806,753.976,3,Downstroke,0,26.37,1.92,209,Profile and tilt
+807,13.450000,807,754.911,3,Downstroke,0,26.06,1.90,208,Profile and tilt
+808,13.466667,808,755.847,3,Downstroke,0,26.02,1.80,208,Profile and tilt
+809,13.483333,809,756.782,3,Downstroke,0,25.99,1.74,207,Profile and tilt
+810,13.500000,810,757.717,3,Downstroke,0,25.85,1.72,207,Profile and tilt
+811,13.516667,811,758.653,3,Downstroke,0,25.45,1.72,206,Profile and tilt
+812,13.533333,812,759.588,3,Downstroke,0,25.33,1.72,206,Profile and tilt
+813,13.550000,813,760.524,3,Downstroke,0,25.16,1.67,205,Profile and tilt
+814,13.566667,814,761.459,3,Downstroke,0,25.14,1.67,205,Profile and tilt
+815,13.583333,815,762.395,3,Downstroke,0,25.05,1.67,203,Profile and tilt
+816,13.600000,816,763.330,3,Downstroke,0,24.94,1.65,202,Profile and tilt
+817,13.616667,817,764.266,3,Downstroke,0,24.86,1.64,202,Profile and tilt
+818,13.633333,818,765.201,3,Downstroke,0,24.71,1.61,201,Profile and tilt
+819,13.650000,819,766.137,3,Downstroke,0,24.52,1.60,199,Profile and tilt
+820,13.666667,820,767.072,3,Downstroke,0,24.19,1.60,198,Profile and tilt
+821,13.683333,821,768.007,3,Downstroke,0,23.92,1.57,196,Profile and tilt
+822,13.700000,822,768.943,3,Downstroke,0,23.91,1.51,195,Profile and tilt
+823,13.716667,823,769.878,3,Downstroke,0,23.73,1.51,193,Profile and tilt
+824,13.733333,824,770.814,3,Downstroke,0,23.50,1.51,192,Profile and tilt
+825,13.750000,825,771.749,3,Downstroke,0,23.29,1.48,190,Profile and tilt
+826,13.766667,826,772.685,3,Downstroke,0,23.14,1.41,188,Profile and tilt
+827,13.783333,827,773.620,3,Downstroke,0,22.98,1.38,186,Profile and tilt
+828,13.800000,828,774.556,3,Downstroke,0,22.97,1.38,185,Profile and tilt
+829,13.816667,829,775.491,3,Downstroke,0,22.86,1.38,184,Profile and tilt
+830,13.833333,830,776.427,3,Downstroke,0,22.84,1.37,181,Profile and tilt
+831,13.850000,831,777.362,3,Downstroke,0,22.35,1.34,180,Profile and tilt
+832,13.866667,832,778.297,3,Downstroke,0,22.33,1.30,177,Profile and tilt
+833,13.883333,833,779.233,3,Downstroke,0,22.09,1.29,176,Profile and tilt
+834,13.900000,834,780.168,3,Downstroke,0,21.79,1.29,174,Profile and tilt
+835,13.916667,835,781.104,3,Downstroke,0,21.68,1.28,172,Profile and tilt
+836,13.933333,836,782.039,3,Downstroke,0,21.49,1.28,170,Profile and tilt
+837,13.950000,837,782.975,3,Downstroke,0,21.20,1.28,169,Profile and tilt
+838,13.966667,838,783.910,3,Downstroke,0,21.02,1.29,166,Profile and tilt
+839,13.983333,839,784.846,3,Downstroke,0,20.59,1.28,164,Profile and tilt
+840,14.000000,840,785.781,3,Downstroke,0,20.40,1.28,162,Profile and tilt
+841,14.016667,841,786.717,3,Downstroke,0,20.13,1.28,160,Profile and tilt
+842,14.033333,842,787.652,3,Downstroke,0,19.73,1.28,158,Profile and tilt
+843,14.050000,843,788.587,3,Downstroke,0,19.44,1.28,157,Profile and tilt
+844,14.066667,844,789.523,3,Downstroke,0,19.31,1.28,155,Profile and tilt
+845,14.083333,845,790.458,3,Downstroke,0,19.16,1.28,153,Profile and tilt
+846,14.100000,846,791.394,3,Downstroke,0,18.74,1.29,151,Profile and tilt
+847,14.116667,847,792.329,3,Downstroke,0,18.60,1.29,149,Profile and tilt
+848,14.133333,848,793.265,3,Downstroke,0,18.04,1.28,146,Profile and tilt
+849,14.150000,849,794.200,3,Downstroke,0,17.84,1.27,144,Profile and tilt
+850,14.166667,850,795.136,3,Downstroke,0,17.54,1.28,142,Profile and tilt
+851,14.183333,851,796.071,3,Downstroke,0,17.39,1.28,140,Profile and tilt
+852,14.200000,852,797.007,3,Downstroke,0,17.24,1.28,138,Profile and tilt
+853,14.216667,853,797.942,3,Downstroke,0,16.75,1.28,135,Profile and tilt
+854,14.233333,854,798.877,3,Downstroke,0,16.61,1.28,134,Profile and tilt
+855,14.250000,855,799.813,3,Downstroke,0,16.17,1.27,132,Profile and tilt
+856,14.266667,856,800.748,3,Downstroke,0,15.91,1.27,129,Profile and tilt
+857,14.283333,857,801.684,3,Downstroke,0,15.48,1.25,128,Profile and tilt
+858,14.300000,858,802.619,3,Downstroke,0,15.29,1.23,126,Profile and tilt
+859,14.316667,859,803.555,3,Downstroke,0,15.12,1.23,124,Profile and tilt
+860,14.333333,860,804.490,3,Downstroke,0,14.73,1.22,122,Profile and tilt
+861,14.350000,861,805.426,3,Downstroke,0,14.40,1.21,121,Profile and tilt
+862,14.366667,862,806.361,3,Downstroke,0,14.17,1.18,118,Profile and tilt
+863,14.383333,863,807.297,3,Downstroke,0,14.14,1.15,116,Profile and tilt
+864,14.400000,864,808.232,3,Downstroke,0,13.98,1.15,114,Profile and tilt
+865,14.416667,865,809.167,3,Downstroke,0,13.92,1.15,112,Profile and tilt
+866,14.433333,866,810.103,3,Downstroke,0,13.46,1.15,110,Profile and tilt
+867,14.450000,867,811.038,3,Downstroke,0,13.18,1.14,108,Profile and tilt
+868,14.466667,868,811.974,3,Downstroke,0,12.88,1.08,106,Profile and tilt
+869,14.483333,869,812.909,3,Downstroke,0,12.86,0.94,104,Profile and tilt
+870,14.500000,870,813.845,3,Downstroke,0,12.72,0.92,102,Profile and tilt
+871,14.516667,871,814.780,3,Downstroke,0,12.38,0.71,101,Profile and tilt
+872,14.533333,872,815.716,3,Downstroke,0,12.29,0.53,99,Profile and tilt
+873,14.550000,873,816.651,3,Downstroke,0,12.29,0.53,97,Profile and tilt
+874,14.566667,874,817.587,3,Downstroke,0,12.28,0.38,95,Profile and tilt
+875,14.583333,875,818.522,3,Downstroke,0,12.26,0.33,93,Profile and tilt
+876,14.600000,876,819.457,3,Downstroke,0,12.23,0.31,91,Profile and tilt
+877,14.616667,877,820.393,3,Downstroke,0,12.04,0.27,89,Profile and tilt
+878,14.633333,878,821.328,3,Downstroke,0,12.04,0.27,87,Profile and tilt
+879,14.650000,879,822.264,3,Downstroke,0,11.89,0.26,85,Profile and tilt
+880,14.666667,880,823.199,3,Downstroke,0,11.83,0.03,83,Profile and tilt
+881,14.683333,881,824.135,3,Downstroke,0,11.79,-0.07,81,Profile and tilt
+882,14.700000,882,825.070,3,Downstroke,0,11.69,-0.09,79,Profile and tilt
+883,14.716667,883,826.006,3,Downstroke,0,11.65,-0.11,78,Profile and tilt
+884,14.733333,884,826.941,3,Downstroke,0,11.64,-0.16,76,Profile and tilt
+885,14.750000,885,827.877,3,Downstroke,0,11.63,-0.17,73,Profile and tilt
+886,14.766667,886,828.812,3,Downstroke,0,11.61,-0.24,72,Profile and tilt
+887,14.783333,887,829.747,3,Downstroke,0,11.60,-0.28,70,Profile and tilt
+888,14.800000,888,830.683,3,Downstroke,0,11.60,-0.30,68,Profile and tilt
+889,14.816667,889,831.618,3,Downstroke,0,11.59,-0.33,66,Profile and tilt
+890,14.833333,890,832.554,3,Downstroke,0,11.50,-0.55,65,Profile and tilt
+891,14.850000,891,833.489,3,Downstroke,0,11.49,-0.62,64,Profile and tilt
+892,14.866667,892,834.425,3,Downstroke,0,11.47,-0.65,63,Profile and tilt
+893,14.883333,893,835.360,3,Downstroke,0,11.47,-0.78,62,Profile and tilt
+894,14.900000,894,836.296,3,Downstroke,0,11.42,-0.80,61,Profile and tilt
+895,14.916667,895,837.231,3,Downstroke,0,11.41,-0.82,60,Profile and tilt
+896,14.933333,896,838.167,3,Downstroke,0,11.41,-0.97,58,Profile and tilt
+897,14.950000,897,839.102,3,Downstroke,0,11.37,-0.97,57,Profile and tilt
+898,14.966667,898,840.037,3,Downstroke,0,11.35,-0.98,56,Profile and tilt
+899,14.983333,899,840.973,3,Downstroke,0,11.34,-1.00,55,Profile and tilt
+900,15.000000,900,841.908,3,Downstroke,0,11.31,-1.00,54,Profile and tilt
+901,15.016667,901,842.844,3,Downstroke,0,11.30,-1.09,54,Profile and tilt
+902,15.033333,902,843.779,3,Downstroke,0,11.30,-1.13,54,Profile and tilt
+903,15.050000,903,844.715,3,Downstroke,0,11.21,-1.18,55,Profile and tilt
+904,15.066667,904,845.650,3,Downstroke,0,11.19,-1.19,57,Profile and tilt
+905,15.083333,905,846.586,3,Downstroke,0,11.11,-1.19,57,Profile and tilt
+906,15.100000,906,847.521,3,Downstroke,0,11.10,-1.26,58,Profile and tilt
+907,15.116667,907,848.457,3,Downstroke,0,11.02,-1.28,60,Profile and tilt
+908,15.133333,908,849.392,3,Downstroke,0,10.94,-1.30,61,Profile and tilt
+909,15.150000,909,850.327,3,Downstroke,0,10.89,-1.30,62,Profile and tilt
+910,15.166667,910,851.263,3,Downstroke,0,10.75,-1.30,63,Profile and tilt
+911,15.183333,911,852.198,3,Downstroke,0,10.70,-1.30,65,Profile and tilt
+912,15.200000,912,853.134,3,Downstroke,0,10.58,-1.30,65,Profile and tilt
+913,15.216667,913,854.069,3,Downstroke,0,10.54,-1.30,67,Profile and tilt
+914,15.233333,914,855.005,3,Downstroke,0,10.52,-1.30,68,Profile and tilt
+915,15.250000,915,855.940,3,Downstroke,0,10.37,-1.30,70,Profile and tilt
+916,15.266667,916,856.876,3,Downstroke,0,10.34,-1.30,71,Profile and tilt
+917,15.283333,917,857.811,3,Downstroke,0,10.30,-1.30,72,Profile and tilt
+918,15.300000,918,858.746,3,Downstroke,0,10.23,-1.30,74,Profile and tilt
+919,15.316667,919,859.682,3,Downstroke,0,10.19,-1.30,76,Profile and tilt
+920,15.333333,920,860.617,3,Downstroke,0,10.18,-1.27,76,Profile and tilt
+921,15.350000,921,861.553,3,Downstroke,0,10.13,-1.27,78,Profile and tilt
+922,15.366667,922,862.488,3,Downstroke,0,9.95,-1.24,80,Profile and tilt
+923,15.383333,923,863.424,3,Downstroke,0,9.93,-1.23,82,Profile and tilt
+924,15.400000,924,864.359,3,Downstroke,0,9.80,-1.24,82,Profile and tilt
+925,15.416667,925,865.295,3,Downstroke,0,9.74,-1.23,84,Profile and tilt
+926,15.433333,926,866.230,3,Downstroke,0,9.67,-1.23,86,Profile and tilt
+927,15.450000,927,867.166,3,Downstroke,0,9.65,-1.19,87,Profile and tilt
+928,15.466667,928,868.101,3,Downstroke,0,9.62,-1.19,89,Profile and tilt
+929,15.483333,929,869.036,3,Downstroke,0,9.55,-1.18,89,Profile and tilt
+930,15.500000,930,869.972,3,Downstroke,0,9.52,-1.17,91,Profile and tilt
+931,15.516667,931,870.907,3,Downstroke,0,9.48,-1.17,93,Profile and tilt
+932,15.533333,932,871.843,3,Downstroke,0,9.46,-1.17,94,Profile and tilt
+933,15.550000,933,872.778,3,Downstroke,0,9.44,-1.18,96,Profile and tilt
+934,15.566667,934,873.714,3,Downstroke,0,9.40,-1.20,96,Profile and tilt
+935,15.583333,935,874.649,3,Downstroke,0,9.39,-1.20,98,Profile and tilt
+936,15.600000,936,875.585,3,Downstroke,0,9.38,-1.20,99,Profile and tilt
+937,15.616667,937,876.520,3,Downstroke,0,9.38,-1.23,101,Profile and tilt
+938,15.633333,938,877.456,3,Downstroke,0,9.38,-1.20,102,Profile and tilt
+939,15.650000,939,878.391,3,Downstroke,0,9.38,-1.18,104,Profile and tilt
+940,15.666667,940,879.326,3,Downstroke,0,9.38,-1.16,106,Profile and tilt
+941,15.683333,941,880.262,3,Downstroke,0,9.38,-1.18,106,Profile and tilt
+942,15.700000,942,881.197,3,Downstroke,0,9.39,-1.20,108,Profile and tilt
+943,15.716667,943,882.133,3,Downstroke,0,9.40,-1.17,109,Profile and tilt
+944,15.733333,944,883.068,3,Downstroke,0,9.42,-1.17,111,Profile and tilt
+945,15.750000,945,884.004,3,Downstroke,0,9.44,-1.16,111,Profile and tilt
+946,15.766667,946,884.939,3,Downstroke,0,9.55,-1.17,113,Profile and tilt
+947,15.783333,947,885.875,3,Downstroke,0,9.62,-1.19,115,Profile and tilt
+948,15.800000,948,886.810,3,Downstroke,0,9.64,-1.20,116,Profile and tilt
+949,15.816667,949,887.746,3,Downstroke,0,9.70,-1.19,118,Profile and tilt
+950,15.833333,950,888.681,3,Downstroke,0,9.75,-1.20,118,Profile and tilt
+951,15.850000,951,889.616,3,Downstroke,0,9.80,-1.20,120,Profile and tilt
+952,15.866667,952,890.552,3,Downstroke,0,9.83,-1.20,122,Profile and tilt
+953,15.883333,953,891.487,3,Downstroke,0,9.89,-1.20,122,Profile and tilt
+954,15.900000,954,892.423,3,Downstroke,0,9.91,-1.19,124,Profile and tilt
+955,15.916667,955,893.358,3,Downstroke,0,9.92,-1.19,125,Profile and tilt
+956,15.933333,956,894.294,3,Downstroke,0,9.92,-1.17,126,Profile and tilt
+957,15.950000,957,895.229,3,Downstroke,0,10.04,-1.17,127,Profile and tilt
+958,15.966667,958,896.165,3,Downstroke,0,10.04,-1.16,129,Profile and tilt
+959,15.983333,959,897.100,3,Downstroke,0,10.04,-1.17,130,Profile and tilt
+960,16.000000,960,898.036,3,Downstroke,0,10.05,-1.17,131,Profile and tilt
+961,16.016667,961,898.971,3,Downstroke,0,10.06,-1.17,132,Profile and tilt
+962,16.033333,962,899.906,3,Downstroke,0,10.09,-1.16,133,Profile and tilt
+963,16.050000,963,900.842,3,Downstroke,0,10.09,-1.16,134,Profile and tilt
+964,16.066667,964,901.777,3,Downstroke,0,10.09,-1.14,135,Profile and tilt
+965,16.083333,965,902.713,3,Downstroke,0,10.09,-1.12,136,Profile and tilt
+966,16.100000,966,903.648,3,Downstroke,0,10.09,-1.12,137,Profile and tilt
+967,16.116667,967,904.584,3,Downstroke,0,10.06,-1.07,138,Profile and tilt
+968,16.133333,968,905.519,3,Downstroke,0,10.06,-1.06,139,Profile and tilt
+969,16.150000,969,906.455,3,Downstroke,0,10.05,-0.99,140,Profile and tilt
+970,16.166667,970,907.390,3,Downstroke,0,10.04,-0.98,141,Profile and tilt
+971,16.183333,971,908.326,3,Downstroke,0,10.04,-0.98,141,Profile and tilt
+972,16.200000,972,909.261,3,Downstroke,0,9.92,-0.85,143,Profile and tilt
+973,16.216667,973,910.196,3,Downstroke,0,9.92,-0.83,143,Profile and tilt
+974,16.233333,974,911.132,3,Downstroke,0,9.68,-0.68,143,Profile and tilt
+975,16.250000,975,912.067,3,Downstroke,0,9.61,-0.55,145,Profile and tilt
+976,16.266667,976,913.003,3,Downstroke,0,9.59,-0.54,145,Profile and tilt
+977,16.283333,977,913.938,3,Downstroke,0,9.58,-0.52,146,Profile and tilt
+978,16.300000,978,914.874,3,Downstroke,0,9.38,-0.39,146,Profile and tilt
+979,16.316667,979,915.809,3,Downstroke,0,9.24,-0.38,147,Profile and tilt
+980,16.333333,980,916.745,3,Downstroke,0,9.13,-0.37,147,Profile and tilt
+981,16.350000,981,917.680,3,Downstroke,0,8.86,-0.23,148,Profile and tilt
+982,16.366667,982,918.616,3,Downstroke,0,8.84,-0.16,148,Profile and tilt
+983,16.383333,983,919.551,3,Downstroke,0,8.68,-0.08,148,Profile and tilt
+984,16.400000,984,920.486,3,Downstroke,0,8.43,-0.05,149,Profile and tilt
+985,16.416667,985,921.422,3,Downstroke,0,8.40,0.03,149,Profile and tilt
+986,16.433333,986,922.357,3,Downstroke,0,8.24,0.03,149,Profile and tilt
+987,16.450000,987,923.293,3,Downstroke,0,8.16,0.05,150,Profile and tilt
+988,16.466667,988,924.228,3,Downstroke,0,7.58,0.05,150,Profile and tilt
+989,16.483333,989,925.164,3,Downstroke,0,7.30,0.05,150,Profile and tilt
+990,16.500000,990,926.099,3,Upstroke,0,7.26,0.06,150,Profile and tilt
+991,16.516667,991,927.035,3,Upstroke,0,7.10,0.06,150,Profile and tilt
+992,16.533333,992,927.970,3,Upstroke,0,7.05,0.07,149,Profile and tilt
+993,16.550000,993,928.906,3,Upstroke,0,6.89,0.07,150,Profile and tilt
+994,16.566667,994,929.841,3,Upstroke,0,6.66,0.07,150,Profile and tilt
+995,16.583333,995,930.776,3,Upstroke,0,6.50,0.08,149,Profile and tilt
+996,16.600000,996,931.712,3,Upstroke,0,6.29,0.09,149,Profile and tilt
+997,16.616667,997,932.647,3,Upstroke,0,6.13,0.08,148,Profile and tilt
+998,16.633333,998,933.583,3,Upstroke,0,6.01,0.07,148,Profile and tilt
+999,16.650000,999,934.518,3,Upstroke,0,5.94,,148,Thin profile
+1000,16.666667,1000,935.454,3,Upstroke,0,5.84,,146,Thin profile
+1001,16.683333,1001,936.389,3,Upstroke,0,5.56,,146,Thin profile
+1002,16.700000,1002,937.325,3,Upstroke,0,5.39,,145,Thin profile
+1003,16.716667,1003,938.260,3,Upstroke,0,5.27,,145,Thin profile
+1004,16.733333,1004,939.196,3,Upstroke,0,5.09,,143,Thin profile
+1005,16.750000,1005,940.131,3,Upstroke,0,4.94,,143,Thin profile
+1006,16.766667,1006,941.066,3,Upstroke,0,4.74,,141,Thin profile
+1007,16.783333,1007,942.002,3,Upstroke,0,4.62,,141,Thin profile
+1008,16.800000,1008,942.937,3,Upstroke,0,4.60,,140,Thin profile
+1009,16.816667,1009,943.873,3,Upstroke,0,4.44,,138,Thin profile
+1010,16.833333,1010,944.808,3,Upstroke,0,4.40,,137,Thin profile
+1011,16.850000,1011,945.744,3,Upstroke,0,4.35,,136,Thin profile
+1012,16.866667,1012,946.679,3,Upstroke,0,4.29,,135,Thin profile
+1013,16.883333,1013,947.615,3,Upstroke,0,4.26,,133,Thin profile
+1014,16.900000,1014,948.550,3,Upstroke,0,4.19,,132,Thin profile
+1015,16.916667,1015,949.486,3,Upstroke,0,4.17,,130,Thin profile
+1016,16.933333,1016,950.421,3,Upstroke,0,4.17,,129,Thin profile
+1017,16.950000,1017,951.356,3,Upstroke,0,4.10,,128,Thin profile
+1018,16.966667,1018,952.292,3,Upstroke,0,4.09,,126,Thin profile
+1019,16.983333,1019,953.227,3,Upstroke,0,4.08,,125,Thin profile
+1020,17.000000,1020,954.163,3,Upstroke,0,3.95,,123,Thin profile
+1021,17.016667,1021,955.098,3,Upstroke,0,3.95,,121,Thin profile
+1022,17.033333,1022,956.034,3,Upstroke,0,3.95,,120,Thin profile
+1023,17.050000,1023,956.969,3,Upstroke,0,3.95,,118,Thin profile
+1024,17.066667,1024,957.905,3,Upstroke,0,3.94,,116,Thin profile
+1025,17.083333,1025,958.840,3,Upstroke,0,3.94,,114,Thin profile
+1026,17.100000,1026,959.775,3,Upstroke,0,3.94,,113,Thin profile
+1027,17.116667,1027,960.711,3,Upstroke,0,3.94,,111,Thin profile
+1028,17.133333,1028,961.646,3,Upstroke,0,3.95,,109,Thin profile
+1029,17.150000,1029,962.582,3,Upstroke,0,3.95,,108,Thin profile
+1030,17.166667,1030,963.517,3,Upstroke,0,3.97,,106,Thin profile
+1031,17.183333,1031,964.453,3,Upstroke,0,3.97,,105,Thin profile
+1032,17.200000,1032,965.388,3,Upstroke,0,4.07,,103,Thin profile
+1033,17.216667,1033,966.324,3,Upstroke,0,4.10,,102,Thin profile
+1034,17.233333,1034,967.259,3,Upstroke,0,4.15,,100,Thin profile
+1035,17.250000,1035,968.195,3,Upstroke,0,4.19,,98,Thin profile
+1036,17.266667,1036,969.130,3,Upstroke,0,4.67,,96,Thin profile
+1037,17.283333,1037,970.065,3,Upstroke,0,4.69,,95,Thin profile
+1038,17.300000,1038,971.001,3,Upstroke,0,4.69,,93,Thin profile
+1039,17.316667,1039,971.936,3,Upstroke,0,4.69,,91,Thin profile
+1040,17.333333,1040,972.872,3,Upstroke,0,4.72,,90,Thin profile
+1041,17.350000,1041,973.807,3,Upstroke,0,4.72,,88,Thin profile
+1042,17.366667,1042,974.743,3,Upstroke,0,4.72,,86,Thin profile
+1043,17.383333,1043,975.678,3,Upstroke,0,4.74,,85,Thin profile
+1044,17.400000,1044,976.614,3,Upstroke,0,4.72,,82,Thin profile
+1045,17.416667,1045,977.549,3,Upstroke,0,4.76,,81,Thin profile
+1046,17.433333,1046,978.485,3,Upstroke,0,4.76,,79,Thin profile
+1047,17.450000,1047,979.420,3,Upstroke,0,4.76,,77,Thin profile
+1048,17.466667,1048,980.355,3,Upstroke,0,4.76,,75,Thin profile
+1049,17.483333,1049,981.291,3,Upstroke,0,4.77,,73,Thin profile
+1050,17.500000,1050,982.226,3,Upstroke,0,4.77,,72,Thin profile
+1051,17.516667,1051,983.162,3,Upstroke,0,4.76,,69,Thin profile
+1052,17.533333,1052,984.097,3,Upstroke,0,4.77,,68,Thin profile
+1053,17.550000,1053,985.033,3,Upstroke,0,4.77,,66,Thin profile
+1054,17.566667,1054,985.968,3,Upstroke,0,4.75,,65,Thin profile
+1055,17.583333,1055,986.904,3,Upstroke,0,4.75,,63,Thin profile
+1056,17.600000,1056,987.839,3,Upstroke,0,4.77,,62,Thin profile
+1057,17.616667,1057,988.775,3,Upstroke,0,4.75,,60,Thin profile
+1058,17.633333,1058,989.710,3,Upstroke,0,4.75,,58,Thin profile
+1059,17.650000,1059,990.645,3,Upstroke,0,4.75,,57,Thin profile
+1060,17.666667,1060,991.581,3,Upstroke,0,4.75,,56,Thin profile
+1061,17.683333,1061,992.516,3,Upstroke,0,4.71,,53,Thin profile
+1062,17.700000,1062,993.452,3,Upstroke,0,4.64,,52,Thin profile
+1063,17.716667,1063,994.387,3,Upstroke,0,4.64,,51,Thin profile
+1064,17.733333,1064,995.323,3,Upstroke,0,4.61,,50,Thin profile
+1065,17.750000,1065,996.258,3,Upstroke,0,4.64,,48,Thin profile
+1066,17.766667,1066,997.194,3,Upstroke,0,4.64,,47,Thin profile
+1067,17.783333,1067,998.129,3,Upstroke,0,4.61,,47,Thin profile
+1068,17.800000,1068,999.065,3,Upstroke,0,4.61,,48,Thin profile
+1069,17.816667,1069,1000.000,3,Upstroke,0,4.61,,49,Thin profile
+1070,17.833333,1070,1000.935,3,Upstroke,0,4.59,,49,Thin profile
+1071,17.850000,1071,1001.871,3,Upstroke,0,4.59,,50,Thin profile
+1072,17.866667,1072,1002.806,3,Upstroke,0,4.56,,50,Thin profile
+1073,17.883333,1073,1003.742,3,Upstroke,0,4.51,,51,Thin profile
+1074,17.900000,1074,1004.677,3,Upstroke,0,4.51,,52,Thin profile
+1075,17.916667,1075,1005.613,3,Upstroke,0,4.50,,52,Thin profile
+1076,17.933333,1076,1006.548,3,Upstroke,0,4.50,,53,Thin profile
+1077,17.950000,1077,1007.484,3,Upstroke,0,4.50,,53,Thin profile
+1078,17.966667,1078,1008.419,3,Upstroke,0,4.47,,53,Thin profile
+1079,17.983333,1079,1009.355,3,Upstroke,0,4.44,,54,Thin profile
+1080,18.000000,1080,1010.290,3,Upstroke,0,4.31,,54,Thin profile
+1081,18.016667,1081,1011.225,3,Upstroke,0,4.28,,54,Thin profile
+1082,18.033333,1082,1012.161,3,Upstroke,0,4.28,,55,Thin profile
+1083,18.050000,1083,1013.096,3,Upstroke,0,4.26,,55,Thin profile
+1084,18.066667,1084,1014.032,3,Upstroke,0,4.26,,56,Thin profile
+1085,18.083333,1085,1014.967,3,Upstroke,0,4.25,,57,Thin profile
+1086,18.100000,1086,1015.903,3,Upstroke,0,4.17,,57,Thin profile
+1087,18.116667,1087,1016.838,3,Upstroke,0,4.10,,57,Thin profile
+1088,18.133333,1088,1017.774,3,Upstroke,0,4.10,,59,Thin profile
+1089,18.150000,1089,1018.709,3,Upstroke,0,4.06,,60,Thin profile
+1090,18.166667,1090,1019.645,3,Upstroke,0,4.06,,62,Thin profile
+1091,18.183333,1091,1020.580,3,Upstroke,0,4.06,,65,Thin profile
+1092,18.200000,1092,1021.515,3,Upstroke,0,4.06,,67,Thin profile
+1093,18.216667,1093,1022.451,3,Upstroke,0,4.05,,69,Thin profile
+1094,18.233333,1094,1023.386,3,Upstroke,0,4.05,,72,Thin profile
+1095,18.250000,1095,1024.322,3,Upstroke,0,4.05,,73,Thin profile
+1096,18.266667,1096,1025.257,3,Upstroke,0,4.05,,76,Thin profile
+1097,18.283333,1097,1026.193,3,Upstroke,0,4.05,,78,Thin profile
+1098,18.300000,1098,1027.128,3,Upstroke,0,4.05,,81,Thin profile
+1099,18.316667,1099,1028.064,3,Upstroke,0,4.05,,83,Thin profile
+1100,18.333333,1100,1028.999,3,Upstroke,0,4.05,,86,Thin profile
+1101,18.350000,1101,1029.935,3,Upstroke,0,4.07,,88,Thin profile
+1102,18.366667,1102,1030.870,3,Upstroke,0,4.08,,91,Thin profile
+1103,18.383333,1103,1031.805,3,Upstroke,0,4.08,,93,Thin profile
+1104,18.400000,1104,1032.741,3,Upstroke,0,4.08,,96,Thin profile
+1105,18.416667,1105,1033.676,3,Upstroke,0,4.07,,98,Thin profile
+1106,18.433333,1106,1034.612,3,Upstroke,0,4.08,,101,Thin profile
+1107,18.450000,1107,1035.547,3,Upstroke,0,4.08,,104,Thin profile
+1108,18.466667,1108,1036.483,3,Upstroke,0,4.11,,106,Thin profile
+1109,18.483333,1109,1037.418,3,Upstroke,0,4.08,,109,Thin profile
+1110,18.500000,1110,1038.354,3,Upstroke,0,4.10,,111,Thin profile
+1111,18.516667,1111,1039.289,3,Upstroke,0,4.10,,114,Thin profile
+1112,18.533333,1112,1040.225,3,Upstroke,0,4.08,,118,Thin profile
+1113,18.550000,1113,1041.160,3,Upstroke,0,4.08,,119,Thin profile
+1114,18.566667,1114,1042.095,3,Upstroke,0,4.08,,122,Thin profile
+1115,18.583333,1115,1043.031,3,Upstroke,0,4.08,,125,Thin profile
+1116,18.600000,1116,1043.966,3,Upstroke,0,4.10,,127,Thin profile
+1117,18.616667,1117,1044.902,3,Upstroke,0,4.07,,130,Thin profile
+1118,18.633333,1118,1045.837,3,Upstroke,0,4.10,,132,Thin profile
+1119,18.650000,1119,1046.773,3,Upstroke,0,4.07,,135,Thin profile
+1120,18.666667,1120,1047.708,3,Upstroke,0,4.04,,137,Thin profile
+1121,18.683333,1121,1048.644,3,Upstroke,0,4.03,,139,Thin profile
+1122,18.700000,1122,1049.579,3,Upstroke,0,4.01,,141,Thin profile
+1123,18.716667,1123,1050.514,3,Upstroke,0,3.98,,143,Thin profile
+1124,18.733333,1124,1051.450,3,Upstroke,0,3.98,,145,Thin profile
+1125,18.750000,1125,1052.385,3,Upstroke,0,3.98,,148,Thin profile
+1126,18.766667,1126,1053.321,3,Upstroke,0,3.97,,150,Thin profile
+1127,18.783333,1127,1054.256,3,Upstroke,0,3.97,,152,Thin profile
+1128,18.800000,1128,1055.192,3,Upstroke,0,3.97,,153,Thin profile
+1129,18.816667,1129,1056.127,3,Upstroke,0,3.96,,155,Thin profile
+1130,18.833333,1130,1057.063,3,Upstroke,0,3.94,,156,Thin profile
+1131,18.850000,1131,1057.998,3,Upstroke,0,3.94,,158,Thin profile
+1132,18.866667,1132,1058.934,3,Upstroke,0,3.94,,159,Thin profile
+1133,18.883333,1133,1059.869,3,Upstroke,0,3.94,,161,Thin profile
+1134,18.900000,1134,1060.804,3,Upstroke,0,3.92,,162,Thin profile
+1135,18.916667,1135,1061.740,3,Upstroke,0,3.92,,163,Thin profile
+1136,18.933333,1136,1062.675,3,Upstroke,0,3.92,,164,Thin profile
+1137,18.950000,1137,1063.611,3,Upstroke,0,3.92,,164,Thin profile
+1138,18.966667,1138,1064.546,3,Upstroke,0,3.91,,164,Thin profile
+1139,18.983333,1139,1065.482,3,Upstroke,0,3.86,,165,Thin profile
+1140,19.000000,1140,1066.417,3,Upstroke,0,3.86,,165,Thin profile
+1141,19.016667,1141,1067.353,3,Upstroke,0,3.86,,165,Thin profile
+1142,19.033333,1142,1068.288,3,Upstroke,0,3.86,,166,Thin profile
+1143,19.050000,1143,1069.224,3,Upstroke,0,3.87,,166,Thin profile
+1144,19.066667,1144,1070.159,3,Upstroke,0,3.87,,165,Thin profile
+1145,19.083333,1145,1071.094,4,Downstroke,0,3.87,,165,Thin profile
+1146,19.100000,1146,1072.030,4,Downstroke,0,3.87,,166,Thin profile
+1147,19.116667,1147,1072.965,4,Downstroke,0,3.85,,165,Thin profile
+1148,19.133333,1148,1073.901,4,Downstroke,0,3.80,,165,Thin profile
+1149,19.150000,1149,1074.836,4,Downstroke,0,3.80,,165,Thin profile
+1150,19.166667,1150,1075.772,4,Downstroke,0,3.80,,164,Thin profile
+1151,19.183333,1151,1076.707,4,Downstroke,0,3.79,,163,Thin profile
+1152,19.200000,1152,1077.643,4,Downstroke,0,3.78,,163,Thin profile
+1153,19.216667,1153,1078.578,4,Downstroke,0,3.74,,163,Thin profile
+1154,19.233333,1154,1079.514,4,Downstroke,0,3.71,,162,Thin profile
+1155,19.250000,1155,1080.449,4,Downstroke,0,3.66,,161,Thin profile
+1156,19.266667,1156,1081.384,4,Downstroke,0,3.64,,160,Thin profile
+1157,19.283333,1157,1082.320,4,Downstroke,0,3.42,,159,Thin profile
+1158,19.300000,1158,1083.255,4,Downstroke,0,3.37,,159,Thin profile
+1159,19.316667,1159,1084.191,4,Downstroke,0,3.36,,158,Thin profile
+1160,19.333333,1160,1085.126,4,Downstroke,0,3.24,,157,Thin profile
+1161,19.350000,1161,1086.062,4,Downstroke,0,3.21,,155,Thin profile
+1162,19.366667,1162,1086.997,4,Downstroke,0,3.00,,154,Thin profile
+1163,19.383333,1163,1087.933,4,Downstroke,0,2.96,,153,Thin profile
+1164,19.400000,1164,1088.868,4,Downstroke,0,2.90,,152,Thin profile
+1165,19.416667,1165,1089.804,4,Downstroke,0,2.78,,151,Thin profile
+1166,19.433333,1166,1090.739,4,Downstroke,0,2.45,,149,Thin profile
+1167,19.450000,1167,1091.674,4,Downstroke,0,2.37,,148,Thin profile
+1168,19.466667,1168,1092.610,4,Downstroke,0,2.31,,147,Thin profile
+1169,19.483333,1169,1093.545,4,Downstroke,0,2.03,,146,Thin profile
+1170,19.500000,1170,1094.481,4,Downstroke,0,1.81,,145,Thin profile
+1171,19.516667,1171,1095.416,4,Downstroke,0,1.75,,143,Thin profile
+1172,19.533333,1172,1096.352,4,Downstroke,0,1.65,,141,Thin profile
+1173,19.550000,1173,1097.287,4,Downstroke,0,1.55,,140,Thin profile
+1174,19.566667,1174,1098.223,4,Downstroke,0,1.50,,139,Thin profile
+1175,19.583333,1175,1099.158,4,Downstroke,0,1.50,,137,Thin profile
+1176,19.600000,1176,1100.094,4,Downstroke,0,1.21,,136,Thin profile
+1177,19.616667,1177,1101.029,4,Downstroke,0,1.15,,135,Thin profile
+1178,19.633333,1178,1101.964,4,Downstroke,0,1.13,,133,Thin profile
+1179,19.650000,1179,1102.900,4,Downstroke,0,1.13,,132,Thin profile
+1180,19.666667,1180,1103.835,4,Downstroke,0,1.13,,131,Thin profile
+1181,19.683333,1181,1104.771,4,Downstroke,0,1.13,,130,Thin profile
+1182,19.700000,1182,1105.706,4,Downstroke,0,1.13,,128,Thin profile
+1183,19.716667,1183,1106.642,4,Downstroke,0,1.12,,127,Thin profile
+1184,19.733333,1184,1107.577,4,Downstroke,0,1.07,,125,Thin profile
+1185,19.750000,1185,1108.513,4,Downstroke,0,1.07,,124,Thin profile
+1186,19.766667,1186,1109.448,4,Downstroke,0,1.07,,123,Thin profile
+1187,19.783333,1187,1110.384,4,Downstroke,0,1.07,,121,Thin profile
+1188,19.800000,1188,1111.319,4,Downstroke,0,1.07,,120,Thin profile
+1189,19.816667,1189,1112.254,4,Downstroke,0,1.12,,118,Thin profile
+1190,19.833333,1190,1113.190,4,Downstroke,0,1.13,,118,Thin profile
+1191,19.850000,1191,1114.125,4,Downstroke,0,1.13,,117,Thin profile
+1192,19.866667,1192,1115.061,4,Downstroke,0,1.17,,115,Thin profile
+1193,19.883333,1193,1115.996,4,Downstroke,0,1.19,,113,Thin profile
+1194,19.900000,1194,1116.932,4,Downstroke,0,1.24,,112,Thin profile
+1195,19.916667,1195,1117.867,4,Downstroke,0,1.25,,111,Thin profile
+1196,19.933333,1196,1118.803,4,Downstroke,0,1.26,,109,Thin profile
+1197,19.950000,1197,1119.738,4,Downstroke,0,1.31,,108,Thin profile
+1198,19.966667,1198,1120.674,4,Downstroke,0,1.31,,107,Thin profile
+1199,19.983333,1199,1121.609,4,Downstroke,0,1.31,,105,Thin profile
+1200,20.000000,1200,1122.544,4,Downstroke,0,1.32,,103,Thin profile
+1201,20.016667,1201,1123.480,4,Downstroke,0,1.34,,103,Thin profile
+1202,20.033333,1202,1124.415,4,Downstroke,0,1.36,,101,Thin profile
+1203,20.050000,1203,1125.351,4,Downstroke,0,1.36,,100,Thin profile
+1204,20.066667,1204,1126.286,4,Downstroke,0,1.36,,98,Thin profile
+1205,20.083333,1205,1127.222,4,Downstroke,0,1.37,,97,Thin profile
+1206,20.100000,1206,1128.157,4,Downstroke,0,1.38,,95,Thin profile
+1207,20.116667,1207,1129.093,4,Downstroke,0,1.38,,94,Thin profile
+1208,20.133333,1208,1130.028,4,Downstroke,0,1.42,,92,Thin profile
+1209,20.150000,1209,1130.964,4,Downstroke,0,1.43,,91,Thin profile
+1210,20.166667,1210,1131.899,4,Downstroke,0,1.43,,89,Thin profile
+1211,20.183333,1211,1132.834,4,Downstroke,0,1.46,,88,Thin profile
+1212,20.200000,1212,1133.770,4,Downstroke,0,1.46,,86,Thin profile
+1213,20.216667,1213,1134.705,4,Downstroke,0,1.46,,85,Thin profile
+1214,20.233333,1214,1135.641,4,Downstroke,0,1.46,,84,Thin profile
+1215,20.250000,1215,1136.576,4,Downstroke,0,1.46,,81,Thin profile
+1216,20.266667,1216,1137.512,4,Downstroke,0,1.46,,80,Thin profile
+1217,20.283333,1217,1138.447,4,Downstroke,0,1.47,,78,Thin profile
+1218,20.300000,1218,1139.383,4,Downstroke,0,1.47,,77,Thin profile
+1219,20.316667,1219,1140.318,4,Downstroke,0,1.47,,76,Thin profile
+1220,20.333333,1220,1141.254,4,Downstroke,0,1.47,,74,Thin profile
+1221,20.350000,1221,1142.189,4,Downstroke,0,1.47,,73,Thin profile
+1222,20.366667,1222,1143.124,4,Downstroke,0,1.47,,71,Thin profile
+1223,20.383333,1223,1144.060,4,Downstroke,0,1.47,,70,Thin profile
+1224,20.400000,1224,1144.995,4,Downstroke,0,1.47,,69,Thin profile
+1225,20.416667,1225,1145.931,4,Downstroke,0,1.47,,68,Thin profile
+1226,20.433333,1226,1146.866,4,Downstroke,0,1.47,,66,Thin profile
+1227,20.450000,1227,1147.802,4,Downstroke,0,1.46,,65,Thin profile
+1228,20.466667,1228,1148.737,4,Downstroke,0,1.44,,63,Thin profile
+1229,20.483333,1229,1149.673,4,Downstroke,0,1.43,,62,Thin profile
+1230,20.500000,1230,1150.608,4,Downstroke,0,1.40,,60,Thin profile
+1231,20.516667,1231,1151.543,4,Downstroke,0,1.40,,59,Thin profile
+1232,20.533333,1232,1152.479,4,Downstroke,0,1.40,,57,Thin profile
+1233,20.550000,1233,1153.414,4,Downstroke,0,1.38,,55,Thin profile
+1234,20.566667,1234,1154.350,4,Downstroke,0,1.38,,54,Thin profile
+1235,20.583333,1235,1155.285,4,Downstroke,0,1.38,,52,Thin profile
+1236,20.600000,1236,1156.221,4,Downstroke,0,1.38,,51,Thin profile
+1237,20.616667,1237,1157.156,4,Downstroke,0,1.38,,50,Thin profile
+1238,20.633333,1238,1158.092,4,Downstroke,0,1.38,,48,Thin profile
+1239,20.650000,1239,1159.027,4,Downstroke,0,1.38,,47,Thin profile
+1240,20.666667,1240,1159.963,4,Downstroke,0,1.38,,45,Thin profile
+1241,20.683333,1241,1160.898,4,Downstroke,0,1.40,,43,Thin profile
+1242,20.700000,1242,1161.833,4,Downstroke,0,1.43,,42,Thin profile
+1243,20.716667,1243,1162.769,4,Downstroke,0,1.43,,42,Thin profile
+1244,20.733333,1244,1163.704,4,Downstroke,0,1.45,,42,Thin profile
+1245,20.750000,1245,1164.640,4,Downstroke,0,1.46,,42,Thin profile
+1246,20.766667,1246,1165.575,4,Downstroke,0,1.46,,42,Thin profile
+1247,20.783333,1247,1166.511,4,Downstroke,0,1.46,,42,Thin profile
+1248,20.800000,1248,1167.446,4,Downstroke,0,1.48,,42,Thin profile
+1249,20.816667,1249,1168.382,4,Downstroke,0,1.48,,42,Thin profile
+1250,20.833333,1250,1169.317,4,Downstroke,0,1.50,,43,Thin profile
+1251,20.850000,1251,1170.253,4,Downstroke,0,1.57,,44,Thin profile
+1252,20.866667,1252,1171.188,4,Downstroke,0,1.59,,45,Thin profile
+1253,20.883333,1253,1172.123,4,Downstroke,0,1.61,,46,Thin profile
+1254,20.900000,1254,1173.059,4,Downstroke,0,1.63,,47,Thin profile
+1255,20.916667,1255,1173.994,4,Downstroke,0,1.64,,48,Thin profile
+1256,20.933333,1256,1174.930,4,Downstroke,0,1.66,,49,Thin profile
+1257,20.950000,1257,1175.865,4,Downstroke,0,1.86,,50,Thin profile
+1258,20.966667,1258,1176.801,4,Downstroke,0,1.87,,51,Thin profile
+1259,20.983333,1259,1177.736,4,Downstroke,0,1.89,,51,Thin profile
+1260,21.000000,1260,1178.672,4,Downstroke,0,1.95,,53,Thin profile
+1261,21.016667,1261,1179.607,4,Downstroke,0,2.00,,53,Thin profile
+1262,21.033333,1262,1180.543,4,Downstroke,0,2.03,,54,Thin profile
+1263,21.050000,1263,1181.478,4,Downstroke,0,2.03,,55,Thin profile
+1264,21.066667,1264,1182.413,4,Downstroke,0,2.08,,56,Thin profile
+1265,21.083333,1265,1183.349,4,Downstroke,0,2.08,,57,Thin profile
+1266,21.100000,1266,1184.284,4,Downstroke,0,2.08,,58,Thin profile
+1267,21.116667,1267,1185.220,4,Downstroke,0,2.08,,59,Thin profile
+1268,21.133333,1268,1186.155,4,Downstroke,0,2.08,,60,Thin profile
+1269,21.150000,1269,1187.091,4,Downstroke,0,2.08,,61,Thin profile
+1270,21.166667,1270,1188.026,4,Downstroke,0,2.08,,62,Thin profile
+1271,21.183333,1271,1188.962,4,Downstroke,0,2.08,,63,Thin profile
+1272,21.200000,1272,1189.897,4,Downstroke,0,2.08,,64,Thin profile
+1273,21.216667,1273,1190.833,4,Downstroke,0,2.08,,65,Thin profile
+1274,21.233333,1274,1191.768,4,Downstroke,0,2.03,,66,Thin profile
+1275,21.250000,1275,1192.703,4,Downstroke,0,1.95,,67,Thin profile
+1276,21.266667,1276,1193.639,4,Downstroke,0,1.87,,68,Thin profile
+1277,21.283333,1277,1194.574,4,Downstroke,0,1.81,,68,Thin profile
+1278,21.300000,1278,1195.510,4,Downstroke,0,1.78,,69,Thin profile
+1279,21.316667,1279,1196.445,4,Downstroke,0,1.69,,70,Thin profile
+1280,21.333333,1280,1197.381,4,Downstroke,0,1.68,,71,Thin profile
+1281,21.350000,1281,1198.316,4,Downstroke,0,1.60,,72,Thin profile
+1282,21.366667,1282,1199.252,4,Downstroke,0,1.58,,73,Thin profile
+1283,21.383333,1283,1200.187,4,Downstroke,0,1.50,,74,Thin profile
+1284,21.400000,1284,1201.123,4,Downstroke,0,1.49,,75,Thin profile
+1285,21.416667,1285,1202.058,4,Downstroke,0,1.33,,76,Thin profile
+1286,21.433333,1286,1202.993,4,Downstroke,0,1.19,,78,Thin profile
+1287,21.450000,1287,1203.929,4,Downstroke,0,1.17,,78,Thin profile
+1288,21.466667,1288,1204.864,4,Downstroke,0,1.11,,80,Thin profile
+1289,21.483333,1289,1205.800,4,Downstroke,0,1.04,,82,Thin profile
+1290,21.500000,1290,1206.735,4,Downstroke,0,1.04,,82,Thin profile
+1291,21.516667,1291,1207.671,4,Downstroke,0,1.00,,84,Thin profile
+1292,21.533333,1292,1208.606,4,Downstroke,0,1.00,,85,Thin profile
+1293,21.550000,1293,1209.542,4,Downstroke,0,1.00,,87,Thin profile
+1294,21.566667,1294,1210.477,4,Downstroke,0,1.00,,88,Thin profile
+1295,21.583333,1295,1211.413,4,Downstroke,0,1.00,,90,Thin profile
+1296,21.600000,1296,1212.348,4,Downstroke,0,1.00,,91,Thin profile
+1297,21.616667,1297,1213.283,4,Downstroke,0,1.00,,93,Thin profile
+1298,21.633333,1298,1214.219,4,Downstroke,0,1.00,,94,Thin profile
+1299,21.650000,1299,1215.154,4,Downstroke,0,1.00,,96,Thin profile
+1300,21.666667,1300,1216.090,4,Downstroke,0,1.06,,97,Thin profile
+1301,21.683333,1301,1217.025,4,Downstroke,0,1.06,,99,Thin profile
+1302,21.700000,1302,1217.961,4,Downstroke,0,1.13,,100,Thin profile
+1303,21.716667,1303,1218.896,4,Downstroke,0,1.15,,102,Thin profile
+1304,21.733333,1304,1219.832,4,Downstroke,0,1.20,,103,Thin profile
+1305,21.750000,1305,1220.767,4,Downstroke,0,1.31,,104,Thin profile
+1306,21.766667,1306,1221.703,4,Downstroke,0,1.31,,106,Thin profile
+1307,21.783333,1307,1222.638,4,Downstroke,0,1.31,,107,Thin profile
+1308,21.800000,1308,1223.573,4,Downstroke,0,1.31,,109,Thin profile
+1309,21.816667,1309,1224.509,4,Downstroke,0,1.31,,110,Thin profile
+1310,21.833333,1310,1225.444,4,Downstroke,0,1.33,,111,Thin profile
+1311,21.850000,1311,1226.380,4,Downstroke,0,1.33,,112,Thin profile
+1312,21.866667,1312,1227.315,4,Downstroke,0,1.33,,114,Thin profile
+1313,21.883333,1313,1228.251,4,Downstroke,0,1.40,,115,Thin profile
+1314,21.900000,1314,1229.186,4,Downstroke,0,1.40,,116,Thin profile
+1315,21.916667,1315,1230.122,4,Downstroke,0,1.40,,117,Thin profile
+1316,21.933333,1316,1231.057,4,Downstroke,0,1.42,,119,Thin profile
+1317,21.950000,1317,1231.993,4,Downstroke,0,1.42,,120,Thin profile
+1318,21.966667,1318,1232.928,4,Downstroke,0,1.42,,121,Thin profile
+1319,21.983333,1319,1233.863,4,Downstroke,0,1.42,,123,Thin profile
+1320,22.000000,1320,1234.799,4,Downstroke,0,1.47,,123,Thin profile
+1321,22.016667,1321,1235.734,4,Downstroke,0,1.47,,124,Thin profile
+1322,22.033333,1322,1236.670,4,Downstroke,0,1.47,,126,Thin profile
+1323,22.050000,1323,1237.605,4,Downstroke,0,1.47,,127,Thin profile
+1324,22.066667,1324,1238.541,4,Downstroke,0,1.60,,127,Thin profile
+1325,22.083333,1325,1239.476,4,Downstroke,0,1.70,,128,Thin profile
+1326,22.100000,1326,1240.412,4,Downstroke,0,1.89,,129,Thin profile
+1327,22.116667,1327,1241.347,4,Downstroke,0,2.00,,131,Thin profile
+1328,22.133333,1328,1242.283,4,Downstroke,0,2.14,,132,Thin profile
+1329,22.150000,1329,1243.218,4,Downstroke,0,2.31,,132,Thin profile
+1330,22.166667,1330,1244.153,4,Downstroke,0,2.33,,133,Thin profile
+1331,22.183333,1331,1245.089,4,Downstroke,0,2.44,,134,Thin profile
+1332,22.200000,1332,1246.024,4,Downstroke,0,2.46,,135,Thin profile
+1333,22.216667,1333,1246.960,4,Downstroke,0,2.50,,136,Thin profile
+1334,22.233333,1334,1247.895,4,Downstroke,0,2.52,,137,Thin profile
+1335,22.250000,1335,1248.831,4,Downstroke,0,2.59,,137,Thin profile
+1336,22.266667,1336,1249.766,4,Downstroke,0,2.62,,138,Thin profile
+1337,22.283333,1337,1250.702,4,Downstroke,0,2.62,,139,Thin profile
+1338,22.300000,1338,1251.637,4,Downstroke,0,2.62,,140,Thin profile
+1339,22.316667,1339,1252.572,4,Downstroke,0,2.62,,140,Thin profile
+1340,22.333333,1340,1253.508,4,Downstroke,0,2.64,,141,Thin profile
+1341,22.350000,1341,1254.443,4,Downstroke,0,2.64,,141,Thin profile
+1342,22.366667,1342,1255.379,4,Downstroke,0,2.65,,141,Thin profile
+1343,22.383333,1343,1256.314,4,Downstroke,0,2.65,,142,Thin profile
+1344,22.400000,1344,1257.250,4,Downstroke,0,2.67,,143,Thin profile
+1345,22.416667,1345,1258.185,4,Downstroke,0,2.68,,142,Thin profile
+1346,22.433333,1346,1259.121,4,Downstroke,0,2.68,,143,Thin profile
+1347,22.450000,1347,1260.056,4,Downstroke,0,2.68,,143,Thin profile
+1348,22.466667,1348,1260.992,4,Downstroke,0,2.68,,144,Thin profile
+1349,22.483333,1349,1261.927,4,Downstroke,0,2.68,,144,Thin profile
+1350,22.500000,1350,1262.862,4,Downstroke,0,2.68,,144,Thin profile
+1351,22.516667,1351,1263.798,4,Upstroke,0,2.68,,144,Thin profile
+1352,22.533333,1352,1264.733,4,Upstroke,0,2.68,,144,Thin profile
+1353,22.550000,1353,1265.669,4,Upstroke,0,2.68,,144,Thin profile
+1354,22.566667,1354,1266.604,4,Upstroke,0,2.68,,144,Thin profile
+1355,22.583333,1355,1267.540,4,Upstroke,0,2.68,,144,Thin profile
+1356,22.600000,1356,1268.475,4,Upstroke,0,2.68,,143,Thin profile
+1357,22.616667,1357,1269.411,4,Upstroke,0,2.68,,143,Thin profile
+1358,22.633333,1358,1270.346,4,Upstroke,0,2.68,,143,Thin profile
+1359,22.650000,1359,1271.282,4,Upstroke,0,2.72,,143,Thin profile
+1360,22.666667,1360,1272.217,4,Upstroke,0,2.76,,141,Thin profile
+1361,22.683333,1361,1273.152,4,Upstroke,0,2.77,,141,Thin profile
+1362,22.700000,1362,1274.088,4,Upstroke,0,2.77,,141,Thin profile
+1363,22.716667,1363,1275.023,4,Upstroke,0,2.77,,140,Thin profile
+1364,22.733333,1364,1275.959,4,Upstroke,0,2.79,,139,Thin profile
+1365,22.750000,1365,1276.894,4,Upstroke,0,2.81,,138,Thin profile
+1366,22.766667,1366,1277.830,4,Upstroke,0,3.64,,137,Thin profile
+1367,22.783333,1367,1278.765,4,Upstroke,0,3.72,,137,Thin profile
+1368,22.800000,1368,1279.701,4,Upstroke,0,3.89,,136,Thin profile
+1369,22.816667,1369,1280.636,4,Upstroke,0,3.92,,134,Thin profile
+1370,22.833333,1370,1281.572,4,Upstroke,0,3.96,,133,Thin profile
+1371,22.850000,1371,1282.507,4,Upstroke,0,4.01,,132,Thin profile
+1372,22.866667,1372,1283.442,4,Upstroke,0,4.06,,130,Thin profile
+1373,22.883333,1373,1284.378,4,Upstroke,0,4.09,,129,Thin profile
+1374,22.900000,1374,1285.313,4,Upstroke,0,4.13,,127,Thin profile
+1375,22.916667,1375,1286.249,4,Upstroke,0,4.16,,126,Thin profile
+1376,22.933333,1376,1287.184,4,Upstroke,0,4.24,,124,Thin profile
+1377,22.950000,1377,1288.120,4,Upstroke,0,4.25,,122,Thin profile
+1378,22.966667,1378,1289.055,4,Upstroke,0,4.25,,121,Thin profile
+1379,22.983333,1379,1289.991,4,Upstroke,0,4.26,,119,Thin profile
+1380,23.000000,1380,1290.926,4,Upstroke,0,4.26,,118,Thin profile
+1381,23.016667,1381,1291.862,4,Upstroke,0,4.29,,116,Thin profile
+1382,23.033333,1382,1292.797,4,Upstroke,0,4.31,,113,Thin profile
+1383,23.050000,1383,1293.732,4,Upstroke,0,4.31,,112,Thin profile
+1384,23.066667,1384,1294.668,4,Upstroke,0,4.31,,110,Thin profile
+1385,23.083333,1385,1295.603,4,Upstroke,0,4.31,,109,Thin profile
+1386,23.100000,1386,1296.539,4,Upstroke,0,4.31,,107,Thin profile
+1387,23.116667,1387,1297.474,4,Upstroke,0,4.31,,105,Thin profile
+1388,23.133333,1388,1298.410,4,Upstroke,0,4.31,,103,Thin profile
+1389,23.150000,1389,1299.345,4,Upstroke,0,4.31,,102,Thin profile
+1390,23.166667,1390,1300.281,4,Upstroke,0,4.31,,99,Thin profile
+1391,23.183333,1391,1301.216,4,Upstroke,0,4.32,,97,Thin profile
+1392,23.200000,1392,1302.152,4,Upstroke,0,4.32,,95,Thin profile
+1393,23.216667,1393,1303.087,4,Upstroke,0,4.32,,93,Thin profile
+1394,23.233333,1394,1304.022,4,Upstroke,0,4.32,,91,Thin profile
+1395,23.250000,1395,1304.958,4,Upstroke,0,4.32,,90,Thin profile
+1396,23.266667,1396,1305.893,4,Upstroke,0,4.35,,87,Thin profile
+1397,23.283333,1397,1306.829,4,Upstroke,0,4.35,,85,Thin profile
+1398,23.300000,1398,1307.764,4,Upstroke,0,4.35,,83,Thin profile
+1399,23.316667,1399,1308.700,4,Upstroke,0,4.35,,80,Thin profile
+1400,23.333333,1400,1309.635,4,Upstroke,0,4.35,,78,Thin profile
+1401,23.350000,1401,1310.571,4,Upstroke,0,4.35,,76,Thin profile
+1402,23.366667,1402,1311.506,4,Upstroke,0,4.35,,74,Thin profile
+1403,23.383333,1403,1312.442,4,Upstroke,0,4.35,,72,Thin profile
+1404,23.400000,1404,1313.377,4,Upstroke,0,4.38,,69,Thin profile
+1405,23.416667,1405,1314.312,4,Upstroke,0,4.38,,67,Thin profile
+1406,23.433333,1406,1315.248,4,Upstroke,0,4.39,,66,Thin profile
+1407,23.450000,1407,1316.183,4,Upstroke,0,4.41,,64,Thin profile
+1408,23.466667,1408,1317.119,4,Upstroke,0,4.42,,62,Thin profile
+1409,23.483333,1409,1318.054,4,Upstroke,0,4.45,,60,Thin profile
+1410,23.500000,1410,1318.990,4,Upstroke,0,4.50,,59,Thin profile
+1411,23.516667,1411,1319.925,4,Upstroke,0,4.51,,57,Thin profile
+1412,23.533333,1412,1320.861,4,Upstroke,0,4.53,,56,Thin profile
+1413,23.550000,1413,1321.796,4,Upstroke,0,4.54,,54,Thin profile
+1414,23.566667,1414,1322.732,4,Upstroke,0,4.54,,52,Thin profile
+1415,23.583333,1415,1323.667,4,Upstroke,0,4.56,,50,Thin profile
+1416,23.600000,1416,1324.602,4,Upstroke,0,4.56,,48,Thin profile
+1417,23.616667,1417,1325.538,4,Upstroke,0,4.57,,48,Thin profile
+1418,23.633333,1418,1326.473,4,Upstroke,0,4.57,,49,Thin profile
+1419,23.650000,1419,1327.409,4,Upstroke,1,4.57,,,Bird partly outside frame
+1420,23.666667,1420,1328.344,4,Upstroke,1,4.57,,,Bird partly outside frame
+1421,23.683333,1421,1329.280,4,Upstroke,1,4.57,,,Bird partly outside frame
+1422,23.700000,1422,1330.215,4,Upstroke,1,4.57,,,Bird partly outside frame
+1423,23.716667,1423,1331.151,4,Upstroke,1,4.57,,,Bird partly outside frame
+1424,23.733333,1424,1332.086,4,Upstroke,1,4.53,,,Bird partly outside frame
+1425,23.750000,1425,1333.022,4,Upstroke,1,4.53,,,Bird partly outside frame
+1426,23.766667,1426,1333.957,4,Upstroke,1,4.53,,,Bird partly outside frame
+1427,23.783333,1427,1334.892,4,Upstroke,1,4.53,,,Bird partly outside frame
+1428,23.800000,1428,1335.828,4,Upstroke,1,4.28,,,Bird partly outside frame
+1429,23.816667,1429,1336.763,4,Upstroke,1,4.28,,,Bird partly outside frame
+1430,23.833333,1430,1337.699,4,Upstroke,1,4.23,,,Bird partly outside frame
+1431,23.850000,1431,1338.634,4,Upstroke,1,4.21,,,Bird partly outside frame
+1432,23.866667,1432,1339.570,4,Upstroke,1,4.17,,,Bird partly outside frame
+1433,23.883333,1433,1340.505,4,Upstroke,1,4.16,,,Bird partly outside frame
+1434,23.900000,1434,1341.441,4,Upstroke,1,4.16,,,Bird partly outside frame
+1435,23.916667,1435,1342.376,4,Upstroke,1,4.15,,,Bird partly outside frame
+1436,23.933333,1436,1343.312,4,Upstroke,1,4.15,,,Bird partly outside frame
+1437,23.950000,1437,1344.247,4,Upstroke,1,4.12,,,Bird partly outside frame
+1438,23.966667,1438,1345.182,4,Upstroke,1,4.10,,,Bird partly outside frame
+1439,23.983333,1439,1346.118,4,Upstroke,1,4.03,,,Bird partly outside frame
+1440,24.000000,1440,1347.053,4,Upstroke,1,3.94,,,Bird partly outside frame
+1441,24.016667,1441,1347.989,4,Upstroke,1,3.94,,,Bird partly outside frame
+1442,24.033333,1442,1348.924,4,Upstroke,1,3.91,,,Bird partly outside frame
+1443,24.050000,1443,1349.860,4,Upstroke,1,3.87,,,Bird partly outside frame
+1444,24.066667,1444,1350.795,4,Upstroke,1,3.81,,,Bird partly outside frame
+1445,24.083333,1445,1351.731,4,Upstroke,1,3.81,,,Bird partly outside frame
+1446,24.100000,1446,1352.666,4,Upstroke,1,3.81,,,Bird partly outside frame
+1447,24.116667,1447,1353.601,4,Upstroke,1,3.81,,,Bird partly outside frame
+1448,24.133333,1448,1354.537,4,Upstroke,1,3.81,,,Bird partly outside frame
+1449,24.150000,1449,1355.472,4,Upstroke,1,3.81,,,Bird partly outside frame
+1450,24.166667,1450,1356.408,4,Upstroke,1,3.81,,,Bird partly outside frame
+1451,24.183333,1451,1357.343,4,Upstroke,1,3.81,,,Bird partly outside frame
+1452,24.200000,1452,1358.279,4,Upstroke,1,3.69,,,Bird partly outside frame
+1453,24.216667,1453,1359.214,4,Upstroke,1,3.69,,,Bird partly outside frame
+1454,24.233333,1454,1360.150,4,Upstroke,1,3.69,,,Bird partly outside frame
+1455,24.250000,1455,1361.085,4,Upstroke,1,3.69,,,Bird partly outside frame
+1456,24.266667,1456,1362.021,4,Upstroke,1,3.66,,,Bird partly outside frame
+1457,24.283333,1457,1362.956,4,Upstroke,1,3.65,,,Bird partly outside frame
+1458,24.300000,1458,1363.891,4,Upstroke,1,3.65,,,Bird partly outside frame
+1459,24.316667,1459,1364.827,4,Upstroke,1,3.60,,,Bird partly outside frame
+1460,24.333333,1460,1365.762,4,Upstroke,1,3.60,,,Bird partly outside frame
+1461,24.350000,1461,1366.698,4,Upstroke,1,3.60,,,Bird partly outside frame
+1462,24.366667,1462,1367.633,4,Upstroke,1,3.60,,,Bird partly outside frame
+1463,24.383333,1463,1368.569,4,Upstroke,1,3.60,,,Bird partly outside frame
+1464,24.400000,1464,1369.504,4,Upstroke,1,3.60,,,Bird partly outside frame
+1465,24.416667,1465,1370.440,4,Upstroke,1,3.60,,,Bird partly outside frame
+1466,24.433333,1466,1371.375,4,Upstroke,1,3.57,,,Bird partly outside frame
+1467,24.450000,1467,1372.311,4,Upstroke,1,3.57,,,Bird partly outside frame
+1468,24.466667,1468,1373.246,4,Upstroke,1,3.55,,,Bird partly outside frame
+1469,24.483333,1469,1374.181,4,Upstroke,1,3.55,,,Bird partly outside frame
+1470,24.500000,1470,1375.117,4,Upstroke,1,3.53,,,Bird partly outside frame
+1471,24.516667,1471,1376.052,4,Upstroke,1,3.50,,,Bird partly outside frame
+1472,24.533333,1472,1376.988,4,Upstroke,1,3.47,,,Bird partly outside frame
+1473,24.550000,1473,1377.923,4,Upstroke,1,3.46,,,Bird partly outside frame
+1474,24.566667,1474,1378.859,4,Upstroke,1,3.42,,,Bird partly outside frame
+1475,24.583333,1475,1379.794,4,Upstroke,1,3.42,,,Bird partly outside frame
+1476,24.600000,1476,1380.730,4,Upstroke,1,3.37,,,Bird partly outside frame
+1477,24.616667,1477,1381.665,4,Upstroke,1,3.37,,,Bird partly outside frame
+1478,24.633333,1478,1382.601,4,Upstroke,1,3.37,,,Bird partly outside frame
+1479,24.650000,1479,1383.536,4,Upstroke,1,3.36,,,Bird partly outside frame
+1480,24.666667,1480,1384.471,4,Upstroke,1,3.34,,,Bird partly outside frame
+1481,24.683333,1481,1385.407,4,Upstroke,1,3.33,,,Bird partly outside frame
+1482,24.700000,1482,1386.342,4,Upstroke,1,3.33,,,Bird partly outside frame
+1483,24.716667,1483,1387.278,4,Upstroke,1,3.33,,,Bird partly outside frame
+1484,24.733333,1484,1388.213,4,Upstroke,1,3.33,,,Bird partly outside frame
+1485,24.750000,1485,1389.149,4,Upstroke,1,3.36,,,Bird partly outside frame
+1486,24.766667,1486,1390.084,4,Upstroke,1,3.37,,,Bird partly outside frame
+1487,24.783333,1487,1391.020,4,Upstroke,1,3.37,,,Bird partly outside frame
+1488,24.800000,1488,1391.955,4,Upstroke,1,3.42,,,Bird partly outside frame
+1489,24.816667,1489,1392.891,4,Upstroke,1,3.42,,,Bird partly outside frame
+1490,24.833333,1490,1393.826,4,Upstroke,1,3.44,,,Bird partly outside frame
+1491,24.850000,1491,1394.761,4,Upstroke,1,3.64,,,Bird partly outside frame
+1492,24.866667,1492,1395.697,4,Upstroke,1,3.65,,,Bird partly outside frame
+1493,24.883333,1493,1396.632,4,Upstroke,1,3.84,,,Bird partly outside frame
+1494,24.900000,1494,1397.568,4,Upstroke,1,3.84,,,Bird partly outside frame
+1495,24.916667,1495,1398.503,4,Upstroke,1,3.86,,,Bird partly outside frame
+1496,24.933333,1496,1399.439,4,Upstroke,1,3.86,,,Bird partly outside frame
+1497,24.950000,1497,1400.374,4,Upstroke,1,3.86,,,Bird partly outside frame
+1498,24.966667,1498,1401.310,4,Upstroke,1,3.88,,,Bird partly outside frame
+1499,24.983333,1499,1402.245,4,Upstroke,1,3.88,,,Bird partly outside frame
+1500,25.000000,1500,1403.181,5,Downstroke,1,3.88,,,Bird partly outside frame
+1501,25.016667,1501,1404.116,5,Downstroke,1,3.88,,,Bird partly outside frame
+1502,25.033333,1502,1405.051,5,Downstroke,1,3.88,,,Bird partly outside frame
+1503,25.050000,1503,1405.987,5,Downstroke,1,3.88,,,Bird partly outside frame
+1504,25.066667,1504,1406.922,5,Downstroke,1,3.88,,,Bird partly outside frame
+1505,25.083333,1505,1407.858,5,Downstroke,1,3.86,,,Bird partly outside frame
+1506,25.100000,1506,1408.793,5,Downstroke,1,3.82,,,Bird partly outside frame
+1507,25.116667,1507,1409.729,5,Downstroke,1,3.82,,,Bird partly outside frame
+1508,25.133333,1508,1410.664,5,Downstroke,1,3.78,,,Bird partly outside frame
+1509,25.150000,1509,1411.600,5,Downstroke,1,3.74,,,Bird partly outside frame
+1510,25.166667,1510,1412.535,5,Downstroke,1,3.69,,,Bird partly outside frame
+1511,25.183333,1511,1413.471,5,Downstroke,1,3.67,,,Bird partly outside frame
+1512,25.200000,1512,1414.406,5,Downstroke,1,3.60,,,Bird partly outside frame
+1513,25.216667,1513,1415.341,5,Downstroke,1,3.32,,,Bird partly outside frame
+1514,25.233333,1514,1416.277,5,Downstroke,1,3.30,,,Bird partly outside frame
+1515,25.250000,1515,1417.212,5,Downstroke,1,3.24,,,Bird partly outside frame
+1516,25.266667,1516,1418.148,5,Downstroke,1,3.22,,,Bird partly outside frame
+1517,25.283333,1517,1419.083,5,Downstroke,1,3.21,,,Bird partly outside frame
+1518,25.300000,1518,1420.019,5,Downstroke,1,2.86,,,Bird partly outside frame
+1519,25.316667,1519,1420.954,5,Downstroke,1,2.86,,,Bird partly outside frame
+1520,25.333333,1520,1421.890,5,Downstroke,1,2.85,,,Bird partly outside frame
+1521,25.350000,1521,1422.825,5,Downstroke,1,2.85,,,Bird partly outside frame
+1522,25.366667,1522,1423.761,5,Downstroke,1,2.85,,,Bird partly outside frame
+1523,25.383333,1523,1424.696,5,Downstroke,1,2.85,,,Bird partly outside frame
+1524,25.400000,1524,1425.631,5,Downstroke,1,2.85,,,Bird partly outside frame
+1525,25.416667,1525,1426.567,5,Downstroke,1,2.85,,,Bird partly outside frame
+1526,25.433333,1526,1427.502,5,Downstroke,1,2.85,,,Bird partly outside frame
+1527,25.450000,1527,1428.438,5,Downstroke,1,2.85,,,Bird partly outside frame
+1528,25.466667,1528,1429.373,5,Downstroke,1,2.85,,,Bird partly outside frame
+1529,25.483333,1529,1430.309,5,Downstroke,1,2.86,,,Bird partly outside frame
+1530,25.500000,1530,1431.244,5,Downstroke,1,2.86,,,Bird partly outside frame
+1531,25.516667,1531,1432.180,5,Downstroke,1,2.93,,,Bird partly outside frame
+1532,25.533333,1532,1433.115,5,Downstroke,1,2.96,,,Bird partly outside frame
+1533,25.550000,1533,1434.051,5,Downstroke,1,2.98,,,Bird partly outside frame
+1534,25.566667,1534,1434.986,5,Downstroke,1,3.01,,,Bird partly outside frame
+1535,25.583333,1535,1435.921,5,Downstroke,1,3.03,,,Bird partly outside frame
+1536,25.600000,1536,1436.857,5,Downstroke,1,3.04,,,Bird partly outside frame
+1537,25.616667,1537,1437.792,5,Downstroke,1,3.10,,,Bird partly outside frame
+1538,25.633333,1538,1438.728,5,Downstroke,1,3.11,,,Bird partly outside frame
+1539,25.650000,1539,1439.663,5,Downstroke,1,3.12,,,Bird partly outside frame
+1540,25.666667,1540,1440.599,5,Downstroke,1,3.13,,,Bird partly outside frame
+1541,25.683333,1541,1441.534,5,Downstroke,1,3.16,,,Bird partly outside frame
+1542,25.700000,1542,1442.470,5,Downstroke,1,3.18,,,Bird partly outside frame
+1543,25.716667,1543,1443.405,5,Downstroke,1,3.18,,,Bird partly outside frame
+1544,25.733333,1544,1444.341,5,Downstroke,1,3.20,,,Bird partly outside frame
+1545,25.750000,1545,1445.276,5,Downstroke,1,3.26,,,Bird partly outside frame
+1546,25.766667,1546,1446.211,5,Downstroke,1,3.31,,,Bird partly outside frame
+1547,25.783333,1547,1447.147,5,Downstroke,1,3.31,,,Bird partly outside frame
+1548,25.800000,1548,1448.082,5,Downstroke,1,3.31,,,Bird partly outside frame
+1549,25.816667,1549,1449.018,5,Downstroke,1,3.31,,,Bird partly outside frame
+1550,25.833333,1550,1449.953,5,Downstroke,1,3.31,,,Bird partly outside frame
+1551,25.850000,1551,1450.889,5,Downstroke,1,3.31,,,Bird partly outside frame
+1552,25.866667,1552,1451.824,5,Downstroke,1,3.31,,,Bird partly outside frame
+1553,25.883333,1553,1452.760,5,Downstroke,1,3.31,,,Bird partly outside frame
+1554,25.900000,1554,1453.695,5,Downstroke,1,3.31,,,Bird partly outside frame
+1555,25.916667,1555,1454.630,5,Downstroke,1,3.31,,,Bird partly outside frame
+1556,25.933333,1556,1455.566,5,Downstroke,1,3.30,,,Bird partly outside frame
+1557,25.950000,1557,1456.501,5,Downstroke,1,3.28,,,Bird partly outside frame
+1558,25.966667,1558,1457.437,5,Downstroke,1,3.28,,,Bird partly outside frame
+1559,25.983333,1559,1458.372,5,Downstroke,1,3.19,,,Bird partly outside frame
+1560,26.000000,1560,1459.308,5,Downstroke,1,3.17,,,Bird partly outside frame
+1561,26.016667,1561,1460.243,5,Downstroke,1,3.15,,,Bird partly outside frame
+1562,26.033333,1562,1461.179,5,Downstroke,1,3.12,,,Bird partly outside frame
+1563,26.050000,1563,1462.114,5,Downstroke,1,3.12,,,Bird partly outside frame
+1564,26.066667,1564,1463.050,5,Downstroke,1,3.12,,,Bird partly outside frame
+1565,26.083333,1565,1463.985,5,Downstroke,1,3.12,,,Bird partly outside frame
+1566,26.100000,1566,1464.920,5,Downstroke,1,3.12,,,Bird partly outside frame
+1567,26.116667,1567,1465.856,5,Downstroke,1,3.11,,,Bird partly outside frame
+1568,26.133333,1568,1466.791,5,Downstroke,1,3.11,,,Bird partly outside frame
+1569,26.150000,1569,1467.727,5,Downstroke,1,3.11,,,Bird partly outside frame
+1570,26.166667,1570,1468.662,5,Downstroke,1,3.11,,,Bird partly outside frame
+1571,26.183333,1571,1469.598,5,Downstroke,1,3.11,,,Bird partly outside frame
+1572,26.200000,1572,1470.533,5,Downstroke,1,3.11,,,Bird partly outside frame
+1573,26.216667,1573,1471.469,5,Downstroke,1,3.12,,,Bird partly outside frame
+1574,26.233333,1574,1472.404,5,Downstroke,1,3.12,,,Bird partly outside frame
+1575,26.250000,1575,1473.340,5,Downstroke,1,3.12,,,Bird partly outside frame
+1576,26.266667,1576,1474.275,5,Downstroke,1,3.13,,,Bird partly outside frame
+1577,26.283333,1577,1475.210,5,Downstroke,1,3.15,,,Bird partly outside frame
+1578,26.300000,1578,1476.146,5,Downstroke,1,3.16,,,Bird partly outside frame
+1579,26.316667,1579,1477.081,5,Downstroke,1,3.16,,,Bird partly outside frame
+1580,26.333333,1580,1478.017,5,Downstroke,1,3.20,,,Bird partly outside frame
+1581,26.350000,1581,1478.952,5,Downstroke,1,3.26,,,Bird partly outside frame
+1582,26.366667,1582,1479.888,5,Downstroke,1,3.32,,,Bird partly outside frame
+1583,26.383333,1583,1480.823,5,Downstroke,1,3.35,,,Bird partly outside frame
+1584,26.400000,1584,1481.759,5,Downstroke,1,3.53,,,Bird partly outside frame
+1585,26.416667,1585,1482.694,5,Downstroke,0,3.60,,56,Thin profile
+1586,26.433333,1586,1483.630,5,Downstroke,0,3.64,,54,Thin profile
+1587,26.450000,1587,1484.565,5,Downstroke,0,3.64,,53,Thin profile
+1588,26.466667,1588,1485.500,5,Downstroke,0,3.65,,51,Thin profile
+1589,26.483333,1589,1486.436,5,Downstroke,0,3.65,,50,Thin profile
+1590,26.500000,1590,1487.371,5,Downstroke,0,3.65,,47,Thin profile
+1591,26.516667,1591,1488.307,5,Downstroke,0,3.65,,46,Thin profile
+1592,26.533333,1592,1489.242,5,Downstroke,0,3.65,,45,Thin profile
+1593,26.550000,1593,1490.178,5,Downstroke,0,3.65,,45,Thin profile
+1594,26.566667,1594,1491.113,5,Downstroke,0,3.65,,45,Thin profile
+1595,26.583333,1595,1492.049,5,Downstroke,0,3.65,,45,Thin profile
+1596,26.600000,1596,1492.984,5,Downstroke,0,3.65,,45,Thin profile
+1597,26.616667,1597,1493.920,5,Downstroke,0,3.65,,45,Thin profile
+1598,26.633333,1598,1494.855,5,Downstroke,0,3.64,,46,Thin profile
+1599,26.650000,1599,1495.790,5,Downstroke,0,3.63,,47,Thin profile
+1600,26.666667,1600,1496.726,5,Downstroke,0,3.61,,48,Thin profile
+1601,26.683333,1601,1497.661,5,Downstroke,0,3.60,,49,Thin profile
+1602,26.700000,1602,1498.597,5,Downstroke,0,3.57,,50,Thin profile
+1603,26.716667,1603,1499.532,5,Downstroke,0,3.56,,51,Thin profile
+1604,26.733333,1604,1500.468,5,Downstroke,0,3.55,,52,Thin profile
+1605,26.750000,1605,1501.403,5,Downstroke,0,3.53,,53,Thin profile
+1606,26.766667,1606,1502.339,5,Downstroke,0,3.51,,54,Thin profile
+1607,26.783333,1607,1503.274,5,Downstroke,0,3.43,,55,Thin profile
+1608,26.800000,1608,1504.210,5,Downstroke,0,3.23,,56,Thin profile
+1609,26.816667,1609,1505.145,5,Downstroke,0,3.20,,57,Thin profile
+1610,26.833333,1610,1506.080,5,Downstroke,0,3.15,,59,Thin profile
+1611,26.850000,1611,1507.016,5,Downstroke,0,3.15,,59,Thin profile
+1612,26.866667,1612,1507.951,5,Downstroke,0,3.15,,60,Thin profile
+1613,26.883333,1613,1508.887,5,Downstroke,0,3.15,,61,Thin profile
+1614,26.900000,1614,1509.822,5,Downstroke,0,3.11,,63,Thin profile
+1615,26.916667,1615,1510.758,5,Downstroke,0,3.11,,64,Thin profile
+1616,26.933333,1616,1511.693,5,Downstroke,0,3.11,,65,Thin profile
+1617,26.950000,1617,1512.629,5,Downstroke,0,3.11,,65,Thin profile
+1618,26.966667,1618,1513.564,5,Downstroke,0,3.11,,67,Thin profile
+1619,26.983333,1619,1514.500,5,Downstroke,0,3.11,,68,Thin profile
+1620,27.000000,1620,1515.435,5,Downstroke,0,3.11,,69,Thin profile
+1621,27.016667,1621,1516.370,5,Downstroke,0,3.11,,71,Thin profile
+1622,27.033333,1622,1517.306,5,Downstroke,0,3.16,,72,Thin profile
+1623,27.050000,1623,1518.241,5,Downstroke,0,3.16,,72,Thin profile
+1624,27.066667,1624,1519.177,5,Downstroke,0,3.17,,74,Thin profile
+1625,27.083333,1625,1520.112,5,Downstroke,0,3.29,,76,Thin profile
+1626,27.100000,1626,1521.048,5,Downstroke,0,3.31,,77,Thin profile
+1627,27.116667,1627,1521.983,5,Downstroke,0,3.32,,79,Thin profile
+1628,27.133333,1628,1522.919,5,Downstroke,0,3.41,,80,Thin profile
+1629,27.150000,1629,1523.854,5,Downstroke,0,3.50,,82,Thin profile
+1630,27.166667,1630,1524.790,5,Downstroke,0,3.52,,83,Thin profile
+1631,27.183333,1631,1525.725,5,Downstroke,0,3.58,,84,Thin profile
+1632,27.200000,1632,1526.660,5,Downstroke,0,3.60,,86,Thin profile
+1633,27.216667,1633,1527.596,5,Downstroke,0,3.63,,87,Thin profile
+1634,27.233333,1634,1528.531,5,Downstroke,0,3.91,,89,Thin profile
+1635,27.250000,1635,1529.467,5,Downstroke,0,3.94,,90,Thin profile
+1636,27.266667,1636,1530.402,5,Downstroke,0,4.05,,92,Thin profile
+1637,27.283333,1637,1531.338,5,Downstroke,0,4.06,,93,Thin profile
+1638,27.300000,1638,1532.273,5,Downstroke,0,4.37,,95,Thin profile
+1639,27.316667,1639,1533.209,5,Downstroke,0,4.39,,98,Thin profile
+1640,27.333333,1640,1534.144,5,Downstroke,0,4.45,,99,Thin profile
+1641,27.350000,1641,1535.080,5,Downstroke,0,4.49,,100,Thin profile
+1642,27.366667,1642,1536.015,5,Downstroke,0,4.56,,102,Thin profile
+1643,27.383333,1643,1536.950,5,Downstroke,0,4.77,,104,Thin profile
+1644,27.400000,1644,1537.886,5,Downstroke,0,4.83,,106,Thin profile
+1645,27.416667,1645,1538.821,5,Downstroke,0,5.10,,108,Thin profile
+1646,27.433333,1646,1539.757,5,Downstroke,0,5.29,,109,Thin profile
+1647,27.450000,1647,1540.692,5,Downstroke,0,5.36,,111,Thin profile
+1648,27.466667,1648,1541.628,5,Downstroke,0,5.50,,112,Thin profile
+1649,27.483333,1649,1542.563,5,Downstroke,0,5.56,,114,Thin profile
+1650,27.500000,1650,1543.499,5,Downstroke,0,5.59,,115,Thin profile
+1651,27.516667,1651,1544.434,5,Downstroke,0,5.60,,117,Thin profile
+1652,27.533333,1652,1545.370,5,Downstroke,0,5.72,,119,Thin profile
+1653,27.550000,1653,1546.305,5,Downstroke,0,5.85,,120,Thin profile
+1654,27.566667,1654,1547.240,5,Downstroke,0,5.92,,122,Thin profile
+1655,27.583333,1655,1548.176,5,Downstroke,0,6.12,,122,Reference uncertain
+1656,27.600000,1656,1549.111,5,Downstroke,0,6.16,,124,Reference uncertain
+1657,27.616667,1657,1550.047,5,Downstroke,1,6.26,,,Bird partly outside frame
+1658,27.633333,1658,1550.982,5,Downstroke,1,6.38,,,Bird partly outside frame
+1659,27.650000,1659,1551.918,5,Downstroke,1,6.46,,,Bird partly outside frame
+1660,27.666667,1660,1552.853,5,Downstroke,1,6.55,,,Bird partly outside frame
+1661,27.683333,1661,1553.789,5,Downstroke,1,6.70,,,Bird partly outside frame
+1662,27.700000,1662,1554.724,5,Downstroke,1,6.71,,,Bird partly outside frame
+1663,27.716667,1663,1555.659,5,Downstroke,1,6.74,,,Bird partly outside frame
+1664,27.733333,1664,1556.595,5,Downstroke,1,6.89,,,Bird partly outside frame
+1665,27.750000,1665,1557.530,5,Downstroke,1,6.93,,,Bird partly outside frame
+1666,27.766667,1666,1558.466,5,Downstroke,1,6.95,,,Bird partly outside frame
+1667,27.783333,1667,1559.401,5,Downstroke,1,7.06,,,Bird partly outside frame
+1668,27.800000,1668,1560.337,5,Downstroke,1,7.11,,,Bird partly outside frame
+1669,27.816667,1669,1561.272,5,Downstroke,1,7.15,,,Bird partly outside frame
+1670,27.833333,1670,1562.208,5,Downstroke,1,7.44,,,Bird partly outside frame
+1671,27.850000,1671,1563.143,5,Downstroke,1,7.46,,,Bird partly outside frame
+1672,27.866667,1672,1564.079,5,Downstroke,1,7.46,,,Bird partly outside frame
+1673,27.883333,1673,1565.014,5,Downstroke,1,7.51,,,Bird partly outside frame
+1674,27.900000,1674,1565.949,5,Downstroke,1,7.67,,,Bird partly outside frame
+1675,27.916667,1675,1566.885,5,Downstroke,1,7.82,,,Bird partly outside frame
+1676,27.933333,1676,1567.820,5,Downstroke,1,7.82,,,Bird partly outside frame
+1677,27.950000,1677,1568.756,5,Downstroke,1,7.83,,,Bird partly outside frame
+1678,27.966667,1678,1569.691,5,Downstroke,1,8.15,,,Bird partly outside frame
+1679,27.983333,1679,1570.627,5,Downstroke,1,8.18,,,Bird partly outside frame
+1680,28.000000,1680,1571.562,5,Downstroke,1,8.24,,,Bird partly outside frame
+1681,28.016667,1681,1572.498,5,Downstroke,1,8.29,,,Bird partly outside frame
+1682,28.033333,1682,1573.433,5,Downstroke,1,8.38,,,Bird partly outside frame
+1683,28.050000,1683,1574.369,5,Downstroke,1,8.50,,,Bird partly outside frame
+1684,28.066667,1684,1575.304,5,Downstroke,1,8.55,,,Bird partly outside frame
+1685,28.083333,1685,1576.239,5,Downstroke,1,8.57,,,Bird partly outside frame
+1686,28.100000,1686,1577.175,5,Downstroke,1,8.58,,,Bird partly outside frame
+1687,28.116667,1687,1578.110,5,Downstroke,1,8.66,,,Bird partly outside frame
+1688,28.133333,1688,1579.046,5,Downstroke,1,8.66,,,Bird partly outside frame
+1689,28.150000,1689,1579.981,5,Downstroke,1,8.66,,,Bird partly outside frame
+1690,28.166667,1690,1580.917,5,Downstroke,1,8.66,,,Bird partly outside frame
+1691,28.183333,1691,1581.852,5,Downstroke,1,8.66,,,Bird partly outside frame
+1692,28.200000,1692,1582.788,5,Downstroke,1,8.66,,,Bird partly outside frame
+1693,28.216667,1693,1583.723,5,Downstroke,1,8.66,,,Bird partly outside frame
+1694,28.233333,1694,1584.659,5,Downstroke,1,8.66,,,Bird partly outside frame
+1695,28.250000,1695,1585.594,5,Downstroke,1,8.66,,,Bird partly outside frame
+1696,28.266667,1696,1586.529,5,Downstroke,1,8.65,,,Bird partly outside frame
+1697,28.283333,1697,1587.465,5,Downstroke,1,8.58,,,Bird partly outside frame
+1698,28.300000,1698,1588.400,5,Downstroke,1,8.57,,,Bird partly outside frame
+1699,28.316667,1699,1589.336,5,Downstroke,1,8.45,,,Bird partly outside frame
+1700,28.333333,1700,1590.271,5,Downstroke,1,8.40,,,Bird partly outside frame
+1701,28.350000,1701,1591.207,5,Downstroke,1,8.31,,,Bird partly outside frame
+1702,28.366667,1702,1592.142,5,Downstroke,1,8.25,,,Bird partly outside frame
+1703,28.383333,1703,1593.078,5,Downstroke,1,8.20,,,Bird partly outside frame
+1704,28.400000,1704,1594.013,5,Downstroke,1,8.04,,,Bird partly outside frame
+1705,28.416667,1705,1594.949,5,Downstroke,1,7.92,,,Bird partly outside frame
+1706,28.433333,1706,1595.884,5,Upstroke,1,7.73,,,Bird partly outside frame
+1707,28.450000,1707,1596.819,5,Upstroke,1,7.72,,,Bird partly outside frame
+1708,28.466667,1708,1597.755,5,Upstroke,0,7.51,,150,Reference uncertain
+1709,28.483333,1709,1598.690,5,Upstroke,0,7.39,,150,Reference uncertain
+1710,28.500000,1710,1599.626,5,Upstroke,0,7.12,,149,Reference uncertain
+1711,28.516667,1711,1600.561,5,Upstroke,0,7.03,,148,Reference uncertain
+1712,28.533333,1712,1601.497,5,Upstroke,0,6.86,,147,Reference uncertain
+1713,28.550000,1713,1602.432,5,Upstroke,0,6.80,,144,Reference uncertain
+1714,28.566667,1714,1603.368,5,Upstroke,0,6.68,,143,Reference uncertain
+1715,28.583333,1715,1604.303,5,Upstroke,0,6.55,,142,Reference uncertain
+1716,28.600000,1716,1605.239,5,Upstroke,0,6.31,,140,Reference uncertain
+1717,28.616667,1717,1606.174,5,Upstroke,0,6.17,,139,Reference uncertain
+1718,28.633333,1718,1607.109,5,Upstroke,0,5.90,,138,Thin profile
+1719,28.650000,1719,1608.045,5,Upstroke,0,5.79,,136,Thin profile
+1720,28.666667,1720,1608.980,5,Upstroke,0,5.60,,134,Thin profile
+1721,28.683333,1721,1609.916,5,Upstroke,0,5.36,,133,Thin profile
+1722,28.700000,1722,1610.851,5,Upstroke,0,5.30,,131,Thin profile
+1723,28.716667,1723,1611.787,5,Upstroke,0,5.24,,129,Thin profile
+1724,28.733333,1724,1612.722,5,Upstroke,0,4.89,,127,Thin profile
+1725,28.750000,1725,1613.658,5,Upstroke,0,4.84,,125,Thin profile
+1726,28.766667,1726,1614.593,5,Upstroke,0,4.67,,123,Thin profile
+1727,28.783333,1727,1615.529,5,Upstroke,0,4.58,,121,Thin profile
+1728,28.800000,1728,1616.464,5,Upstroke,0,4.49,,119,Thin profile
+1729,28.816667,1729,1617.399,5,Upstroke,0,4.33,,117,Thin profile
+1730,28.833333,1730,1618.335,5,Upstroke,0,4.33,,115,Thin profile
+1731,28.850000,1731,1619.270,5,Upstroke,0,4.20,,113,Thin profile
+1732,28.866667,1732,1620.206,5,Upstroke,0,4.05,,112,Thin profile
+1733,28.883333,1733,1621.141,5,Upstroke,0,4.03,,110,Thin profile
+1734,28.900000,1734,1622.077,5,Upstroke,0,3.96,,108,Thin profile
+1735,28.916667,1735,1623.012,5,Upstroke,0,3.96,,106,Thin profile
+1736,28.933333,1736,1623.948,5,Upstroke,0,3.88,,104,Thin profile
+1737,28.950000,1737,1624.883,5,Upstroke,0,3.88,,103,Thin profile
+1738,28.966667,1738,1625.819,5,Upstroke,0,3.88,,101,Thin profile
+1739,28.983333,1739,1626.754,5,Upstroke,0,3.88,,98,Thin profile
+1740,29.000000,1740,1627.689,5,Upstroke,0,3.88,,96,Thin profile
+1741,29.016667,1741,1628.625,5,Upstroke,0,3.88,,95,Thin profile
+1742,29.033333,1742,1629.560,5,Upstroke,0,3.88,,92,Thin profile
+1743,29.050000,1743,1630.496,5,Upstroke,0,3.88,,90,Thin profile
+1744,29.066667,1744,1631.431,5,Upstroke,0,4.03,,89,Thin profile
+1745,29.083333,1745,1632.367,5,Upstroke,0,4.05,,86,Thin profile
+1746,29.100000,1746,1633.302,5,Upstroke,0,4.10,,84,Thin profile
+1747,29.116667,1747,1634.238,5,Upstroke,0,4.17,,82,Thin profile
+1748,29.133333,1748,1635.173,5,Upstroke,0,4.21,,80,Thin profile
+1749,29.150000,1749,1636.109,5,Upstroke,0,4.25,,79,Thin profile
+1750,29.166667,1750,1637.044,5,Upstroke,0,4.31,,77,Thin profile
+1751,29.183333,1751,1637.979,5,Upstroke,0,4.33,,75,Thin profile
+1752,29.200000,1752,1638.915,5,Upstroke,0,4.34,,73,Thin profile
+1753,29.216667,1753,1639.850,5,Upstroke,0,4.36,,71,Thin profile
+1754,29.233333,1754,1640.786,5,Upstroke,0,4.41,,69,Thin profile
+1755,29.250000,1755,1641.721,5,Upstroke,0,4.44,,67,Thin profile
+1756,29.266667,1756,1642.657,5,Upstroke,0,4.46,,65,Thin profile
+1757,29.283333,1757,1643.592,5,Upstroke,0,4.51,,64,Thin profile
+1758,29.300000,1758,1644.528,5,Upstroke,0,4.59,,61,Thin profile
+1759,29.316667,1759,1645.463,5,Upstroke,0,4.60,,60,Thin profile
+1760,29.333333,1760,1646.399,5,Upstroke,0,4.72,,57,Thin profile
+1761,29.350000,1761,1647.334,5,Upstroke,0,4.80,,55,Thin profile
+1762,29.366667,1762,1648.269,5,Upstroke,0,4.82,,54,Thin profile
+1763,29.383333,1763,1649.205,5,Upstroke,0,5.01,,51,Thin profile
+1764,29.400000,1764,1650.140,5,Upstroke,0,5.01,,48,Thin profile
+1765,29.416667,1765,1651.076,5,Upstroke,0,5.01,,49,Thin profile
+1766,29.433333,1766,1652.011,5,Upstroke,0,5.01,,50,Thin profile
+1767,29.450000,1767,1652.947,5,Upstroke,0,5.01,,50,Thin profile
+1768,29.466667,1768,1653.882,5,Upstroke,0,5.01,,51,Thin profile
+1769,29.483333,1769,1654.818,5,Upstroke,0,5.01,,51,Thin profile
+1770,29.500000,1770,1655.753,5,Upstroke,0,5.01,,51,Thin profile
+1771,29.516667,1771,1656.688,5,Upstroke,0,5.01,,52,Thin profile
+1772,29.533333,1772,1657.624,5,Upstroke,0,5.01,,52,Thin profile
+1773,29.550000,1773,1658.559,5,Upstroke,0,5.01,,53,Thin profile
+1774,29.566667,1774,1659.495,5,Upstroke,0,4.75,,54,Thin profile
+1775,29.583333,1775,1660.430,5,Upstroke,0,4.67,,54,Thin profile
+1776,29.600000,1776,1661.366,5,Upstroke,0,4.52,,55,Thin profile
+1777,29.616667,1777,1662.301,5,Upstroke,0,4.44,,56,Thin profile
+1778,29.633333,1778,1663.237,5,Upstroke,0,4.40,,57,Thin profile
+1779,29.650000,1779,1664.172,5,Upstroke,0,4.39,,57,Thin profile
+1780,29.666667,1780,1665.108,5,Upstroke,0,4.39,,57,Thin profile
+1781,29.683333,1781,1666.043,5,Upstroke,0,4.38,,58,Thin profile
+1782,29.700000,1782,1666.978,5,Upstroke,0,4.32,,59,Thin profile
+1783,29.716667,1783,1667.914,5,Upstroke,0,4.27,,61,Thin profile
+1784,29.733333,1784,1668.849,5,Upstroke,0,4.24,,65,Thin profile
+1785,29.750000,1785,1669.785,5,Upstroke,0,4.15,,67,Thin profile
+1786,29.766667,1786,1670.720,5,Upstroke,0,4.11,,69,Thin profile
+1787,29.783333,1787,1671.656,5,Upstroke,0,4.06,,70,Thin profile
+1788,29.800000,1788,1672.591,5,Upstroke,0,4.03,,73,Thin profile
+1789,29.816667,1789,1673.527,5,Upstroke,0,3.93,,75,Thin profile
+1790,29.833333,1790,1674.462,5,Upstroke,0,3.92,,78,Thin profile
+1791,29.850000,1791,1675.398,5,Upstroke,0,3.72,,80,Thin profile
+1792,29.866667,1792,1676.333,5,Upstroke,0,3.69,,83,Thin profile
+1793,29.883333,1793,1677.268,5,Upstroke,0,3.64,,86,Thin profile
+1794,29.900000,1794,1678.204,5,Upstroke,0,3.64,,88,Thin profile
+1795,29.916667,1795,1679.139,5,Upstroke,0,3.63,,91,Thin profile
+1796,29.933333,1796,1680.075,5,Upstroke,0,3.58,,93,Thin profile
+1797,29.950000,1797,1681.010,5,Upstroke,0,3.58,,95,Thin profile
+1798,29.966667,1798,1681.946,5,Upstroke,0,3.59,,98,Thin profile
+1799,29.983333,1799,1682.881,5,Upstroke,0,3.59,,100,Thin profile
+1800,30.000000,1800,1683.817,5,Upstroke,0,3.59,,103,Thin profile
+1801,30.016667,1801,1684.752,5,Upstroke,0,3.59,,105,Thin profile
+1802,30.033333,1802,1685.688,5,Upstroke,0,3.59,,108,Thin profile
+1803,30.050000,1803,1686.623,5,Upstroke,0,3.59,,111,Thin profile
+1804,30.066667,1804,1687.558,5,Upstroke,0,3.59,,113,Thin profile
+1805,30.083333,1805,1688.494,5,Upstroke,0,3.63,,115,Thin profile
+1806,30.100000,1806,1689.429,5,Upstroke,0,3.63,,118,Thin profile
+1807,30.116667,1807,1690.365,5,Upstroke,0,3.63,,120,Thin profile
+1808,30.133333,1808,1691.300,5,Upstroke,0,3.70,,123,Thin profile
+1809,30.150000,1809,1692.236,5,Upstroke,0,3.72,,126,Thin profile
+1810,30.166667,1810,1693.171,5,Upstroke,0,3.79,,128,Thin profile
+1811,30.183333,1811,1694.107,5,Upstroke,0,3.88,,131,Thin profile
+1812,30.200000,1812,1695.042,5,Upstroke,0,3.90,,133,Thin profile
+1813,30.216667,1813,1695.978,5,Upstroke,0,3.90,,136,Thin profile
+1814,30.233333,1814,1696.913,5,Upstroke,0,3.96,,139,Thin profile
+1815,30.250000,1815,1697.848,5,Upstroke,0,3.96,,141,Thin profile
+1816,30.266667,1816,1698.784,5,Upstroke,0,3.96,,143,Thin profile
+1817,30.283333,1817,1699.719,5,Upstroke,0,3.98,,145,Thin profile
+1818,30.300000,1818,1700.655,5,Upstroke,0,4.02,,148,Thin profile
+1819,30.316667,1819,1701.590,5,Upstroke,0,4.04,,150,Thin profile
+1820,30.333333,1820,1702.526,5,Upstroke,0,4.05,,152,Thin profile
+1821,30.350000,1821,1703.461,5,Upstroke,0,4.06,,154,Thin profile
+1822,30.366667,1822,1704.397,5,Upstroke,0,4.09,,156,Thin profile
+1823,30.383333,1823,1705.332,5,Upstroke,0,4.13,,157,Thin profile
+1824,30.400000,1824,1706.268,5,Upstroke,0,4.15,,159,Thin profile
+1825,30.416667,1825,1707.203,5,Upstroke,0,4.16,,161,Thin profile
+1826,30.433333,1826,1708.138,5,Upstroke,0,4.16,,162,Thin profile
+1827,30.450000,1827,1709.074,5,Upstroke,0,4.16,,164,Thin profile
+1828,30.466667,1828,1710.009,5,Upstroke,0,4.16,,165,Thin profile
+1829,30.483333,1829,1710.945,5,Upstroke,0,4.19,,166,Thin profile
+1830,30.500000,1830,1711.880,5,Upstroke,0,4.19,,166,Thin profile
+1831,30.516667,1831,1712.816,5,Upstroke,0,4.20,,168,Thin profile
+1832,30.533333,1832,1713.751,5,Upstroke,0,4.21,,169,Thin profile
+1833,30.550000,1833,1714.687,5,Upstroke,0,4.22,,170,Thin profile
+1834,30.566667,1834,1715.622,5,Upstroke,0,4.22,,170,Thin profile
+1835,30.583333,1835,1716.558,5,Upstroke,0,4.22,,171,Thin profile
+1836,30.600000,1836,1717.493,5,Upstroke,0,4.22,,171,Thin profile
+1837,30.616667,1837,1718.428,5,Upstroke,0,4.25,,172,Thin profile
+1838,30.633333,1838,1719.364,5,Upstroke,0,4.25,,172,Thin profile
+1839,30.650000,1839,1720.299,5,Upstroke,0,4.22,,171,Thin profile
+1840,30.666667,1840,1721.235,6,Downstroke,0,4.22,,171,Thin profile
+1841,30.683333,1841,1722.170,6,Downstroke,0,4.22,,171,Thin profile
+1842,30.700000,1842,1723.106,6,Downstroke,0,4.22,,171,Thin profile
+1843,30.716667,1843,1724.041,6,Downstroke,0,4.22,,171,Thin profile
+1844,30.733333,1844,1724.977,6,Downstroke,0,4.25,,170,Thin profile
+1845,30.750000,1845,1725.912,6,Downstroke,0,4.25,,170,Thin profile
+1846,30.766667,1846,1726.848,6,Downstroke,0,4.26,,170,Thin profile
+1847,30.783333,1847,1727.783,6,Downstroke,0,4.26,,169,Thin profile
+1848,30.800000,1848,1728.718,6,Downstroke,0,4.30,,168,Thin profile
+1849,30.816667,1849,1729.654,6,Downstroke,0,4.30,,168,Thin profile
+1850,30.833333,1850,1730.589,6,Downstroke,0,4.33,,167,Thin profile
+1851,30.850000,1851,1731.525,6,Downstroke,0,4.33,,166,Thin profile
+1852,30.866667,1852,1732.460,6,Downstroke,0,4.33,,165,Thin profile
+1853,30.883333,1853,1733.396,6,Downstroke,0,4.33,,165,Thin profile
+1854,30.900000,1854,1734.331,6,Downstroke,0,4.33,,163,Thin profile
+1855,30.916667,1855,1735.267,6,Downstroke,0,4.30,,162,Thin profile
+1856,30.933333,1856,1736.202,6,Downstroke,0,4.26,,160,Thin profile
+1857,30.950000,1857,1737.138,6,Downstroke,0,4.22,,159,Thin profile
+1858,30.966667,1858,1738.073,6,Downstroke,0,4.21,,158,Thin profile
+1859,30.983333,1859,1739.008,6,Downstroke,0,4.14,,157,Thin profile
+1860,31.000000,1860,1739.944,6,Downstroke,0,4.09,,155,Thin profile
+1861,31.016667,1861,1740.879,6,Downstroke,0,4.01,,153,Thin profile
+1862,31.033333,1862,1741.815,6,Downstroke,0,4.00,,153,Thin profile
+1863,31.050000,1863,1742.750,6,Downstroke,0,3.95,,151,Thin profile
+1864,31.066667,1864,1743.686,6,Downstroke,0,3.88,,149,Thin profile
+1865,31.083333,1865,1744.621,6,Downstroke,0,3.81,,149,Thin profile
+1866,31.100000,1866,1745.557,6,Downstroke,0,3.19,,147,Thin profile
+1867,31.116667,1867,1746.492,6,Downstroke,0,3.14,,145,Thin profile
+1868,31.133333,1868,1747.428,6,Downstroke,0,3.02,,144,Thin profile
+1869,31.150000,1869,1748.363,6,Downstroke,0,3.02,,142,Thin profile
+1870,31.166667,1870,1749.298,6,Downstroke,0,3.02,,141,Thin profile
+1871,31.183333,1871,1750.234,6,Downstroke,0,3.02,,139,Thin profile
+1872,31.200000,1872,1751.169,6,Downstroke,0,3.02,,137,Thin profile
+1873,31.216667,1873,1752.105,6,Downstroke,0,3.02,,136,Thin profile
+1874,31.233333,1874,1753.040,6,Downstroke,0,3.02,,134,Thin profile
+1875,31.250000,1875,1753.976,6,Downstroke,0,3.02,,133,Thin profile
+1876,31.266667,1876,1754.911,6,Downstroke,0,3.02,,131,Thin profile
+1877,31.283333,1877,1755.847,6,Downstroke,0,3.02,,129,Thin profile
+1878,31.300000,1878,1756.782,6,Downstroke,0,3.02,,128,Thin profile
+1879,31.316667,1879,1757.717,6,Downstroke,0,3.02,,126,Thin profile
+1880,31.333333,1880,1758.653,6,Downstroke,0,3.03,,124,Thin profile
+1881,31.350000,1881,1759.588,6,Downstroke,0,3.03,,122,Thin profile
+1882,31.366667,1882,1760.524,6,Downstroke,0,3.03,,121,Thin profile
+1883,31.383333,1883,1761.459,6,Downstroke,0,3.04,,119,Thin profile
+1884,31.400000,1884,1762.395,6,Downstroke,0,3.05,,118,Thin profile
+1885,31.416667,1885,1763.330,6,Downstroke,0,3.06,,116,Thin profile
+1886,31.433333,1886,1764.266,6,Downstroke,0,3.06,,115,Thin profile
+1887,31.450000,1887,1765.201,6,Downstroke,0,3.19,,113,Thin profile
+1888,31.466667,1888,1766.137,6,Downstroke,0,3.21,,111,Thin profile
+1889,31.483333,1889,1767.072,6,Downstroke,0,3.31,,110,Thin profile
+1890,31.500000,1890,1768.007,6,Downstroke,0,3.32,,108,Thin profile
+1891,31.516667,1891,1768.943,6,Downstroke,0,3.32,,106,Thin profile
+1892,31.533333,1892,1769.878,6,Downstroke,0,3.33,,105,Thin profile
+1893,31.550000,1893,1770.814,6,Downstroke,0,3.40,,103,Thin profile
+1894,31.566667,1894,1771.749,6,Downstroke,0,3.43,,101,Thin profile
+1895,31.583333,1895,1772.685,6,Downstroke,0,3.48,,99,Thin profile
+1896,31.600000,1896,1773.620,6,Downstroke,0,3.50,,98,Thin profile
+1897,31.616667,1897,1774.556,6,Downstroke,0,3.51,,96,Thin profile
+1898,31.633333,1898,1775.491,6,Downstroke,0,3.55,,95,Thin profile
+1899,31.650000,1899,1776.427,6,Downstroke,0,3.55,,93,Thin profile
+1900,31.666667,1900,1777.362,6,Downstroke,0,3.55,,92,Thin profile
+1901,31.683333,1901,1778.297,6,Downstroke,0,3.55,,90,Thin profile
+1902,31.700000,1902,1779.233,6,Downstroke,0,3.55,,89,Thin profile
+1903,31.716667,1903,1780.168,6,Downstroke,0,3.55,,87,Thin profile
+1904,31.733333,1904,1781.104,6,Downstroke,0,3.55,,85,Thin profile
+1905,31.750000,1905,1782.039,6,Downstroke,0,3.55,,83,Thin profile
+1906,31.766667,1906,1782.975,6,Downstroke,0,3.51,,82,Thin profile
+1907,31.783333,1907,1783.910,6,Downstroke,0,3.50,,80,Thin profile
+1908,31.800000,1908,1784.846,6,Downstroke,0,3.43,,79,Thin profile
+1909,31.816667,1909,1785.781,6,Downstroke,0,3.40,,77,Thin profile
+1910,31.833333,1910,1786.717,6,Downstroke,0,3.22,,76,Thin profile
+1911,31.850000,1911,1787.652,6,Downstroke,0,3.11,,74,Thin profile
+1912,31.866667,1912,1788.587,6,Downstroke,0,2.87,,72,Thin profile
+1913,31.883333,1913,1789.523,6,Downstroke,0,2.87,,70,Thin profile
+1914,31.900000,1914,1790.458,6,Downstroke,0,2.75,,69,Thin profile
+1915,31.916667,1915,1791.394,6,Downstroke,0,2.73,,67,Thin profile
+1916,31.933333,1916,1792.329,6,Downstroke,0,2.68,,65,Thin profile
+1917,31.950000,1917,1793.265,6,Downstroke,0,2.63,,63,Thin profile
+1918,31.966667,1918,1794.200,6,Downstroke,0,2.53,,62,Thin profile
+1919,31.983333,1919,1795.136,6,Downstroke,0,2.52,,60,Thin profile
+1920,32.000000,1920,1796.071,6,Downstroke,0,2.50,,58,Thin profile
+1921,32.016667,1921,1797.007,6,Downstroke,0,2.47,,56,Thin profile
+1922,32.033333,1922,1797.942,6,Downstroke,0,2.46,,54,Thin profile
+1923,32.050000,1923,1798.877,6,Downstroke,0,2.43,,52,Thin profile
+1924,32.066667,1924,1799.813,6,Downstroke,0,2.43,,51,Thin profile
+1925,32.083333,1925,1800.748,6,Downstroke,0,2.42,,49,Thin profile
+1926,32.100000,1926,1801.684,6,Downstroke,0,2.41,,47,Thin profile
+1927,32.116667,1927,1802.619,6,Downstroke,0,2.41,,45,Thin profile
+1928,32.133333,1928,1803.555,6,Downstroke,0,2.40,,43,Thin profile
+1929,32.150000,1929,1804.490,6,Downstroke,0,2.38,,42,Thin profile
+1930,32.166667,1930,1805.426,6,Downstroke,0,2.36,,43,Thin profile
+1931,32.183333,1931,1806.361,6,Downstroke,0,2.36,,45,Thin profile
+1932,32.200000,1932,1807.297,6,Downstroke,0,2.29,,45,Thin profile
+1933,32.216667,1933,1808.232,6,Downstroke,0,2.26,,47,Thin profile
+1934,32.233333,1934,1809.167,6,Downstroke,0,2.22,,47,Thin profile
+1935,32.250000,1935,1810.103,6,Downstroke,0,2.20,,49,Thin profile
+1936,32.266667,1936,1811.038,6,Downstroke,0,2.20,,50,Thin profile
+1937,32.283333,1937,1811.974,6,Downstroke,0,2.19,,51,Thin profile
+1938,32.300000,1938,1812.909,6,Downstroke,0,2.19,,52,Thin profile
+1939,32.316667,1939,1813.845,6,Downstroke,0,2.17,,54,Thin profile
+1940,32.333333,1940,1814.780,6,Downstroke,0,2.17,,54,Thin profile
+1941,32.350000,1941,1815.716,6,Downstroke,0,2.19,,56,Thin profile
+1942,32.366667,1942,1816.651,6,Downstroke,0,2.20,,57,Thin profile
+1943,32.383333,1943,1817.587,6,Downstroke,0,2.22,,57,Thin profile
+1944,32.400000,1944,1818.522,6,Downstroke,0,2.22,,59,Thin profile
+1945,32.416667,1945,1819.457,6,Downstroke,0,2.23,,60,Thin profile
+1946,32.433333,1946,1820.393,6,Downstroke,0,2.28,,61,Thin profile
+1947,32.450000,1947,1821.328,6,Downstroke,0,2.29,,62,Thin profile
+1948,32.466667,1948,1822.264,6,Downstroke,0,2.29,,63,Thin profile
+1949,32.483333,1949,1823.199,6,Downstroke,0,2.29,,64,Thin profile
+1950,32.500000,1950,1824.135,6,Downstroke,0,2.29,,65,Thin profile
+1951,32.516667,1951,1825.070,6,Downstroke,0,2.30,,66,Thin profile
+1952,32.533333,1952,1826.006,6,Downstroke,0,2.30,,67,Thin profile
+1953,32.550000,1953,1826.941,6,Downstroke,0,2.34,,68,Thin profile
+1954,32.566667,1954,1827.877,6,Downstroke,0,2.39,,69,Thin profile
+1955,32.583333,1955,1828.812,6,Downstroke,0,2.39,,70,Thin profile
+1956,32.600000,1956,1829.747,6,Downstroke,0,2.39,,71,Thin profile
+1957,32.616667,1957,1830.683,6,Downstroke,0,2.41,,72,Thin profile
+1958,32.633333,1958,1831.618,6,Downstroke,0,2.41,,73,Thin profile
+1959,32.650000,1959,1832.554,6,Downstroke,0,2.41,,74,Thin profile
+1960,32.666667,1960,1833.489,6,Downstroke,0,2.41,,75,Thin profile
+1961,32.683333,1961,1834.425,6,Downstroke,0,2.41,,77,Thin profile
+1962,32.700000,1962,1835.360,6,Downstroke,0,2.41,,78,Thin profile
+1963,32.716667,1963,1836.296,6,Downstroke,0,2.41,,79,Thin profile
+1964,32.733333,1964,1837.231,6,Downstroke,0,2.40,,80,Thin profile
+1965,32.750000,1965,1838.167,6,Downstroke,0,2.40,,82,Thin profile
+1966,32.766667,1966,1839.102,6,Downstroke,0,2.35,,83,Thin profile
+1967,32.783333,1967,1840.037,6,Downstroke,0,2.31,,84,Thin profile
+1968,32.800000,1968,1840.973,6,Downstroke,0,2.31,,86,Thin profile
+1969,32.816667,1969,1841.908,6,Downstroke,0,2.28,,87,Thin profile
+1970,32.833333,1970,1842.844,6,Downstroke,0,2.22,,88,Thin profile
+1971,32.850000,1971,1843.779,6,Downstroke,0,2.10,,89,Thin profile
+1972,32.866667,1972,1844.715,6,Downstroke,0,1.95,,91,Thin profile
+1973,32.883333,1973,1845.650,6,Downstroke,0,1.93,,92,Thin profile
+1974,32.900000,1974,1846.586,6,Downstroke,0,1.90,,93,Thin profile
+1975,32.916667,1975,1847.521,6,Downstroke,0,1.90,,95,Thin profile
+1976,32.933333,1976,1848.457,6,Downstroke,0,1.74,,96,Thin profile
+1977,32.950000,1977,1849.392,6,Downstroke,0,1.74,,97,Thin profile
+1978,32.966667,1978,1850.327,6,Downstroke,0,1.74,,99,Thin profile
+1979,32.983333,1979,1851.263,6,Downstroke,0,1.74,,100,Thin profile
+1980,33.000000,1980,1852.198,6,Downstroke,0,1.74,,101,Thin profile
+1981,33.016667,1981,1853.134,6,Downstroke,0,1.74,,102,Thin profile
+1982,33.033333,1982,1854.069,6,Downstroke,0,1.74,,104,Thin profile
+1983,33.050000,1983,1855.005,6,Downstroke,0,1.74,,106,Thin profile
+1984,33.066667,1984,1855.940,6,Downstroke,0,1.74,,107,Thin profile
+1985,33.083333,1985,1856.876,6,Downstroke,0,1.74,,108,Thin profile
+1986,33.100000,1986,1857.811,6,Downstroke,0,1.74,,109,Thin profile
+1987,33.116667,1987,1858.746,6,Downstroke,0,1.79,,110,Thin profile
+1988,33.133333,1988,1859.682,6,Downstroke,0,1.82,,111,Thin profile
+1989,33.150000,1989,1860.617,6,Downstroke,0,1.82,,112,Thin profile
+1990,33.166667,1990,1861.553,6,Downstroke,0,1.85,,114,Thin profile
+1991,33.183333,1991,1862.488,6,Downstroke,0,1.85,,116,Thin profile
+1992,33.200000,1992,1863.424,6,Downstroke,0,1.86,,117,Thin profile
+1993,33.216667,1993,1864.359,6,Downstroke,0,1.86,,118,Thin profile
+1994,33.233333,1994,1865.295,6,Downstroke,0,1.86,,119,Thin profile
+1995,33.250000,1995,1866.230,6,Downstroke,0,1.86,,119,Thin profile
+1996,33.266667,1996,1867.166,6,Downstroke,0,1.86,,120,Thin profile
+1997,33.283333,1997,1868.101,6,Downstroke,0,1.86,,121,Thin profile
+1998,33.300000,1998,1869.036,6,Downstroke,0,1.86,,122,Thin profile
+1999,33.316667,1999,1869.972,6,Downstroke,0,1.86,,124,Thin profile
+2000,33.333333,2000,1870.907,6,Downstroke,0,1.86,,124,Thin profile
+2001,33.350000,2001,1871.843,6,Downstroke,0,1.86,,125,Thin profile
+2002,33.366667,2002,1872.778,6,Downstroke,0,1.86,,126,Thin profile
+2003,33.383333,2003,1873.714,6,Downstroke,0,1.86,,127,Thin profile
+2004,33.400000,2004,1874.649,6,Downstroke,0,1.74,,128,Thin profile
+2005,33.416667,2005,1875.585,6,Downstroke,0,1.69,,128,Thin profile
+2006,33.433333,2006,1876.520,6,Downstroke,0,1.69,,130,Thin profile
+2007,33.450000,2007,1877.456,6,Downstroke,0,1.64,,130,Thin profile
+2008,33.466667,2008,1878.391,6,Downstroke,0,1.50,,130,Thin profile
+2009,33.483333,2009,1879.326,6,Downstroke,0,1.46,,132,Thin profile
+2010,33.500000,2010,1880.262,6,Downstroke,0,1.46,,132,Thin profile
+2011,33.516667,2011,1881.197,6,Downstroke,0,1.46,,133,Thin profile
+2012,33.533333,2012,1882.133,6,Downstroke,0,1.44,,133,Thin profile
+2013,33.550000,2013,1883.068,6,Downstroke,0,1.43,,133,Thin profile
+2014,33.566667,2014,1884.004,6,Downstroke,0,1.26,,133,Thin profile
+2015,33.583333,2015,1884.939,6,Downstroke,0,1.09,,134,Thin profile
+2016,33.600000,2016,1885.875,6,Downstroke,0,1.08,,134,Thin profile
+2017,33.616667,2017,1886.810,6,Downstroke,0,1.07,,135,Thin profile
+2018,33.633333,2018,1887.746,6,Downstroke,0,0.96,,135,Thin profile
+2019,33.650000,2019,1888.681,6,Downstroke,0,0.85,,135,Thin profile
+2020,33.666667,2020,1889.616,6,Upstroke,0,,,135,No clear tail sample
+2021,33.683333,2021,1890.552,6,Upstroke,0,,,135,No clear tail sample
+2022,33.700000,2022,1891.487,6,Upstroke,0,,,134,No clear tail sample
+2023,33.716667,2023,1892.423,6,Upstroke,0,,,134,No clear tail sample
+2024,33.733333,2024,1893.358,6,Upstroke,0,,,134,No clear tail sample
+2025,33.750000,2025,1894.294,6,Upstroke,0,,,134,No clear tail sample
+2026,33.766667,2026,1895.229,6,Upstroke,0,,,133,No clear tail sample
+2027,33.783333,2027,1896.165,6,Upstroke,0,,,132,No clear tail sample
+2028,33.800000,2028,1897.100,6,Upstroke,0,,,132,No clear tail sample
+2029,33.816667,2029,1898.036,6,Upstroke,0,,,131,No clear tail sample
+2030,33.833333,2030,1898.971,6,Upstroke,0,,,130,No clear tail sample
+2031,33.850000,2031,1899.906,6,Upstroke,0,,,129,No clear tail sample
+2032,33.866667,2032,1900.842,6,Upstroke,0,,,128,No clear tail sample
+2033,33.883333,2033,1901.777,6,Upstroke,0,,,127,No clear tail sample
+2034,33.900000,2034,1902.713,6,Upstroke,0,,,128,No clear tail sample
+2035,33.916667,2035,1903.648,6,Upstroke,0,,,127,No clear tail sample
+2036,33.933333,2036,1904.584,6,Upstroke,0,,,126,No clear tail sample
+2037,33.950000,2037,1905.519,6,Upstroke,0,,,125,No clear tail sample
+2038,33.966667,2038,1906.455,6,Upstroke,0,,,123,No clear tail sample
+2039,33.983333,2039,1907.390,6,Upstroke,0,,,121,No clear tail sample
+2040,34.000000,2040,1908.326,6,Upstroke,0,,,120,No clear tail sample
+2041,34.016667,2041,1909.261,6,Upstroke,0,4.54,,119,Thin profile
+2042,34.033333,2042,1910.196,6,Upstroke,0,4.56,,118,Thin profile
+2043,34.050000,2043,1911.132,6,Upstroke,0,4.54,,117,Thin profile
+2044,34.066667,2044,1912.067,6,Upstroke,0,4.56,,114,Thin profile
+2045,34.083333,2045,1913.003,6,Upstroke,0,4.54,,113,Thin profile
+2046,34.100000,2046,1913.938,6,Upstroke,0,4.53,,112,Thin profile
+2047,34.116667,2047,1914.874,6,Upstroke,0,4.54,,110,Thin profile
+2048,34.133333,2048,1915.809,6,Upstroke,0,4.53,,109,Thin profile
+2049,34.150000,2049,1916.745,6,Upstroke,0,4.53,,107,Thin profile
+2050,34.166667,2050,1917.680,6,Upstroke,0,4.53,,106,Thin profile
+2051,34.183333,2051,1918.616,6,Upstroke,0,4.54,,104,Thin profile
+2052,34.200000,2052,1919.551,6,Upstroke,0,4.54,,102,Thin profile
+2053,34.216667,2053,1920.486,6,Upstroke,0,4.54,,101,Thin profile
+2054,34.233333,2054,1921.422,6,Upstroke,0,4.54,,99,Thin profile
+2055,34.250000,2055,1922.357,6,Upstroke,0,4.54,,97,Thin profile
+2056,34.266667,2056,1923.293,6,Upstroke,0,4.59,,96,Thin profile
+2057,34.283333,2057,1924.228,6,Upstroke,0,4.59,,95,Thin profile
+2058,34.300000,2058,1925.164,6,Upstroke,0,4.60,,93,Thin profile
+2059,34.316667,2059,1926.099,6,Upstroke,0,4.60,,91,Thin profile
+2060,34.333333,2060,1927.035,6,Upstroke,0,4.63,,89,Thin profile
+2061,34.350000,2061,1927.970,6,Upstroke,0,4.65,,87,Thin profile
+2062,34.366667,2062,1928.906,6,Upstroke,0,4.68,,86,Thin profile
+2063,34.383333,2063,1929.841,6,Upstroke,0,4.68,,84,Thin profile
+2064,34.400000,2064,1930.776,6,Upstroke,0,4.69,,83,Thin profile
+2065,34.416667,2065,1931.712,6,Upstroke,0,4.76,,81,Thin profile
+2066,34.433333,2066,1932.647,6,Upstroke,0,4.80,,79,Thin profile
+2067,34.450000,2067,1933.583,6,Upstroke,0,4.85,,77,Thin profile
+2068,34.466667,2068,1934.518,6,Upstroke,0,4.97,,75,Thin profile
+2069,34.483333,2069,1935.454,6,Upstroke,0,4.98,,73,Thin profile
+2070,34.500000,2070,1936.389,6,Upstroke,0,5.00,,71,Thin profile
+2071,34.516667,2071,1937.325,6,Upstroke,0,5.04,,69,Thin profile
+2072,34.533333,2072,1938.260,6,Upstroke,0,5.05,,67,Thin profile
+2073,34.550000,2073,1939.196,6,Upstroke,0,5.13,,65,Thin profile
+2074,34.566667,2074,1940.131,6,Upstroke,0,5.15,,63,Thin profile
+2075,34.583333,2075,1941.066,6,Upstroke,0,5.20,,61,Thin profile
+2076,34.600000,2076,1942.002,6,Upstroke,0,5.21,,59,Thin profile
+2077,34.616667,2077,1942.937,6,Upstroke,0,5.23,,58,Thin profile
+2078,34.633333,2078,1943.873,6,Upstroke,0,5.25,,56,Thin profile
+2079,34.650000,2079,1944.808,6,Upstroke,0,5.27,,54,Thin profile
+2080,34.666667,2080,1945.744,6,Upstroke,0,5.27,,53,Thin profile
+2081,34.683333,2081,1946.679,6,Upstroke,0,5.28,,51,Thin profile
+2082,34.700000,2082,1947.615,6,Upstroke,0,5.29,,49,Thin profile
+2083,34.716667,2083,1948.550,6,Upstroke,0,5.29,,48,Thin profile
+2084,34.733333,2084,1949.486,6,Upstroke,0,5.29,,47,Thin profile
+2085,34.750000,2085,1950.421,6,Upstroke,0,5.29,,45,Thin profile
+2086,34.766667,2086,1951.356,6,Upstroke,0,,,43,No clear tail sample
+2087,34.783333,2087,1952.292,6,Upstroke,0,,,43,No clear tail sample
+2088,34.800000,2088,1953.227,6,Upstroke,0,,,45,No clear tail sample
+2089,34.816667,2089,1954.163,6,Upstroke,0,,,45,No clear tail sample
+2090,34.833333,2090,1955.098,6,Upstroke,0,,,45,No clear tail sample
+2091,34.850000,2091,1956.034,6,Upstroke,0,,,45,No clear tail sample
+2092,34.866667,2092,1956.969,6,Upstroke,0,,,47,No clear tail sample
+2093,34.883333,2093,1957.905,6,Upstroke,0,,,47,No clear tail sample
+2094,34.900000,2094,1958.840,6,Upstroke,0,,,47,No clear tail sample
+2095,34.916667,2095,1959.775,6,Upstroke,0,,,48,No clear tail sample
+2096,34.933333,2096,1960.711,6,Upstroke,0,,,49,No clear tail sample
+2097,34.950000,2097,1961.646,6,Upstroke,0,,,49,No clear tail sample
+2098,34.966667,2098,1962.582,6,Upstroke,0,,,49,No clear tail sample
+2099,34.983333,2099,1963.517,6,Upstroke,0,,,51,No clear tail sample
+2100,35.000000,2100,1964.453,6,Upstroke,0,,,51,No clear tail sample
+2101,35.016667,2101,1965.388,6,Upstroke,0,,,51,No clear tail sample
+2102,35.033333,2102,1966.324,6,Upstroke,0,,,52,No clear tail sample
+2103,35.050000,2103,1967.259,6,Upstroke,0,,,53,No clear tail sample
+2104,35.066667,2104,1968.195,6,Upstroke,0,,,53,No clear tail sample
+2105,35.083333,2105,1969.130,6,Upstroke,0,,,53,No clear tail sample
+2106,35.100000,2106,1970.065,6,Upstroke,0,,,55,No clear tail sample
+2107,35.116667,2107,1971.001,6,Upstroke,0,,,55,No clear tail sample
+2108,35.133333,2108,1971.936,6,Upstroke,0,,,57,No clear tail sample
+2109,35.150000,2109,1972.872,6,Upstroke,0,,,57,No clear tail sample
+2110,35.166667,2110,1973.807,6,Upstroke,0,,,59,No clear tail sample
+2111,35.183333,2111,1974.743,6,Upstroke,0,4.62,,60,Thin profile
+2112,35.200000,2112,1975.678,6,Upstroke,0,4.64,,61,Thin profile
+2113,35.216667,2113,1976.614,6,Upstroke,0,4.67,,63,Thin profile
+2114,35.233333,2114,1977.549,6,Upstroke,0,4.73,,63,Thin profile
+2115,35.250000,2115,1978.485,6,Upstroke,0,4.67,,65,Thin profile
+2116,35.266667,2116,1979.420,6,Upstroke,0,4.64,,68,Thin profile
+2117,35.283333,2117,1980.355,6,Upstroke,0,4.62,,70,Thin profile
+2118,35.300000,2118,1981.291,6,Upstroke,0,4.57,,73,Thin profile
+2119,35.316667,2119,1982.226,6,Upstroke,0,4.53,,75,Thin profile
+2120,35.333333,2120,1983.162,6,Upstroke,0,4.52,,77,Thin profile
+2121,35.350000,2121,1984.097,6,Upstroke,0,4.53,,80,Thin profile
+2122,35.366667,2122,1985.033,6,Upstroke,0,4.52,,83,Thin profile
+2123,35.383333,2123,1985.968,6,Upstroke,0,4.51,,85,Thin profile
+2124,35.400000,2124,1986.904,6,Upstroke,0,4.49,,87,Thin profile
+2125,35.416667,2125,1987.839,6,Upstroke,0,4.49,,90,Thin profile
+2126,35.433333,2126,1988.775,6,Upstroke,0,4.49,,93,Thin profile
+2127,35.450000,2127,1989.710,6,Upstroke,0,4.49,,95,Thin profile
+2128,35.466667,2128,1990.645,6,Upstroke,0,4.43,,98,Thin profile
+2129,35.483333,2129,1991.581,6,Upstroke,0,4.42,,101,Thin profile
+2130,35.500000,2130,1992.516,6,Upstroke,0,4.42,,104,Thin profile
+2131,35.516667,2131,1993.452,6,Upstroke,0,4.39,,107,Thin profile
+2132,35.533333,2132,1994.387,6,Upstroke,0,4.35,,110,Thin profile
+2133,35.550000,2133,1995.323,6,Upstroke,0,4.30,,113,Thin profile
+2134,35.566667,2134,1996.258,6,Upstroke,0,4.28,,115,Thin profile
+2135,35.583333,2135,1997.194,6,Upstroke,0,4.22,,118,Thin profile
+2136,35.600000,2136,1998.129,6,Upstroke,0,4.21,,121,Thin profile
+2137,35.616667,2137,1999.065,6,Upstroke,0,4.17,,124,Thin profile
+2138,35.633333,2138,2000.000,6,Upstroke,0,4.13,,126,Thin profile
+2139,35.650000,2139,2000.935,6,Upstroke,0,4.12,,130,Thin profile
+2140,35.666667,2140,2001.871,6,Upstroke,0,4.10,,133,Thin profile
+2141,35.683333,2141,2002.806,6,Upstroke,0,4.05,,137,Thin profile
+2142,35.700000,2142,2003.742,6,Upstroke,0,4.05,,139,Thin profile
+2143,35.716667,2143,2004.677,6,Upstroke,0,4.05,,142,Thin profile
+2144,35.733333,2144,2005.613,6,Upstroke,0,4.04,,145,Thin profile
+2145,35.750000,2145,2006.548,6,Upstroke,0,4.04,,147,Thin profile
+2146,35.766667,2146,2007.484,6,Upstroke,0,4.04,,151,Thin profile
+2147,35.783333,2147,2008.419,6,Upstroke,0,4.05,,154,Thin profile
+2148,35.800000,2148,2009.355,6,Upstroke,0,4.10,,156,Thin profile
+2149,35.816667,2149,2010.290,6,Upstroke,0,4.10,,159,Thin profile
+2150,35.833333,2150,2011.225,6,Upstroke,0,4.10,,160,Thin profile
+2151,35.850000,2151,2012.161,6,Upstroke,0,4.10,,163,Thin profile
+2152,35.866667,2152,2013.096,6,Upstroke,0,4.10,,165,Thin profile
+2153,35.883333,2153,2014.032,6,Upstroke,0,4.10,,167,Thin profile
+2154,35.900000,2154,2014.967,6,Upstroke,0,4.10,,168,Thin profile
+2155,35.916667,2155,2015.903,6,Upstroke,0,4.11,,170,Thin profile
+2156,35.933333,2156,2016.838,6,Upstroke,0,4.13,,171,Thin profile
+2157,35.950000,2157,2017.774,6,Upstroke,0,4.19,,173,Thin profile
+2158,35.966667,2158,2018.709,6,Upstroke,0,4.20,,174,Thin profile
+2159,35.983333,2159,2019.645,6,Upstroke,0,4.24,,175,Thin profile
+2160,36.000000,2160,2020.580,6,Upstroke,0,4.25,,176,Thin profile
+2161,36.016667,2161,2021.515,6,Upstroke,0,4.27,,177,Thin profile
+2162,36.033333,2162,2022.451,6,Upstroke,0,4.28,,177,Thin profile
+2163,36.050000,2163,2023.386,6,Upstroke,0,4.28,,178,Thin profile
+2164,36.066667,2164,2024.322,6,Upstroke,0,4.29,,178,Thin profile
+2165,36.083333,2165,2025.257,6,Upstroke,0,4.29,,179,Thin profile
+2166,36.100000,2166,2026.193,6,Upstroke,0,4.29,,178,Thin profile
+2167,36.116667,2167,2027.128,6,Upstroke,0,4.31,,179,Thin profile
+2168,36.133333,2168,2028.064,6,Upstroke,0,4.31,,178,Thin profile
+2169,36.150000,2169,2028.999,7,Downstroke,0,4.31,,179,Thin profile
+2170,36.166667,2170,2029.935,7,Downstroke,0,4.33,,178,Thin profile
+2171,36.183333,2171,2030.870,7,Downstroke,0,4.33,,177,Thin profile
+2172,36.200000,2172,2031.805,7,Downstroke,0,4.33,,178,Thin profile
+2173,36.216667,2173,2032.741,7,Downstroke,0,4.40,,177,Thin profile
+2174,36.233333,2174,2033.676,7,Downstroke,0,4.41,,176,Thin profile
+2175,36.250000,2175,2034.612,7,Downstroke,0,4.40,,176,Thin profile
+2176,36.266667,2176,2035.547,7,Downstroke,0,4.34,,175,Thin profile
+2177,36.283333,2177,2036.483,7,Downstroke,0,4.40,,174,Thin profile
+2178,36.300000,2178,2037.418,7,Downstroke,0,4.41,,173,Thin profile
+2179,36.316667,2179,2038.354,7,Downstroke,0,4.41,,173,Thin profile
+2180,36.333333,2180,2039.289,7,Downstroke,0,4.41,,172,Thin profile
+2181,36.350000,2181,2040.225,7,Downstroke,0,4.41,,171,Thin profile
+2182,36.366667,2182,2041.160,7,Downstroke,0,4.41,,170,Thin profile
+2183,36.383333,2183,2042.095,7,Downstroke,0,4.41,,169,Thin profile
+2184,36.400000,2184,2043.031,7,Downstroke,0,4.41,,168,Thin profile
+2185,36.416667,2185,2043.966,7,Downstroke,0,4.34,,167,Thin profile
+2186,36.433333,2186,2044.902,7,Downstroke,0,4.34,,166,Thin profile
+2187,36.450000,2187,2045.837,7,Downstroke,0,4.41,,165,Thin profile
+2188,36.466667,2188,2046.773,7,Downstroke,0,4.41,,164,Thin profile
+2189,36.483333,2189,2047.708,7,Downstroke,0,4.41,,162,Thin profile
+2190,36.500000,2190,2048.644,7,Downstroke,0,4.34,,161,Thin profile
+2191,36.516667,2191,2049.579,7,Downstroke,0,4.30,,159,Thin profile
+2192,36.533333,2192,2050.514,7,Downstroke,0,4.25,,158,Thin profile
+2193,36.550000,2193,2051.450,7,Downstroke,0,4.24,,157,Thin profile
+2194,36.566667,2194,2052.385,7,Downstroke,0,4.24,,156,Thin profile
+2195,36.583333,2195,2053.321,7,Downstroke,0,4.24,,154,Thin profile
+2196,36.600000,2196,2054.256,7,Downstroke,0,4.16,,152,Thin profile
+2197,36.616667,2197,2055.192,7,Downstroke,0,4.09,,151,Thin profile
+2198,36.633333,2198,2056.127,7,Downstroke,0,4.09,,149,Thin profile
+2199,36.650000,2199,2057.063,7,Downstroke,0,4.09,,147,Thin profile
+2200,36.666667,2200,2057.998,7,Downstroke,0,4.08,,146,Thin profile
+2201,36.683333,2201,2058.934,7,Downstroke,0,4.09,,144,Thin profile
+2202,36.700000,2202,2059.869,7,Downstroke,0,4.15,,142,Thin profile
+2203,36.716667,2203,2060.804,7,Downstroke,0,4.13,,141,Thin profile
+2204,36.733333,2204,2061.740,7,Downstroke,0,4.13,,139,Thin profile
+2205,36.750000,2205,2062.675,7,Downstroke,0,4.13,,137,Thin profile
+2206,36.766667,2206,2063.611,7,Downstroke,0,4.13,,136,Thin profile
+2207,36.783333,2207,2064.546,7,Downstroke,0,4.13,,133,Thin profile
+2208,36.800000,2208,2065.482,7,Downstroke,0,4.13,,132,Thin profile
+2209,36.816667,2209,2066.417,7,Downstroke,0,4.12,,130,Thin profile
+2210,36.833333,2210,2067.353,7,Downstroke,0,4.09,,129,Thin profile
+2211,36.850000,2211,2068.288,7,Downstroke,0,4.08,,126,Thin profile
+2212,36.866667,2212,2069.224,7,Downstroke,0,4.12,,125,Thin profile
+2213,36.883333,2213,2070.159,7,Downstroke,0,4.12,,123,Thin profile
+2214,36.900000,2214,2071.094,7,Downstroke,0,4.12,,121,Thin profile
+2215,36.916667,2215,2072.030,7,Downstroke,0,4.11,,119,Thin profile
+2216,36.933333,2216,2072.965,7,Downstroke,0,4.08,,117,Thin profile
+2217,36.950000,2217,2073.901,7,Downstroke,0,4.06,,115,Thin profile
+2218,36.966667,2218,2074.836,7,Downstroke,0,4.08,,114,Thin profile
+2219,36.983333,2219,2075.772,7,Downstroke,0,4.06,,111,Thin profile
+2220,37.000000,2220,2076.707,7,Downstroke,0,4.05,,110,Thin profile
+2221,37.016667,2221,2077.643,7,Downstroke,0,4.06,,108,Thin profile
+2222,37.033333,2222,2078.578,7,Downstroke,0,4.05,,106,Thin profile
+2223,37.050000,2223,2079.514,7,Downstroke,0,4.04,,105,Thin profile
+2224,37.066667,2224,2080.449,7,Downstroke,0,4.00,,103,Thin profile
+2225,37.083333,2225,2081.384,7,Downstroke,0,4.04,,101,Thin profile
+2226,37.100000,2226,2082.320,7,Downstroke,0,,,99,No clear tail sample
+2227,37.116667,2227,2083.255,7,Downstroke,0,,,97,No clear tail sample
+2228,37.133333,2228,2084.191,7,Downstroke,0,,,96,No clear tail sample
+2229,37.150000,2229,2085.126,7,Downstroke,0,,,93,No clear tail sample
+2230,37.166667,2230,2086.062,7,Downstroke,0,,,91,No clear tail sample
+2231,37.183333,2231,2086.997,7,Downstroke,0,,,90,No clear tail sample
+2232,37.200000,2232,2087.933,7,Downstroke,0,,,87,No clear tail sample
+2233,37.216667,2233,2088.868,7,Downstroke,0,,,85,No clear tail sample
+2234,37.233333,2234,2089.804,7,Downstroke,0,,,84,No clear tail sample
+2235,37.250000,2235,2090.739,7,Downstroke,0,,,82,No clear tail sample
+2236,37.266667,2236,2091.674,7,Downstroke,0,,,80,No clear tail sample
+2237,37.283333,2237,2092.610,7,Downstroke,0,,,77,No clear tail sample
+2238,37.300000,2238,2093.545,7,Downstroke,0,,,76,No clear tail sample
+2239,37.316667,2239,2094.481,7,Downstroke,0,,,74,No clear tail sample
+2240,37.333333,2240,2095.416,7,Downstroke,0,,,72,No clear tail sample
+2241,37.350000,2241,2096.352,7,Downstroke,0,,,70,No clear tail sample
+2242,37.366667,2242,2097.287,7,Downstroke,0,,,68,No clear tail sample
+2243,37.383333,2243,2098.223,7,Downstroke,0,,,66,No clear tail sample
+2244,37.400000,2244,2099.158,7,Downstroke,0,,,64,No clear tail sample
+2245,37.416667,2245,2100.094,7,Downstroke,0,,,63,No clear tail sample
+2246,37.433333,2246,2101.029,7,Downstroke,0,,,60,No clear tail sample
+2247,37.450000,2247,2101.964,7,Downstroke,0,,,59,No clear tail sample
+2248,37.466667,2248,2102.900,7,Downstroke,0,,,58,No clear tail sample
+2249,37.483333,2249,2103.835,7,Downstroke,0,,,57,No clear tail sample
+2250,37.500000,2250,2104.771,7,Downstroke,0,,,57,No clear tail sample
+2251,37.516667,2251,2105.706,7,Downstroke,0,,,56,No clear tail sample
+2252,37.533333,2252,2106.642,7,Downstroke,0,,,55,No clear tail sample
+2253,37.550000,2253,2107.577,7,Downstroke,0,,,54,No clear tail sample
+2254,37.566667,2254,2108.513,7,Downstroke,0,,,54,No clear tail sample
+2255,37.583333,2255,2109.448,7,Downstroke,0,,,53,No clear tail sample
+2256,37.600000,2256,2110.384,7,Downstroke,0,,,52,No clear tail sample
+2257,37.616667,2257,2111.319,7,Downstroke,0,,,52,No clear tail sample
+2258,37.633333,2258,2112.254,7,Downstroke,0,,,53,No clear tail sample
+2259,37.650000,2259,2113.190,7,Downstroke,0,,,55,No clear tail sample
+2260,37.666667,2260,2114.125,7,Downstroke,0,,,55,No clear tail sample
+2261,37.683333,2261,2115.061,7,Downstroke,0,,,56,No clear tail sample
+2262,37.700000,2262,2115.996,7,Downstroke,0,,,58,No clear tail sample
+2263,37.716667,2263,2116.932,7,Downstroke,0,,,59,No clear tail sample
+2264,37.733333,2264,2117.867,7,Downstroke,0,,,60,No clear tail sample
+2265,37.750000,2265,2118.803,7,Downstroke,0,,,62,No clear tail sample
+2266,37.766667,2266,2119.738,7,Downstroke,0,,,63,No clear tail sample
+2267,37.783333,2267,2120.674,7,Downstroke,0,,,64,No clear tail sample
+2268,37.800000,2268,2121.609,7,Downstroke,0,,,65,No clear tail sample
+2269,37.816667,2269,2122.544,7,Downstroke,0,,,67,No clear tail sample
+2270,37.833333,2270,2123.480,7,Downstroke,0,,,68,No clear tail sample
+2271,37.850000,2271,2124.415,7,Downstroke,0,,,69,No clear tail sample
+2272,37.866667,2272,2125.351,7,Downstroke,0,,,70,No clear tail sample
+2273,37.883333,2273,2126.286,7,Downstroke,0,,,71,No clear tail sample
+2274,37.900000,2274,2127.222,7,Downstroke,0,,,73,No clear tail sample
+2275,37.916667,2275,2128.157,7,Downstroke,0,,,74,No clear tail sample
+2276,37.933333,2276,2129.093,7,Downstroke,0,,,75,No clear tail sample
+2277,37.950000,2277,2130.028,7,Downstroke,0,,,76,No clear tail sample
+2278,37.966667,2278,2130.964,7,Downstroke,0,,,77,No clear tail sample
+2279,37.983333,2279,2131.899,7,Downstroke,0,,,78,No clear tail sample
+2280,38.000000,2280,2132.834,7,Downstroke,0,,,79,No clear tail sample
+2281,38.016667,2281,2133.770,7,Downstroke,0,,,81,No clear tail sample
+2282,38.033333,2282,2134.705,7,Downstroke,0,,,82,No clear tail sample
+2283,38.050000,2283,2135.641,7,Downstroke,0,,,83,No clear tail sample
+2284,38.066667,2284,2136.576,7,Downstroke,0,,,85,No clear tail sample
+2285,38.083333,2285,2137.512,7,Downstroke,0,,,86,No clear tail sample
+2286,38.100000,2286,2138.447,7,Downstroke,0,,,87,No clear tail sample
+2287,38.116667,2287,2139.383,7,Downstroke,0,,,89,No clear tail sample
+2288,38.133333,2288,2140.318,7,Downstroke,0,,,90,No clear tail sample
+2289,38.150000,2289,2141.254,7,Downstroke,0,,,92,No clear tail sample
+2290,38.166667,2290,2142.189,7,Downstroke,0,,,93,No clear tail sample
+2291,38.183333,2291,2143.124,7,Downstroke,0,,,94,No clear tail sample
+2292,38.200000,2292,2144.060,7,Downstroke,0,,,96,No clear tail sample
+2293,38.216667,2293,2144.995,7,Downstroke,0,,,97,No clear tail sample
+2294,38.233333,2294,2145.931,7,Downstroke,0,,,99,No clear tail sample
+2295,38.250000,2295,2146.866,7,Downstroke,0,,,101,No clear tail sample
+2296,38.266667,2296,2147.802,7,Downstroke,0,,,101,No clear tail sample
+2297,38.283333,2297,2148.737,7,Downstroke,0,,,103,No clear tail sample
+2298,38.300000,2298,2149.673,7,Downstroke,0,,,104,No clear tail sample
+2299,38.316667,2299,2150.608,7,Downstroke,0,,,106,No clear tail sample
+2300,38.333333,2300,2151.543,7,Downstroke,0,,,108,No clear tail sample
+2301,38.350000,2301,2152.479,7,Downstroke,0,,,109,No clear tail sample
+2302,38.366667,2302,2153.414,7,Downstroke,0,,,110,No clear tail sample
+2303,38.383333,2303,2154.350,7,Downstroke,0,,,111,No clear tail sample
+2304,38.400000,2304,2155.285,7,Downstroke,0,,,113,No clear tail sample
+2305,38.416667,2305,2156.221,7,Downstroke,0,,,114,No clear tail sample
+2306,38.433333,2306,2157.156,7,Downstroke,0,,,115,No clear tail sample
+2307,38.450000,2307,2158.092,7,Downstroke,0,,,117,No clear tail sample
+2308,38.466667,2308,2159.027,7,Downstroke,0,,,117,No clear tail sample
+2309,38.483333,2309,2159.963,7,Downstroke,0,,,118,No clear tail sample
+2310,38.500000,2310,2160.898,7,Downstroke,0,,,120,No clear tail sample
+2311,38.516667,2311,2161.833,7,Downstroke,0,,,121,No clear tail sample
+2312,38.533333,2312,2162.769,7,Downstroke,0,,,122,No clear tail sample
+2313,38.550000,2313,2163.704,7,Downstroke,0,,,124,No clear tail sample
+2314,38.566667,2314,2164.640,7,Downstroke,0,,,124,No clear tail sample
+2315,38.583333,2315,2165.575,7,Downstroke,0,,,125,No clear tail sample
+2316,38.600000,2316,2166.511,7,Downstroke,0,,,127,No clear tail sample
+2317,38.616667,2317,2167.446,7,Downstroke,0,,,127,No clear tail sample
+2318,38.633333,2318,2168.382,7,Downstroke,0,,,128,No clear tail sample
+2319,38.650000,2319,2169.317,7,Downstroke,0,,,129,No clear tail sample
+2320,38.666667,2320,2170.253,7,Downstroke,0,,,130,No clear tail sample
+2321,38.683333,2321,2171.188,7,Downstroke,0,,,130,No clear tail sample
+2322,38.700000,2322,2172.123,7,Downstroke,0,,,131,No clear tail sample
+2323,38.716667,2323,2173.059,7,Downstroke,0,,,132,No clear tail sample
+2324,38.733333,2324,2173.994,7,Downstroke,0,,,133,No clear tail sample
+2325,38.750000,2325,2174.930,7,Downstroke,0,,,133,No clear tail sample
+2326,38.766667,2326,2175.865,7,Downstroke,0,,,134,No clear tail sample
+2327,38.783333,2327,2176.801,7,Downstroke,0,,,134,No clear tail sample
+2328,38.800000,2328,2177.736,7,Downstroke,0,,,136,No clear tail sample
+2329,38.816667,2329,2178.672,7,Downstroke,0,,,136,No clear tail sample
+2330,38.833333,2330,2179.607,7,Downstroke,0,,,136,No clear tail sample
+2331,38.850000,2331,2180.543,7,Downstroke,0,,,137,No clear tail sample
+2332,38.866667,2332,2181.478,7,Downstroke,0,,,138,No clear tail sample
+2333,38.883333,2333,2182.413,7,Downstroke,0,,,138,No clear tail sample
+2334,38.900000,2334,2183.349,7,Downstroke,0,,,137,No clear tail sample
+2335,38.916667,2335,2184.284,7,Downstroke,0,,,138,No clear tail sample
+2336,38.933333,2336,2185.220,7,Downstroke,0,,,138,No clear tail sample
+2337,38.950000,2337,2186.155,7,Downstroke,0,,,139,No clear tail sample
+2338,38.966667,2338,2187.091,7,Downstroke,0,,,138,No clear tail sample
+2339,38.983333,2339,2188.026,7,Downstroke,0,,,139,No clear tail sample
+2340,39.000000,2340,2188.962,,Partial cycle,0,,,138,No clear tail sample
+2341,39.016667,2341,2189.897,,Partial cycle,0,,,139,No clear tail sample
+2342,39.033333,2342,2190.833,,Partial cycle,0,,,138,No clear tail sample
+2343,39.050000,2343,2191.768,,Partial cycle,0,,,138,No clear tail sample
+2344,39.066667,2344,2192.703,,Partial cycle,0,,,138,No clear tail sample
+2345,39.083333,2345,2193.639,,Partial cycle,0,,,138,No clear tail sample
+2346,39.100000,2346,2194.574,,Partial cycle,0,,,138,No clear tail sample
+2347,39.116667,2347,2195.510,,Partial cycle,0,,,137,No clear tail sample
+2348,39.133333,2348,2196.445,,Partial cycle,0,,,136,No clear tail sample
+2349,39.150000,2349,2197.381,,Partial cycle,0,,,136,No clear tail sample
+2350,39.166667,2350,2198.316,,Partial cycle,0,,,135,No clear tail sample
+2351,39.183333,2351,2199.252,,Partial cycle,0,,,135,No clear tail sample
+2352,39.200000,2352,2200.187,,Partial cycle,0,,,134,No clear tail sample
+2353,39.216667,2353,2201.123,,Partial cycle,0,,,133,No clear tail sample
+2354,39.233333,2354,2202.058,,Partial cycle,0,,,132,No clear tail sample
+2355,39.250000,2355,2202.993,,Partial cycle,0,,,131,No clear tail sample
+2356,39.266667,2356,2203.929,,Partial cycle,0,,,130,No clear tail sample
+2357,39.283333,2357,2204.864,,Partial cycle,0,,,129,No clear tail sample
+2358,39.300000,2358,2205.800,,Partial cycle,0,,,128,No clear tail sample
+2359,39.316667,2359,2206.735,,Partial cycle,0,,,127,No clear tail sample
+2360,39.333333,2360,2207.671,,Partial cycle,0,,,125,No clear tail sample
+2361,39.350000,2361,2208.606,,Partial cycle,0,,,125,No clear tail sample
+2362,39.366667,2362,2209.542,,Partial cycle,0,,,123,No clear tail sample
+2363,39.383333,2363,2210.477,,Partial cycle,0,,,122,No clear tail sample
+2364,39.400000,2364,2211.413,,Partial cycle,0,,,121,No clear tail sample
+2365,39.416667,2365,2212.348,,Partial cycle,0,,,118,No clear tail sample
+2366,39.433333,2366,2213.283,,Partial cycle,0,,,117,No clear tail sample
+2367,39.450000,2367,2214.219,,Partial cycle,0,,,115,No clear tail sample
+2368,39.466667,2368,2215.154,,Partial cycle,0,5.21,,114,Thin profile
+2369,39.483333,2369,2216.090,,Partial cycle,0,5.30,,113,Thin profile
+2370,39.500000,2370,2217.025,,Partial cycle,0,5.40,,111,Thin profile
+2371,39.516667,2371,2217.961,,Partial cycle,0,5.44,,110,Thin profile
+2372,39.533333,2372,2218.896,,Partial cycle,0,5.49,,108,Thin profile
+2373,39.550000,2373,2219.832,,Partial cycle,0,5.52,,107,Thin profile
+2374,39.566667,2374,2220.767,,Partial cycle,0,5.56,,105,Thin profile
+2375,39.583333,2375,2221.703,,Partial cycle,0,5.59,,103,Thin profile
+2376,39.600000,2376,2222.638,,Partial cycle,0,5.62,,102,Thin profile
+2377,39.616667,2377,2223.573,,Partial cycle,0,5.68,,100,Thin profile
+2378,39.633333,2378,2224.509,,Partial cycle,0,5.73,,98,Thin profile
+2379,39.650000,2379,2225.444,,Partial cycle,0,5.81,,97,Thin profile
+2380,39.666667,2380,2226.380,,Partial cycle,0,5.88,,95,Thin profile
+2381,39.683333,2381,2227.315,,Partial cycle,0,6.06,,94,Reference uncertain
+2382,39.700000,2382,2228.251,,Partial cycle,0,6.08,,93,Reference uncertain
+2383,39.716667,2383,2229.186,,Partial cycle,0,6.08,,91,Reference uncertain
+2384,39.733333,2384,2230.122,,Partial cycle,0,6.32,,90,Reference uncertain
+2385,39.750000,2385,2231.057,,Partial cycle,0,6.39,,88,Reference uncertain
+2386,39.766667,2386,2231.993,,Partial cycle,0,6.40,,87,Reference uncertain
+2387,39.783333,2387,2232.928,,Partial cycle,0,6.60,,85,Reference uncertain
+2388,39.800000,2388,2233.863,,Partial cycle,0,6.60,,85,Reference uncertain
+2389,39.816667,2389,2234.799,,Partial cycle,0,6.67,,83,Reference uncertain
+2390,39.833333,2390,2235.734,,Partial cycle,0,6.76,,82,Reference uncertain
+2391,39.850000,2391,2236.670,,Partial cycle,0,6.78,,80,Reference uncertain
+2392,39.866667,2392,2237.605,,Partial cycle,0,6.93,,79,Reference uncertain
+2393,39.883333,2393,2238.541,,Partial cycle,0,6.93,,77,Reference uncertain
+2394,39.900000,2394,2239.476,,Partial cycle,0,6.94,,75,Reference uncertain
+2395,39.916667,2395,2240.412,,Partial cycle,0,6.96,,74,Reference uncertain
+2396,39.933333,2396,2241.347,,Partial cycle,0,7.02,,73,Reference uncertain
+2397,39.950000,2397,2242.283,,Partial cycle,0,7.11,,72,Reference uncertain
+2398,39.966667,2398,2243.218,,Partial cycle,0,7.11,,69,Reference uncertain
+2399,39.983333,2399,2244.153,,Partial cycle,0,7.11,,68,Reference uncertain
+2400,40.000000,2400,2245.089,,Partial cycle,0,7.11,,66,Reference uncertain
+2401,40.016667,2401,2246.024,,Partial cycle,0,7.12,,65,Reference uncertain
+2402,40.033333,2402,2246.960,,Partial cycle,0,7.13,,64,Reference uncertain
+2403,40.050000,2403,2247.895,,Partial cycle,0,7.13,,62,Reference uncertain
+2404,40.066667,2404,2248.831,,Partial cycle,0,7.13,,60,Reference uncertain
+2405,40.083333,2405,2249.766,,Partial cycle,0,7.14,,59,Reference uncertain
+2406,40.100000,2406,2250.702,,Partial cycle,0,7.14,,57,Reference uncertain
+2407,40.116667,2407,2251.637,,Partial cycle,0,7.15,,55,Reference uncertain
+2408,40.133333,2408,2252.572,,Partial cycle,0,7.15,,54,Reference uncertain
+2409,40.150000,2409,2253.508,,Partial cycle,0,7.15,,52,Reference uncertain
+2410,40.166667,2410,2254.443,,Partial cycle,0,7.14,,51,Reference uncertain
+2411,40.183333,2411,2255.379,,Partial cycle,0,,,49,No clear tail sample
+2412,40.200000,2412,2256.314,,Partial cycle,0,,,47,No clear tail sample
+2413,40.216667,2413,2257.250,,Partial cycle,0,,,46,No clear tail sample
+2414,40.233333,2414,2258.185,,Partial cycle,0,,,44,No clear tail sample
+2415,40.250000,2415,2259.121,,Partial cycle,0,,,43,No clear tail sample
+2416,40.266667,2416,2260.056,,Partial cycle,0,,,42,No clear tail sample
+2417,40.283333,2417,2260.992,,Partial cycle,0,,,40,No clear tail sample
+2418,40.300000,2418,2261.927,,Partial cycle,0,,,40,No clear tail sample
+2419,40.316667,2419,2262.862,,Partial cycle,0,,,41,No clear tail sample
+2420,40.333333,2420,2263.798,,Partial cycle,0,,,41,No clear tail sample
+2421,40.350000,2421,2264.733,,Partial cycle,0,,,41,No clear tail sample
+2422,40.366667,2422,2265.669,,Partial cycle,0,,,40,No clear tail sample
+2423,40.383333,2423,2266.604,,Partial cycle,0,,,41,No clear tail sample
+2424,40.400000,2424,2267.540,,Partial cycle,0,,,42,No clear tail sample
+2425,40.416667,2425,2268.475,,Partial cycle,0,,,42,No clear tail sample
+2426,40.433333,2426,2269.411,,Partial cycle,0,,,42,No clear tail sample
+2427,40.450000,2427,2270.346,,Partial cycle,0,,,43,No clear tail sample
+2428,40.466667,2428,2271.282,,Partial cycle,0,,,44,No clear tail sample
+2429,40.483333,2429,2272.217,,Partial cycle,0,,,44,No clear tail sample
+2430,40.500000,2430,2273.152,,Partial cycle,0,,,45,No clear tail sample
+2431,40.516667,2431,2274.088,,Partial cycle,0,,,45,No clear tail sample
+2432,40.533333,2432,2275.023,,Partial cycle,0,,,46,No clear tail sample
+2433,40.550000,2433,2275.959,,Partial cycle,0,,,46,No clear tail sample
+2434,40.566667,2434,2276.894,,Partial cycle,0,,,47,No clear tail sample
+2435,40.583333,2435,2277.830,,Partial cycle,0,,,47,No clear tail sample
+2436,40.600000,2436,2278.765,,Partial cycle,0,,,48,No clear tail sample
+2437,40.616667,2437,2279.701,,Partial cycle,0,,,49,No clear tail sample
+2438,40.633333,2438,2280.636,,Partial cycle,0,,,49,No clear tail sample
+2439,40.650000,2439,2281.572,,Partial cycle,0,,,50,No clear tail sample
+2440,40.666667,2440,2282.507,,Partial cycle,0,,,50,No clear tail sample
+2441,40.683333,2441,2283.442,,Partial cycle,0,,,52,No clear tail sample
+2442,40.700000,2442,2284.378,,Partial cycle,0,,,53,No clear tail sample
+2443,40.716667,2443,2285.313,,Partial cycle,0,,,55,No clear tail sample
+2444,40.733333,2444,2286.249,,Partial cycle,0,,,57,No clear tail sample
+2445,40.750000,2445,2287.184,,Partial cycle,0,,,59,No clear tail sample
+2446,40.766667,2446,2288.120,,Partial cycle,0,,,60,No clear tail sample
+2447,40.783333,2447,2289.055,,Partial cycle,0,,,63,No clear tail sample
+2448,40.800000,2448,2289.991,,Partial cycle,0,,,64,No clear tail sample
+2449,40.816667,2449,2290.926,,Partial cycle,0,,,67,No clear tail sample
+2450,40.833333,2450,2291.862,,Partial cycle,0,,,69,No clear tail sample
+2451,40.850000,2451,2292.797,,Partial cycle,0,,,71,No clear tail sample
+2452,40.866667,2452,2293.732,,Partial cycle,0,,,73,No clear tail sample
+2453,40.883333,2453,2294.668,,Partial cycle,0,,,75,No clear tail sample
+2454,40.900000,2454,2295.603,,Partial cycle,0,,,78,No clear tail sample
+2455,40.916667,2455,2296.539,,Partial cycle,0,,,80,No clear tail sample
+2456,40.933333,2456,2297.474,,Partial cycle,0,,,81,No clear tail sample
+2457,40.950000,2457,2298.410,,Partial cycle,0,,,83,No clear tail sample
+2458,40.966667,2458,2299.345,,Partial cycle,1,,,,No clear tail sample
+2459,40.983333,2459,2300.281,,Partial cycle,1,,,,No clear tail sample
+2460,41.000000,2460,2301.216,,Partial cycle,1,,,,No clear tail sample
+2461,41.016667,2461,2302.152,,Partial cycle,1,,,,No clear tail sample
+2462,41.033333,2462,2303.087,,Partial cycle,1,,,,No clear tail sample
+2463,41.050000,2463,2304.022,,Partial cycle,1,,,,No clear tail sample
+2464,41.066667,2464,2304.958,,Partial cycle,1,,,,No clear tail sample
+2465,41.083333,2465,2305.893,,Partial cycle,1,,,,No clear tail sample
+2466,41.100000,2466,2306.829,,Partial cycle,1,,,,No clear tail sample
+2467,41.116667,2467,2307.764,,Partial cycle,1,,,,No clear tail sample
+2468,41.133333,2468,2308.700,,Partial cycle,1,,,,No clear tail sample
+2469,41.150000,2469,2309.635,,Partial cycle,1,,,,No clear tail sample
+2470,41.166667,2470,2310.571,,Partial cycle,1,,,,No clear tail sample
+2471,41.183333,2471,2311.506,,Partial cycle,1,,,,No clear tail sample
+2472,41.200000,2472,2312.442,,Partial cycle,1,,,,No clear tail sample
+2473,41.216667,2473,2313.377,,Partial cycle,1,,,,No clear tail sample
+2474,41.233333,2474,2314.312,,Partial cycle,1,,,,No clear tail sample
+2475,41.250000,2475,2315.248,,Partial cycle,1,,,,No clear tail sample
+2476,41.266667,2476,2316.183,,Partial cycle,1,,,,No clear tail sample
+2477,41.283333,2477,2317.119,,Partial cycle,1,,,,No clear tail sample
+2478,41.300000,2478,2318.054,,Partial cycle,1,,,,No clear tail sample
+2479,41.316667,2479,2318.990,,Partial cycle,1,,,,No clear tail sample
+2480,41.333333,2480,2319.925,,Partial cycle,1,,,,No clear tail sample
+2481,41.350000,2481,2320.861,,Partial cycle,1,,,,No clear tail sample
+2482,41.366667,2482,2321.796,,Partial cycle,1,,,,No clear tail sample
+2483,41.383333,2483,2322.732,,Partial cycle,1,,,,No clear tail sample
+2484,41.400000,2484,2323.667,,Partial cycle,1,,,,No clear tail sample
+2485,41.416667,2485,2324.602,,Partial cycle,1,,,,No clear tail sample
+2486,41.433333,2486,2325.538,,Partial cycle,1,,,,No clear tail sample
+2487,41.450000,2487,2326.473,,Partial cycle,1,,,,No clear tail sample
+2488,41.466667,2488,2327.409,,Partial cycle,1,,,,No clear tail sample
+2489,41.483333,2489,2328.344,,Partial cycle,1,,,,No clear tail sample
+2490,41.500000,2490,2329.280,,Partial cycle,1,,,,No clear tail sample
+2491,41.516667,2491,2330.215,,Partial cycle,1,,,,No clear tail sample
+2492,41.533333,2492,2331.151,,Partial cycle,1,,,,No clear tail sample
+2493,41.550000,2493,2332.086,,Partial cycle,1,,,,No clear tail sample
+2494,41.566667,2494,2333.022,,Partial cycle,1,,,,No clear tail sample
+2495,41.583333,2495,2333.957,,Partial cycle,1,,,,No clear tail sample
+2496,41.600000,2496,2334.892,,Partial cycle,1,,,,No clear tail sample
+2497,41.616667,2497,2335.828,,Partial cycle,1,,,,No clear tail sample
+2498,41.633333,2498,2336.763,,Partial cycle,1,,,,No clear tail sample
+2499,41.650000,2499,2337.699,,Partial cycle,1,,,,No clear tail sample
+2500,41.666667,2500,2338.634,,Partial cycle,1,,,,No clear tail sample
+2501,41.683333,2501,2339.570,,Partial cycle,1,,,,No clear tail sample
+2502,41.700000,2502,2340.505,,Partial cycle,1,,,,No clear tail sample
+2503,41.716667,2503,2341.441,,Partial cycle,1,,,,No clear tail sample
+2504,41.733333,2504,2342.376,,Partial cycle,1,,,,No clear tail sample
+2505,41.750000,2505,2343.312,,Partial cycle,1,,,,No clear tail sample
+2506,41.766667,2506,2344.247,,Partial cycle,1,,,,No clear tail sample
+2507,41.783333,2507,2345.182,,Partial cycle,1,,,,No clear tail sample
+2508,41.800000,2508,2346.118,,Partial cycle,1,,,,No clear tail sample
+2509,41.816667,2509,2347.053,,Partial cycle,1,,,,No clear tail sample
+2510,41.833333,2510,2347.989,,Partial cycle,1,,,,No clear tail sample
+2511,41.850000,2511,2348.924,,Partial cycle,1,,,,No clear tail sample
+2512,41.866667,2512,2349.860,,Partial cycle,1,,,,No clear tail sample
+2513,41.883333,2513,2350.795,,Partial cycle,1,,,,No clear tail sample
+2514,41.900000,2514,2351.731,,Partial cycle,1,,,,No clear tail sample
+2515,41.916667,2515,2352.666,,Partial cycle,1,,,,No clear tail sample
+2516,41.933333,2516,2353.601,,Partial cycle,1,,,,No clear tail sample
+2517,41.950000,2517,2354.537,,Partial cycle,1,,,,No clear tail sample
+2518,41.966667,2518,2355.472,,Partial cycle,1,,,,No clear tail sample
+2519,41.983333,2519,2356.408,,Partial cycle,1,,,,No clear tail sample
+2520,42.000000,2520,2357.343,,Partial cycle,1,,,,No clear tail sample
+2521,42.016667,2521,2358.279,,Partial cycle,1,,,,No clear tail sample
+2522,42.033333,2522,2359.214,,Partial cycle,1,,,,No clear tail sample
+2523,42.050000,2523,2360.150,,Partial cycle,1,,,,No clear tail sample
+2524,42.066667,2524,2361.085,,Partial cycle,1,,,,No clear tail sample
+2525,42.083333,2525,2362.021,,Partial cycle,1,,,,No clear tail sample
+2526,42.100000,2526,2362.956,,Partial cycle,1,,,,No clear tail sample
+2527,42.116667,2527,2363.891,,Partial cycle,1,,,,No clear tail sample
+2528,42.133333,2528,2364.827,,Partial cycle,1,,,,No clear tail sample
+2529,42.150000,2529,2365.762,,Partial cycle,1,,,,No clear tail sample
+2530,42.166667,2530,2366.698,,Partial cycle,1,,,,No clear tail sample
+2531,42.183333,2531,2367.633,,Partial cycle,1,,,,No clear tail sample
+2532,42.200000,2532,2368.569,,Partial cycle,1,,,,No clear tail sample
+2533,42.216667,2533,2369.504,,Partial cycle,1,,,,No clear tail sample
+2534,42.233333,2534,2370.440,,Partial cycle,1,,,,No clear tail sample
+2535,42.250000,2535,2371.375,,Partial cycle,1,,,,No clear tail sample
+2536,42.266667,2536,2372.311,,Partial cycle,1,,,,No clear tail sample
+2537,42.283333,2537,2373.246,,Partial cycle,1,,,,No clear tail sample
+2538,42.300000,2538,2374.181,,Partial cycle,1,,,,No clear tail sample
+2539,42.316667,2539,2375.117,,Partial cycle,0,,,,No clear tail sample
+2540,42.333333,2540,2376.052,,Partial cycle,0,,,,No clear tail sample
+2541,42.350000,2541,2376.988,,Partial cycle,0,,,,No clear tail sample
+2542,42.366667,2542,2377.923,,Partial cycle,0,,,,No clear tail sample
+2543,42.383333,2543,2378.859,,Partial cycle,0,,,,No clear tail sample
+2544,42.400000,2544,2379.794,,Partial cycle,0,,,,No clear tail sample
+2545,42.416667,2545,2380.730,,Partial cycle,0,,,,No clear tail sample
+2546,42.433333,2546,2381.665,,Partial cycle,0,,,,No clear tail sample
+2547,42.450000,2547,2382.601,,Partial cycle,0,,,,No clear tail sample
+2548,42.466667,2548,2383.536,,Partial cycle,0,,,,No clear tail sample
+2549,42.483333,2549,2384.471,,Partial cycle,0,,,,No clear tail sample
+2550,42.500000,2550,2385.407,,Partial cycle,0,,,,No clear tail sample
+2551,42.516667,2551,2386.342,,Partial cycle,0,,,,No clear tail sample
+2552,42.533333,2552,2387.278,,Partial cycle,0,,,,No clear tail sample
+2553,42.550000,2553,2388.213,,Partial cycle,0,,,,No clear tail sample
+2554,42.566667,2554,2389.149,,Partial cycle,0,,,,No clear tail sample
+2555,42.583333,2555,2390.084,,Partial cycle,0,,,,No clear tail sample
+2556,42.600000,2556,2391.020,,Partial cycle,0,,,,No clear tail sample
+2557,42.616667,2557,2391.955,,Partial cycle,0,,,,No clear tail sample
+2558,42.633333,2558,2392.891,,Partial cycle,0,,,,No clear tail sample
