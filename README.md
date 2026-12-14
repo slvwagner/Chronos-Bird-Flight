@@ -29,3 +29,7 @@ The wing plot uses a 228-pixel bill-to-tail reference and an assumed length of 4
 At 4.17 and 9.40 seconds of playback, the tip dips about 8° below the projected bill–tail line. The visible tail height then falls from about 30 pixels to 4 pixels between 12.17 and 19.08 seconds. The wings also overlap more in the image. A change in body orientation could explain both observations. This single view cannot separate feather closure from rotation or establish how much steering force the tail produced.
 
 The [checksums](SHA256SUMS.txt) cover the 17 original study files. The camera recording stays separate from the collection.
+
+## Verify the collection
+
+With Python 3.11 or newer, run `python analysis/verify.py` from the repository root to check every study file and recalculate the mean wingbeat frequency from the CSV data. See the [analysis scripts and rebuild guide](analysis/README.md) for the tracking, measurement and rendering steps.

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wing motion · Chronos 1.4</title>
+<style>
+:root{--ink:#102532;--b:#172f40;--line:#345062;--muted:#b8cdd8;--light:#f4f9fb;--mint:#77e8cf;--blue:#99cdff;--orange:#f7c879;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0b1b26;color:var(--light);font:15px/1.45 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1392px;margin:0 auto;padding:28px 4% 50px}h1,h2,p{margin:0}h1{font-size:clamp(29px,3.3vw,46px);letter-spacing:-1.2px;font-weight:650}h2{font-size:19px;font-weight:600}
+small,p,.legend,summary,label,.sub{color:var(--muted)}small,.legend,.sub{font-size:13px}
+header,.settings,.legend,.between,.controls{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+header,.between{justify-content:space-between}.cap{font-size:12px;font-weight:650;letter-spacing:1.6px;color:var(--mint)}
+.settings{align-items:end;gap:12px}label{font-size:13px}input,select,button{background:var(--b);color:var(--light);border:1px solid #436072;padding:7px 10px;font:inherit;border-radius:6px;min-height:36px}
+input[type=number],select{display:block;font-size:15px;margin-top:4px}input[type=number]{width:94px}
+button,select,input[type=range],summary{cursor:pointer}button:hover,select:hover,button.active{border-color:var(--mint);color:var(--mint)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0;gap:14px;border-block:1px solid var(--line);padding:15px 0 18px}
+.stats b{display:block;font-size:clamp(22px,2.1vw,31px);font-weight:600;letter-spacing:-.45px}
+.stats b i{font-size:17px;font-style:normal;font-weight:400}.stats div:nth-child(n+3) b,.mint,a{color:var(--mint)}.blue{color:var(--blue)}.orange{color:var(--orange)}
+.grid{display:grid;grid-template-columns:minmax(240px,32%) 1fr;gap:26px}video{display:block;width:100%;background:var(--ink);aspect-ratio:512/432;border-radius:6px;object-fit:contain}
+.video{position:relative}#stamp{position:absolute;top:10px;left:10px;background:#091a26cf;border-radius:4px;padding:4px 9px;color:white;pointer-events:none;font-size:13px}
+#status{font-size:13px;margin-top:8px;line-height:1.5;min-height:2em}
+.legend{gap:12px}canvas{display:block;width:100%;height:248px;cursor:crosshair;touch-action:none}#velocity{height:111px}
+#cursor{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 0;font-size:14px}
+.controls{border-block:1px solid var(--line);padding:14px 0;gap:7px;margin:17px 0 25px}
+input[type=range]{flex:1;min-width:120px;accent-color:var(--mint);height:28px;padding:0;border:none;margin:0 8px}
+#play{min-width:84px;font-weight:650;background:var(--mint);color:var(--ink)}#clock{font-family:Consolas,monospace;font-size:14px}
+.group{display:flex;gap:7px}.group button{font-size:13px;min-height:29px;padding:3px 10px}
+.table{overflow-x:auto}table{margin:14px 0 0;width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}
+td,th{padding:9px 12px;border-bottom:1px solid var(--line)}th{font-weight:500;font-size:13px;color:var(--muted);background:var(--ink)}
+td:first-child,th:first-child{text-align:left}tr.current{background:#183a46}td button{min-height:26px;padding:2px 10px;font-size:14px}
+#note{margin-top:15px;max-width:96ch;color:var(--muted)}details{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
+details p{margin-top:10px;max-width:105ch;font-size:14px}summary{font-weight:600}#scale{color:var(--mint)}a{text-underline-offset:3px}
+@media(max-width:860px){.grid{display:flex;flex-direction:column;gap:12px}.video{max-width:400px;margin:auto}#status{text-align:center}.stats{grid-template-columns:repeat(2,1fr)}main{padding:17px 4%}canvas{height:216px}.between{gap:6px}.controls{margin-top:8px}#clock{width:100%;text-align:center}label{font-size:12px}.settings{gap:8px}.settings input,.settings select{font-size:14px;padding:5px 7px}#species{max-width:170px}}
+</style></head>
+<body><main>
+<header><div><div class="cap">CHRONOS 1.4 &nbsp; / &nbsp; 2,559 FRAMES</div><h1>Wing motion</h1></div>
+<div class="settings">
+<label>Size reference<select id="species"><option value="crow">Rabenkrähe · 44–51 cm</option><option value="rook">Saatkrähe · 41–49 cm</option><option value="own">Custom length</option></select></label>
+<label>Length (cm)<input id="length" type="number" min="1" max="200" step="0.5" value="47.5"></label>
+<label>Capture rate<select id="fps"><option value="1000">1,000 fps</option><option value="1069">1,069 fps</option></select></label>
+</div></header>
+<section class="stats">
+<div><small>Mean frequency · six cycles</small><b id="frequency"></b></div>
+<div><small>Down / up time · first two</small><b id="timing"></b></div>
+<div><small>Est. downward sweep · first two</small><b id="distance"></b></div>
+<div><small>Est. down / up speed · first two</small><b id="speed"></b></div>
+</section>
+<div class="grid">
+<div><div class="video"><video muted playsinline preload="auto" id="vid" src="data:video/mp4;base64,@@MOVIE@@"></video><span id="stamp"></span></div>
+<div class="sub" id="status"></div></div>
+<section><div class="between"><h2 id="chartTitle">Vertical reach</h2><div class="group"><button id="cm" class="active">Est. cm</button><button id="px">Pixels</button></div></div>
+<div id="cursor"><span class="mint" id="upper"></span><span class="blue" id="lower"></span><span class="orange">Amber = clipped</span></div>
+<canvas id="profile" aria-label="Upper and lower edges of the bird relative to its body over capture time"></canvas>
+<div class="between"><h2 id="speedTitle"></h2><div class="legend"><span class="blue">■ Down</span><span class="mint">■ Up</span><span>Time in ms</span></div></div>
+<canvas id="velocity" aria-label="Average apparent vertical speed for each half wingbeat"></canvas>
+</section></div>
+<div class="controls">
+<button id="play">Play</button><button id="prev" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button>
+<input id="seek" type="range" min="0" max="2558" step="1" value="460" aria-label="Frame">
+<span id="clock"></span></div>
+<section>
+<div class="between"><h2>Stroke measurements</h2><button id="export">Save CSV</button></div>
+<div class="sub">Select a cycle or drag on either plot to inspect a frame.</div>
+<div class="table"><table><thead id="labels"></thead><tbody id="cycles"></tbody></table></div>
+<p id="note"></p></section>
+<details open><summary>Scale and interpretation</summary>
+<p id="scale"></p>
+<p>The green and blue lines follow the visible top and bottom of the silhouette relative to a point on the body. The vertical sweep runs from the highest visible reach to the next lowest, or back again. Speed equals that projected distance divided by elapsed time. Individual feathers can overlap or trade places in this view. These measurements cannot establish a wingtip’s full 3D speed, wingspan or speed over the ground.</p>
+<p>I used a fixed reference from frames 124–805, when the bird appears nearly side-on. The apparent bill-to-tail length changes as the bird turns, and the object in its bill obscures the exact tip. Estimates are strongest for the first two cycles. Later differences may reflect viewing angle or distance. The shaded intervals mark a clipped silhouette. Cycles 4 and 5 retain approximate timing only.</p>
+<p>The curves use Gaussian smoothing over time (σ = 6 frames) within each continuous visible segment. The average frequency uses six cycles over 2,045 frame intervals. The two stroke speeds above use total sweep divided by total time for each direction across the first two cycles. The original file plays at 60 fps. Real time assumes one exported frame per exposure.</p>
+<p>Body lengths come from the Swiss Ornithological Institute’s <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/rabenkraehe/">Rabenkrähe</a> and <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/saatkraehe/">Saatkrähe</a> accounts. The starting values are range midpoints. Neither the species nor the individual length is confirmed. The supplied rate was 1,000 fps. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">Chronos 1.4</a> supports up to 1,069 fps at this resolution.</p>
+</details></main>
+<script type="application/json" id="measurements">@@DATA@@</script>
+<script>
+@@SCRIPT@@
+</script></body></html>
