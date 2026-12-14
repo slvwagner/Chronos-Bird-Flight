@@ -44,6 +44,8 @@ def rebuild(source, output):
 
         for script in ("extract.py", "detect.py", "export.py", "tailraw.py", "flighttail.py"):
             run(script)
+        run("head_motion.py")
+        run("head_video.py")
         run("render.py")
         for rate in (1000, 1069):
             transcode(
@@ -54,7 +56,8 @@ def rebuild(source, output):
         for script in ("tailplate.py", "panel.py", "motionvideo.py", "tailfilm.py", "buildmetrics.py"):
             run(script)
 
-    for name in ("Flight-notes.md", "Flight-library.html", "Wing-motion-v2.html", "Flight-library-v3.html"):
+    for name in ("Flight-notes.md", "Flight-library.html", "Wing-motion-v2.html", "Flight-library-v3.html",
+                 "Wing-motion-v4.html", "Flight-library-v4.html", "Flight-viewer-v4.zip"):
         shutil.copyfile(HERE.parent / name, output / name)
     print("Open", output / "Flight-library.html")
 

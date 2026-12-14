@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
-from report import add_measurements, archived_wings
+from report import head_study
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,15 +33,33 @@ def verify():
             raise ValueError("Standalone ZIP differs from the viewer.")
     embedded = viewer.split(b'id="measurements">', 1)[1].split(b"</script>", 1)[0]
     data = json.loads(embedded)
-    expected = archived_wings(ROOT)
-    add_measurements(ROOT, expected)
+    expected = head_study(ROOT)
     if data != expected:
         raise ValueError("Viewer data differ from the frame tables or archived wing measurements.")
     if data["tail"][1500][0] is None or data["v"][1500] is not None:
         raise ValueError("The clipped wing frame should retain its tail height.")
     if data["tail"][2020][0] is not None or data["v"][2020] is None:
         raise ValueError("A missing tail observation must not hide the wings.")
-    print("Verified the standalone viewer, frame measurements and independent visibility gaps.")
+    if any((x is None) != (y is None) for x, y, _ in data["center"]):
+        raise ValueError("Incomplete head coordinates")
+    if sum(x is not None for x, _, _ in data["center"]) != 1945:
+        raise ValueError("Unexpected head coverage")
+    for row, position, wing, rear in zip(read_table("05-head/Head-frames.csv"),
+                                          data["center"], data["v"], data["rear"]):
+        if position[0] is None and (wing is not None or rear is not None):
+            raise ValueError("Measurements leaked into a gap in head tracking")
+        if row["head_tracking"] in ("frame_edge", "occluded") and position[0] is not None:
+            raise ValueError("An interpolated crop was counted as a measured position")
+    if [sample[1] for sample in data["lifts"]] != [207, 558, 912]:
+        raise ValueError("Unexpected timing of rear motion relative to the head")
+    first = data["center"][250]
+    if abs(first[0] - 745.869) > 0.01 or abs(first[1] - 519.741) > 0.01:
+        raise ValueError("Unexpected head reference in frame 250")
+    if abs(data["v"][250][0] - 39.868) > 0.01:
+        raise ValueError("Wing trace must use the head reference")
+    if [p["complete"] for p in data["phases"]] != [True]*6 + [False]*6:
+        raise ValueError("Expected continuous head and wing coverage for cycles 1–3")
+    print("Verified synchronized measurements, head tracking and visibility gaps.")
 
     trajectory = read_table("Trajectory.csv")
     tail = read_table("03-tail/Tail-frames.csv")

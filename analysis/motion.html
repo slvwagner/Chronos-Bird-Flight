@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bird flight · Wing, tail &amp; center motion</title>
+<title>Bird flight · Head-stabilized flight</title>
 <style>
 :root{color-scheme:dark;--ink:#0b1b26;--well:#132b3a;--rule:#304b5c;--dim:#b5cad6;--white:#f3f8fa;--mint:#77e8cf;--blue:#99cdff;--gold:#ffcd81;--lilac:#cebcff;--side:33%}
 *{box-sizing:border-box}
@@ -61,7 +61,7 @@ video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
 </style></head>
 <body><main>
 <header>
-<div><div class="kicker">CHRONOS 1.4 &nbsp; / &nbsp; 2,559 FRAMES &nbsp; / &nbsp; 04</div><h1>Wing, tail &amp; body motion</h1></div>
+<div><div class="kicker">CHRONOS 1.4 &nbsp; / &nbsp; 2,559 FRAMES &nbsp; / &nbsp; 05</div><h1>Head-stabilized flight</h1></div>
 <div class="settings">
 <label>Size reference<select id="species"><option value="crow">Rabenkrähe · 44–51 cm</option><option value="rook">Saatkrähe · 41–49 cm</option><option value="own">Custom length</option></select></label>
 <label>Length (cm)<input id="length" type="number" min="1" max="200" step="0.5" value="47.5"></label>
@@ -82,14 +82,24 @@ video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
 </div>
 <div id="problem" role="alert"></div>
 <section class="block">
-<figure><canvas class="footage" id="bodyView" width="512" height="432" aria-label="Stabilized bird"></canvas>
-<figcaption><strong>Stabilized view</strong><span id="status"></span></figcaption></figure>
+<figure><canvas class="footage" id="lockedView" width="512" height="432" aria-label="Bird stabilized by its estimated head center"></canvas>
+<figcaption><strong>Head lock</strong><span id="status"></span><button class="small" id="guides" aria-pressed="true">Guides on</button></figcaption></figure>
 <div>
 <div class="row"><h2>Wing reach</h2><div class="legend"><output class="mint" id="upper"></output><output class="blue" id="lower"></output></div></div>
-<div class="row dim"><span>Relative to the body</span><span class="gold">Amber marks clipped frames</span></div>
+<div class="row dim"><span>Relative to the head</span><span class="gold">Amber marks clipping · gaps lack a reliable track</span></div>
 <canvas class="plot" id="profile" aria-label="Upper and lower silhouette heights over time"></canvas>
 <div class="row"><h2 id="speedTitle">Mean vertical speed</h2><div class="legend"><span class="blue">■ Down</span><span class="mint">■ Up</span><span>Capture time (ms)</span></div></div>
 <canvas class="plot" id="velocity" aria-label="Mean projected speed for each half stroke"></canvas>
+</div></section>
+<section class="block" id="headStudy">
+<figure><canvas class="footage" id="rearView" width="768" height="258" aria-label="Enlarged view from the rump to the fixed head center"></canvas>
+<figcaption><strong>Head reference</strong><span class="mint">Head</span><span class="gold">Rear of bird</span></figcaption>
+<div class="chips" id="liftJumps" aria-label="Compare the three downstrokes"></div></figure>
+<div>
+<div class="row"><h2>Rear height relative to the head</h2><output class="gold" id="rearHeight"></output></div>
+<canvas class="plot" id="rearPlot" aria-label="Vertical separation between rear contour and estimated head center"></canvas>
+<p class="info" id="liftText"></p>
+<p>The guide stays level with the head. Watch the rear rise around the middle of each downstroke. The camera view below shows the head’s original movement.</p>
 </div></section>
 <section class="block">
 <figure><canvas class="footage" id="tailView" width="512" height="242" aria-label="Tracked and magnified tail with a height bracket and angle reference"></canvas>
@@ -103,17 +113,17 @@ video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
 <p id="tailSummary"></p>
 </div></section>
 <section class="block">
-<figure><canvas class="footage" id="cameraView" width="540" height="432" aria-label="Camera view with the tracked body, its path and an image-center crosshair"></canvas>
+<figure><canvas class="footage" id="cameraView" width="540" height="432" aria-label="Camera view with the tracked head, its path and an image-center crosshair"></canvas>
 <figcaption><strong>Camera view</strong><span id="rawPosition"></span></figcaption></figure>
 <div>
-<div class="row"><h2>Body position from image center</h2><small id="quality"></small></div>
+<div class="row"><h2>Head position from image center</h2><small id="quality"></small></div>
 <div class="labels"><output class="mint" id="cx"></output><output class="blue" id="cy"></output><output id="radius"></output></div>
 <canvas class="plot" id="centerPlot" aria-label="Horizontal and vertical offset from image center over capture time"></canvas>
 <p id="centerNote"></p>
 <div class="chips"><button id="closest">Nearest center</button><button id="leftmost">Farthest left</button><button id="highest">Highest in frame</button></div>
 </div></section>
 <section class="data">
-<div class="row"><h2>Tail and position at mid-downstroke</h2><button class="small" id="framesExport">Save all frames CSV</button></div>
+<div class="row"><h2>Head and tail at mid-downstroke</h2><button class="small" id="framesExport">Save all frames CSV</button></div>
 <p class="dim">Click any plot or select a frame below. All charts use capture time in milliseconds. Missing values stay blank in the export.</p>
 <div class="table"><table><thead id="midLabels"></thead><tbody id="midRows"></tbody></table></div>
 </section>
@@ -123,9 +133,11 @@ video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
 <p id="note"></p></section>
 <details open><summary>Scale and interpretation</summary>
 <p id="scale" class="mint"></p>
+<p><b class="info">Head lock.</b> The video translates each frame to center the estimated head without rotating or resizing the bird. A template finds the bill. The local crown and jaw contours estimate head height about 39 pixels behind the bill landmark. When those contours overlap a wing but the bill is clear, the tracker uses the usual offset from the bill. The eye is too indistinct for gaze tracking. When the bill is lost, the video shows context only. The graphs and CSV leave gaps.</p>
+<p><b class="info">Relative movement.</b> The gold marker samples the rear outline 64 pixels forward of the tail tip. Positive values put this point above the head. Each rise is the change from the raised-wing frame to the peak within that downstroke, with the vertical separation smoothed over adjacent frames (Gaussian σ = 8 frames). The head and rear are compared within the same frame, so a camera pan cancels. Body pitch, feather motion and perspective still affect the result. Holding the head fixed in the crop cannot prove that it stayed still in space.</p>
 <p><b class="info">Tail.</b> The yellow bracket measures the vertical silhouette 21–27 pixels forward of the tail tip, smoothed with a 21-frame median. The green line follows the local tail axis. Tilt is measured against the dashed bill–tail reference. I withheld tilt when the profile was too thin, the bird was clipped, or the reference was unreliable. The first two dips coincide with downstrokes. The wings overlap more as the tail narrows. A change in viewing angle or feather position could explain that pattern. This single view cannot establish steering force or direction.</p>
-<p><b class="info">Position.</b> The tracked point is about 56% of the way from tail to bill. The image center is (640, 512) in the original 1280 × 1024 pixels. Raw coordinates increase right and down from the upper left. Offsets increase right and up from the center. The distance is the straight-line offset from that center. Camera motion contributes to every position. The centimetre scale assumes a fixed plane at the bird’s distance from the camera.</p>
-<p><b class="info">Wings.</b> The upper and lower traces show the silhouette relative to the body. A stroke spans one vertical extreme to the next. Its average projected speed is that distance divided by the elapsed time. Wing traces use Gaussian smoothing (σ = 6 frames). The frequency covers six cycles in 2,045 frame intervals. Clipping limits cycles 4 and 5 to approximate timing.</p>
+<p><b class="info">Position.</b> The tracked point is the estimated head center. The image center is (640, 512) in the original 1280 × 1024 pixels. Raw coordinates increase right and down from the upper left. Offsets increase right and up from the center. The distance is the straight-line offset from that center. Camera motion contributes to every position. The centimetre scale assumes a fixed plane at the bird’s distance from the camera.</p>
+<p><b class="info">Wings.</b> The upper and lower traces show the silhouette relative to the head. A stroke spans one vertical extreme to the next. Its average projected speed is that distance divided by the elapsed time. Wing traces use Gaussian smoothing (σ = 6 frames). The frequency covers six cycles in 2,045 frame intervals. For comparison, the timing markers are the same as in the earlier study. Only the first three cycles have uninterrupted head and wing coverage.</p>
 <p>The scale comes from the first two nearly side-on cycles. Perspective, the carried object and unknown body size add uncertainty. The assumed lengths are the midpoints of the ranges published for the <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/rabenkraehe/">Rabenkrähe</a> and <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/saatkraehe/">Saatkrähe</a> by the Swiss Ornithological Institute. The recording rate was reported as 1,000 fps. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">Chronos 1.4</a> supports 1,069 fps at this resolution. Playback is 60 fps.</p>
 </details></main>
 <script type="application/json" id="measurements">@@DATA@@</script>

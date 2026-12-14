@@ -8,15 +8,14 @@ const interval = (phases.at(-1).end - phases[0].start) / cycleCount;
 const shades = {mint:'#77e8cf',blue:'#99cdff',gold:'#ffcd81',lilac:'#cebcff',dim:'#b5cad6'};
 const colors = [shades.mint, shades.blue];
 const positionNames = {
-  no_detection:'Outside frame',partial_no_center:'Center unavailable',
-  bill_and_tail:'Bill and tail visible',edge_clipped:'Partial view',
-  tail_x_interpolated:'Horizontal interpolation',tail_estimate:'Estimated from tail'
+  head_contour:'Head contour', bill_estimate:'Estimated from bill',
+  occluded:'Head obscured', frame_edge:'Outside frame or clipped'
 };
 const offset = D.center.map(([x,y]) => x == null || y == null ? null :
   [x-640,512-y,Math.hypot(x-640,512-y)]);
 const clipped = D.center.map((_,i) => D.clip.some(([a,b]) => i>=a && i<b));
 const limit = n => Math.min(last,Math.max(0,Math.round(n)));
-let frame = limit(Number(location.hash.match(/^#frame=(\d+)$/)?.[1] ?? 250));
+let frame = limit(Number(location.hash.match(/^#frame=(\d+)$/)?.[1] ?? 207));
 let metric = true, fps = 1000, lengthCM = 47.5, scale, unit, speedFactor, speedUnit;
 let strokes = [];
 const fmt = (val, digits=1) => val == null ? '—' : val.toFixed(digits);
@@ -30,7 +29,7 @@ const tiltText = v => v == null ? '—' : signed(v)+'°';
 const tableHeader = labels => '<tr>'+labels.map(t=>'<th>'+t+'</th>').join('')+'</tr>';
 const cells = values => values.map(v=>'<td>'+v+'</td>').join('');
 const jump = (i,label) => '<td><button data-jump="'+i+'">'+label+'</button></td>';
-const charts = ['profile','velocity','heightPlot','tiltPlot','centerPlot'];
+const charts = ['profile','velocity','rearPlot','heightPlot','tiltPlot','centerPlot'];
 const left=46, right=13;
 const xAt = (w,i) => left+i*(w-left-right)/last;
 const cache = new Map();
@@ -62,7 +61,10 @@ function update(){
   show('tailSummary','The tail dips about 8° twice. Its visible height then falls from '+
     sizeText(D.tail[730][0])+' to '+sizeText(D.tail[1145][0])+
     '. Rotation can make the tail look thinner even if the feathers stay spread.');
-  show('centerNote','The cross marks frame center. Positive X points right and positive Y points up. '+
+  show('liftText','The first three downstrokes show rises of '+
+    D.lifts.map(([, ,rise])=>fmt(rise*scale)).join(' / ')+' '+unit+' relative to the head.');
+  $('liftJumps').innerHTML=D.lifts.map(([,peak],i)=>'<button data-jump="'+peak+'">Rise '+(i+1)+' · '+fmt(peak/60,2)+' s</button>').join('');
+  show('centerNote','The circle tracks the head. The cross marks frame center. Positive X points right and positive Y points up. '+
     (metric?'Centimetres use the same approximate scale as the wings. ':'')+
     'Offsets include camera motion and cannot establish distance flown.');
   buildTables();
@@ -72,22 +74,22 @@ function update(){
 
 function buildTables(){
   const u = ' ('+unit+')', su=' ('+speedUnit+')';
-  $('midLabels').innerHTML=tableHeader(['Frame','Time (ms)','Height'+u,'Tilt','X offset'+u,'Y offset'+u,'Distance'+u]);
+  $('midLabels').innerHTML=tableHeader(['Frame','Time (ms)','Rear'+u,'Tail height'+u,'Tilt','X offset'+u,'Y offset'+u,'Distance'+u]);
   $('midRows').innerHTML=D.midpoints.map(i=>{
     const [h,a]=D.tail[i], values=offset[i]||[null,null,null];
-    return '<tr>'+jump(i,i)+cells([fmt(ms(i)),h==null?'—':fmt(h*scale),tiltText(a),
+    return '<tr>'+jump(i,i)+cells([fmt(ms(i)),D.rear[i]==null?'—':fmt(D.rear[i]*scale),h==null?'—':fmt(h*scale),tiltText(a),
       ...values.map((v,j)=>v==null?'—':j<2?signed(v*scale):fmt(v*scale))])+'</tr>';
   }).join('');
   $('labels').innerHTML=tableHeader(['Cycle','Period (ms)','Hz','Down (ms)','Up (ms)','Down'+u,'Up'+u,'Down'+su,'Up'+su]);
   let rows='';
   strokes=[['cycle','phase','start_frame','end_frame','capture_fps','assumed_length_cm','reference_px',
-    'period_ms','beat_hz','phase_ms','vertical_sweep_px','estimated_sweep_cm','estimated_mean_vertical_m_s','clipped_cycle']];
+    'period_ms','beat_hz','phase_ms','vertical_sweep_px','estimated_sweep_cm','estimated_mean_vertical_m_s','incomplete_cycle']];
   for(let j=0;j<cycleCount;j++){
     const a=phases[2*j], b=phases[2*j+1], t=a.frames+b.frames;
     rows+='<tr>'+jump(a.start,j+1)+cells([fmt(ms(t)),fmt(fps/t,2),fmt(ms(a.frames)),fmt(ms(b.frames))]);
     rows+=a.complete?cells([a,b].map(p=>fmt(p.sweep*scale)))+
       cells([a,b].map(p=>fmt(p.sweep*speedFactor/p.frames,metric?2:0))):
-      '<td class="gold" colspan="4">Clipped · approximate timing</td>';
+      '<td class="gold" colspan="4">Gaps · timing only</td>';
     rows+='</tr>';
     for(const p of [a,b])strokes.push([j+1,p.phase,p.start,p.end,fps,lengthCM,D.reference,cell(ms(t)),cell(fps/t,4),cell(ms(p.frames)),
       cell(p.sweep,2),cell(toCM(p.sweep)),p.complete?cell(toCM(p.sweep)*fps/100/p.frames):'',+!p.complete]);
@@ -98,13 +100,13 @@ function buildTables(){
 function exportFrames(){
   const rows=[['frame','playback_s','capture_ms','capture_fps','assumed_length_cm','reference_px','edge_clipped',
     'upper_px','lower_px','upper_est_cm','lower_est_cm','visible_tail_height_px','visible_tail_height_est_cm','tail_tilt_deg',
-    'body_x_px','body_y_px','x_right_px','y_up_px','radial_offset_px','x_right_est_cm','y_up_est_cm','radial_offset_est_cm','tracking']];
+    'head_x_px','head_y_px','x_right_px','y_up_px','radial_offset_px','x_right_est_cm','y_up_est_cm','radial_offset_est_cm','head_tracking','rear_above_head_px','rear_above_head_est_cm']];
   for(let i=0;i<=last;i++){
     const [hi,lo]=D.v[i]||[null,null], [h,tilt]=D.tail[i], [x,y,quality]=D.center[i];
     const distances=offset[i]||[null,null,null];
     rows.push([i,cell(i/60,6),cell(ms(i)),fps,lengthCM,D.reference,+clipped[i],
       cell(hi),cell(lo),cell(toCM(hi)),cell(toCM(lo)),cell(h,2),cell(toCM(h)),cell(tilt,2),cell(x,2),cell(y,2),
-      ...distances.map(n=>cell(n)),...distances.map(n=>cell(toCM(n))),quality]);
+      ...distances.map(n=>cell(n)),...distances.map(n=>cell(toCM(n))),quality,cell(D.rear[i]),cell(toCM(D.rear[i]))]);
   }
   return rows;
 }
@@ -170,6 +172,18 @@ function drawGraphs(){
       const step=wing?100:300;
       for(let n=-2;n<=2;n++)axis(y(step*n),fmt(n*step*scale,metric&&lengthCM<15?1:0),!n);
       for(let j=0;j<2;j++)trace(i=>(wing?D.v[i]:offset[i])?.[j],y,colors[j],wing);
+    }else if(id==='rearPlot'){
+      const y=v=>bottom-(v+3)*(bottom-top)/18;
+      for(const n of [0,6,12])axis(y(n),fmt(n*scale,metric?(lengthCM<10?2:1):0),!n);
+      for(const [start,peak] of D.lifts){
+        c.fillStyle='#ffcd8114';c.fillRect(x(start),top,x(peak)-x(start),bottom-top);
+      }
+      trace(i=>D.rear[i],y,shades.gold);
+      for(const [,peak] of D.lifts){
+        c.beginPath();c.arc(x(peak),y(D.rear[peak]),4,0,2*Math.PI);
+        c.fillStyle=shades.gold;c.fill();
+      }
+      if(w>520)text('Rear contour unavailable',x(2190),mid,shades.dim);
     }else if(id==='heightPlot'){
       const y=v=>bottom-v*(bottom-top)/32;
       for(let n of [0,15,30])axis(y(n),fmt(n*scale,metric?(lengthCM<10?2:1):0),!n);
@@ -187,7 +201,7 @@ function drawGraphs(){
         c.fillStyle=p.phase==='down'?shades.blue:shades.mint;c.fillRect(u+1,bottom-height,a-u-2,height);
         if(a-u>(metric?23:34))text(fmt(s,+metric),(u+a)/2,bottom-height/2+4,'#102532');
       }
-      text('Clipped',x(1493),mid,shades.gold);
+      text('Gaps in tracking',x(1790),mid,shades.gold);
     }
     cache.set(id,{layer,w,r,top,bottom});
   }
@@ -204,6 +218,32 @@ function drawCursors(){
 }
 
 // All three image panels come from one tiled video frame.
+let guides=true;
+function mark(c,u,v,factor){
+  const size=factor>1?1.6:1;
+  c.save();
+  c.strokeStyle='#09293bd9';c.lineWidth=size*1.7;c.setLineDash([5*size,4*size]);
+  c.beginPath();c.moveTo(0,v);c.lineTo(u-9*size,v);c.stroke();
+  c.strokeStyle='#bff7ec';c.lineWidth=size*.8;c.stroke();
+  c.setLineDash([]);
+  const pin=(x,y,clr,r)=>{
+    c.beginPath();c.arc(x,y,r*size,0,2*Math.PI);
+    c.strokeStyle='#0b1b26';c.lineWidth=size*3;c.stroke();
+    c.strokeStyle=clr;c.lineWidth=size*1.5;c.stroke();
+  };
+  pin(u,v,shades.mint,5);
+  if(D.rear[frame]!=null){
+    const x=u+D.rearX[frame]*factor, y=v-D.rear[frame]*factor;
+    c.strokeStyle=shades.gold;c.lineWidth=size*1.4;
+    c.beginPath();c.moveTo(x,v);c.lineTo(x,y);c.stroke();
+    pin(x,y,shades.gold,3);
+  }
+  c.restore();
+}
+$('guides').onclick=()=>{
+  guides=!guides;$('guides').setAttribute('aria-pressed',String(guides));
+  show('guides',guides?'Guides on':'Guides off');drawViews();
+};
 function drawViews(){
   if(video.readyState<2||video.seeking)return;
   const paint=(id,x,y)=>{
@@ -211,7 +251,18 @@ function drawViews(){
     c.drawImage(video,x,y,canvas.width,canvas.height,0,0,canvas.width,canvas.height);
     return c;
   };
-  paint('bodyView',0,0);paint('tailView',0,432);
+  const head=paint('lockedView',0,0);
+  paint('tailView',0,432);
+  const zoom=$('rearView').getContext('2d');
+  zoom.drawImage(video,86,172,232,78,0,0,768,258);
+  if(!offset[frame]){
+    zoom.fillStyle='#0b1b26cc';zoom.fillRect(0,0,768,258);
+    zoom.font='26px Segoe UI, sans-serif';zoom.textAlign='center';zoom.fillStyle=shades.dim;
+    zoom.fillText('Head reference unavailable',384,138);
+  }else if(guides){
+    mark(head,256,216,1);
+    mark(zoom,170*768/232,44*258/78,768/232);
+  }
   const c=paint('cameraView',512,0);
   c.save();c.translate(270,216);
   if(offset[frame]){
@@ -230,13 +281,14 @@ function render(){
   show('clock',fmt(frame/60,2)+' s playback');
   const wing=D.v[frame], p=phases.find(s=>s.start<=frame&&frame<s.end);
   show('upper','Upper '+sizeText(wing?.[0]));show('lower','Lower '+sizeText(wing?.[1]));
-  show('status',!wing?(clipped[frame]?'Wing view clipped':'Outside frame'):p?
+  show('rearHeight',D.rear[frame]==null?'Unavailable':sizeText(D.rear[frame],true));
+  show('status',!offset[frame]?'Context only':!wing?'Wing view clipped':p?
     'Cycle '+p.cycle+' · '+(p.phase==='down'?'Downstroke':'Upstroke'):'Outside the six timed cycles');
   const [h,t]=D.tail[frame];
   show('tailHeight',h==null?'Unavailable':sizeText(h)+(metric?' · '+fmt(h)+' px':''));
   show('tailTilt',t==null?'Unavailable':tiltText(t));
   const [x,y,state]=D.center[frame],v=offset[frame];
-  show('rawPosition',v?'x '+fmt(x)+' · y '+fmt(y)+' px':'No center sample');
+  show('rawPosition',v?'x '+fmt(x)+' · y '+fmt(y)+' px':'No head sample');
   show('quality',positionNames[state]||state);
   show('cx','X '+sizeText(v?.[0],true));show('cy','Y '+sizeText(v?.[1],true));
   show('radius','Distance '+sizeText(v?.[2]));
@@ -288,8 +340,8 @@ $('cm').onclick=()=>{metric=true;update()};$('px').onclick=()=>{metric=false;upd
 $('species').onchange=e=>{if(e.target.value!=='own')$('length').value=e.target.value==='rook'?45:47.5;update()};
 $('length').onchange=e=>{e.target.value=Math.min(200,Math.max(1,+e.target.value||lengthCM));$('species').value='own';update()};
 $('fps').onchange=update;
-$('export').onclick=()=>downloadCSV('Wing-motion',strokes);
-$('framesExport').onclick=()=>downloadCSV('Flight-frames',exportFrames());
+$('export').onclick=()=>downloadCSV('Head-relative-wings',strokes);
+$('framesExport').onclick=()=>downloadCSV('Head-frames',exportFrames());
 window.onresize=()=>{drawGraphs();render()};
 update();
 if(video.readyState>=1)seek(frame);else video.onloadedmetadata=()=>seek(frame);

@@ -1,22 +1,13 @@
 """Build the offline interactive report and export per-stroke estimates."""
 
 import csv
-from report import build_report as render_page
+from report import build_report as render_page, head_study
 from extract import dest
-from results import I, clipped, gaps
-from scalemetrics import phases, uu, ll, ok, anchor, avgSize
+from scalemetrics import phases, anchor, avgSize
 
 
 def build_report():
-    data = {
-        "phases": phases,
-        "clip": gaps(clipped).tolist(),
-        "ok": gaps(ok).tolist(),
-        "reference": anchor,
-        "v": [[round(uu[i], 3), -round(ll[i], 3)] if ok[i] else None for i in I],
-    }
-
-    render_page(dest, data)
+    render_page(dest, head_study(dest))
 
 
 def export_strokes():
