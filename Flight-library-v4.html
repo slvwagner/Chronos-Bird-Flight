@@ -26,9 +26,9 @@ details{margin-top:19px;border-top:1px solid var(--line);padding:15px 0}summary{
 #position{flex:1;min-width:130px;accent-color:var(--mint);cursor:pointer}#play{min-width:67px;color:#10232f;background:var(--mint);font-weight:650}#readout{min-width:98px}video{cursor:pointer}#film:focus-visible{outline:2px solid var(--mint)}@media(max-width:720px){#position{order:-1;flex-basis:100%}.tools button{padding:6px}.tools .wrap{gap:4px}}
 </style></head>
 <body><main>
-<header><div><div class="label">CHRONOS 1.4 &nbsp; / &nbsp; 09 OCT 2019</div><h1>Bird flight studies</h1></div><div class="wrap"><a href="Wing-motion.html">Wing, tail &amp; body motion</a> &nbsp; <a href="#files">All files</a></div></header>
+<header><div><div class="label">CHRONOS 1.4 &nbsp; / &nbsp; 1280 × 1024 &nbsp; / &nbsp; 1,069 FPS &nbsp; / &nbsp; 09 OCT 2019</div><h1>Bird flight studies</h1></div><div class="wrap"><a href="Wing-motion-v4.html">Wing, tail &amp; body motion</a> &nbsp; <a href="#files">All files</a></div></header>
 <nav aria-label="Choose a view of the same frame">
-<a style="font-size:15px;padding:9px 6px" id="combined" href="Wing-motion.html#frame=250">04 &nbsp; Combined plots ↗</a>
+<a style="font-size:15px;padding:9px 6px" id="combined" href="Wing-motion-v4.html#frame=250">04 &nbsp; Combined plots ↗</a>
 <button data-index="0" aria-pressed="true">03 &nbsp; Tail &amp; steering</button>
 <button data-index="1">02 &nbsp; Wing measurements</button>
 <button data-index="2">01 &nbsp; Flight path &amp; timing</button>
@@ -51,7 +51,7 @@ details{margin-top:19px;border-top:1px solid var(--line);padding:15px 0}summary{
 <button class="event" data-frame="1145"><time>19.08 s</time><span>Thin tail &nbsp; 3.9 px</span></button>
 <button class="event" data-frame="2169"><time>36.15 s</time><span>Raised wings appear farther apart</span></button>
 </div>
-<p class="small">Switch views to compare the same frame. Times refer to 60 fps playback. The first dip occurs 250 ms into the recording at 1,000 fps.</p>
+<p class="small">Switch views to compare the same frame. Times refer to 60 fps playback. The first dip at frame 250 occurs 233.9 ms after capture begins.</p>
 </aside></div>
 <section class="results"><div class="stamp"><h2>Comparing the same part of each stroke</h2><a href="03-tail/Tail-comparison.png">Full-size image</a></div>
 <a href="03-tail/Tail-comparison.png"><img alt="Downstroke midpoints one to four. Tail height falls from 24 and 26 pixels to 11 and approximately 2 pixels, while the wings overlap more." src="03-tail/Tail-comparison.png"></a>
@@ -61,11 +61,11 @@ details{margin-top:19px;border-top:1px solid var(--line);padding:15px 0}summary{
 <p class="note"><b>Tail height.</b> I measured the vertical thickness of the dark tail silhouette in seven columns, 21–27 original pixels forward of its tip. The yellow bracket shows their median after a 21-frame moving median. This is a two-dimensional projection. When the tail looks almost edge-on, even a one-pixel change in the boundary matters. Individual feathers cannot be tracked reliably.</p>
 <p class="note"><b>Tilt.</b> The green line fits the tail’s centerline 10–39 pixels in from the tip. Its angle is relative to the dashed bill–tail reference, drawn parallel to that line through the sample for comparison. Negative means the trailing tip sits lower. I show the 21-frame median only in continuous stretches of at least 50 frames with a clear bill, full bird and a tail at least 6 pixels thick. A blank value means the measurement was withheld. No missing feathers or angles have been reconstructed.</p>
 <p class="note"><b>Comparison.</b> Midpoints are halfway in time between the raised and lowered wing peaks, rounded to the next frame at half frames. The dark bracket spans the full silhouette. The timing of each displayed frame differs from that of the deepest tail dip. Shaded bands on the video plots indicate downstrokes. The wing traces stop when the bird touches the image edge. Tail height remains available when only the head or a wing is clipped and the tail is still clear.</p>
-<p class="note"><b>Scale.</b> The tail results use pixels and angles and need no species assumption. The older wing study uses an assumed 47.5 cm body length. The source MP4 stores 60 fps playback. The supplied capture rate is 1,000 fps. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">camera’s full-resolution maximum</a> is 1,069 fps. Both time conversions are included in the tail data.</p>
+<p class="note"><b>Scale.</b> The tail results use pixels and angles and need no species assumption. The older wing study uses an assumed 47.5 cm body length. The source MP4 stores 60 fps playback. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">Chronos 1.4</a> recorded this clip at 1280 × 1024 and 1,069 fps.</p>
 </details></section>
-<section id="files" class="results"><h2>All versions</h2><p class="note"><a href="Wing-motion.html">04 · Wing, tail and body motion</a> &nbsp; Compare all three on one timeline or return to the <a href="Flight-library-v3.html">previous library</a>.</p><div class="files">
+<section id="files" class="results"><h2>All versions</h2><p class="note"><a href="Wing-motion-v4.html">04 · Wing, tail and body motion</a> &nbsp; Compare all three on one timeline or return to the <a href="Flight-library-v3.html">previous library</a>.</p><div class="files">
 <section><div class="label">01</div><h3>Tracking &amp; stabilization</h3>
-<a href="Flight-analysis.mp4">Flight path and wingbeat video</a><a href="Overview.png">Overview image</a><a href="Stabilized.mp4">Stabilized slow motion</a><a href="Real-time-1000fps.mp4">Real time at 1,000 fps</a><a href="Real-time-1069fps.mp4">Real time at 1,069 fps</a><a href="Trajectory.csv" download>Trajectory CSV</a><a href="Wingbeats.csv" download>Wingbeat timing CSV</a><a href="Flight-notes.md">Flight notes</a></section>
+<a href="Flight-analysis.mp4">Flight path and wingbeat video</a><a href="Overview.png">Overview image</a><a href="Stabilized.mp4">Stabilized slow motion</a><a href="Real-time-1069fps.mp4">Natural speed · 1,069 fps capture</a><a href="Trajectory.csv" download>Trajectory CSV</a><a href="Wingbeats.csv" download>Wingbeat timing CSV</a><a href="Flight-notes.md">Flight notes</a></section>
 <section><div class="label">02</div><h3>Wing measurements</h3>
 <a href="Wing-motion-v2.html">Original wing plot</a><a href="Motion-measurements.mp4">Wing measurements video</a><a href="Motion-measurements.png">Wing measurements image</a><a href="Stroke-measurements.csv" download>Stroke data CSV</a></section>
 <section><div class="label">03</div><h3>Tail &amp; steering</h3>
@@ -73,7 +73,7 @@ details{margin-top:19px;border-top:1px solid var(--line);padding:15px 0}summary{
 <p class="small">Source file &nbsp; vid_2019-10-09_17-04-17.mp4 &nbsp; · &nbsp; 1280 × 1024 &nbsp; · &nbsp; 2,559 frames. The original recording stays separate. Keep this page with its accompanying files for offline playback.</p></section>
 </main>
 <script>
-document.getElementById('combined').onclick=function(){this.href='Wing-motion.html#frame='+frame()};
+document.getElementById('combined').onclick=function(){this.href='Wing-motion-v4.html#frame='+frame()};
 const pos=document.getElementById('position'), play=document.getElementById('play');
 const film=document.querySelector('#film'),readout=document.querySelector('#readout');
 const files=['03-tail/Tail-motion.mp4','Motion-measurements.mp4','Flight-analysis.mp4','Stabilized.mp4'];

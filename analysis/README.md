@@ -10,7 +10,7 @@ Run this command from the repository root with Python 3.11 or later.
 python analysis/verify.py
 ```
 
-The check verifies all preserved and current study files against their SHA-256 digests, checks frame alignment, and recalculates the mean wingbeat frequency for both capture rates. The checksums cover the preserved collection. Regenerated videos can differ in metadata or encoding even when their decoded pixels agree.
+The check verifies all preserved and current study files against their SHA-256 digests, checks frame alignment, and recalculates the mean wingbeat frequency at 1,069 fps. The checksums cover the preserved collection. Regenerated videos can differ in metadata or encoding even when their decoded pixels agree.
 
 ## Rebuild just the combined viewer
 
@@ -48,6 +48,6 @@ The output directory must be new to prevent overwriting existing studies. Interm
 1. `extract.py` decodes the original luma plane. Each frame gets a brightness threshold relative to the sky. `detect.py` and `track.py` locate the bill and tail, and `results.py` estimates the body position and wing peaks.
 2. `export.py` writes the trajectory and cycle measurements. `tailraw.py` extracts the original pixels around the tail. `tailmeasure.py` and `flighttail.py` fit the local tail axis and withhold uncertain angles.
 3. `head_motion.py` and `head_video.py` generate the current study. `render.py` produces the earlier body-referenced crop. `scalemetrics.py` derives the pixel reference from the first two clear cycles. The calibrated wing data feed the final report.
-4. `panel.py`, `motionvideo.py`, `tailplate.py` and `tailfilm.py` render the three illustrated studies. After rendering, `buildmetrics.py` and `report.py` combine the panels and data into the viewer. The driver also creates both natural-speed clips and copies the library and notes into the new collection.
+4. `panel.py`, `motionvideo.py`, `tailplate.py` and `tailfilm.py` render the three illustrated studies. After rendering, `buildmetrics.py` and `report.py` combine the panels and data into the viewer. The driver also creates head- and body-referenced natural-speed clips and copies the library and notes into the new collection.
 
-Frame indices start at zero. Time in the stored video is frame index divided by 60. Elapsed time in flight is frame index divided by the assumed recording rate.
+Frame indices start at zero. Time in the stored video is frame index divided by 60. Elapsed time in flight is frame index divided by 1,069. The shared camera configuration and conversion functions live in `analysis/timing.py`. The source image size is 1280 × 1024. The same recording clock applies to the head, wings, tail and body.

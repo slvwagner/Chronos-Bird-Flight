@@ -1,4 +1,5 @@
 """Render vertical reach and mean stroke speeds for the measured cycles."""
+from timing import CAPTURE_FPS, PLAYBACK_FPS, capture_ms, hz, speed_m_s
 from PIL import Image, ImageDraw
 
 from extract import frames, dest
@@ -14,19 +15,20 @@ WIDTH, HEIGHT = (1600, 1240)
 scale = avgSize / anchor
 
 def speed(p):
-    return p['sweep'] * scale * 10 / p['frames']
+    return speed_m_s(p['sweep'] * scale, p['frames'])
 
 def avg(k):
     return sum((p[k] for p in phases[0:4:2])) / 2
 
 def rate(j):
-    return sum((p['sweep'] for p in phases[j:4:2])) * scale * 10 / sum((p['frames'] for p in phases[j:4:2]))
+    samples = phases[j:4:2]
+    return speed_m_s(sum(p['sweep'] for p in samples) * scale, sum(p['frames'] for p in samples))
 dft = Image.new('RGB', (WIDTH, HEIGHT), DARK)
 c = ImageDraw.Draw(dft)
 BLUE = '#95c6f9'
 label(c, 40, 39, 'Wing motion', 39, WHITE, 'b')
-label(c, 41, 80, 'CHRONOS 1.4   /   1,000 FPS   /   ASSUMED LENGTH  47.5 CM', 17, SOFT, 'b')
-for u, hdr, sub in [(659, '2.93 Hz', 'Mean over 6 cycles'), (939, f"{avg('sweep') * scale:.0f} cm", 'Est. downward sweep¹'), (1254, f'{rate(0):.1f} / {rate(1):.1f} m/s', 'Est. down / up speed¹')]:
+label(c, 41, 80, f'1280 × 1024   /   {CAPTURE_FPS:,} FPS   /   ASSUMED LENGTH  47.5 CM', 17, SOFT, 'b')
+for u, hdr, sub in [(659, f'{hz((pp[-1] - pp[0]) / (len(pp) - 1)):.2f} Hz', 'Mean over 6 cycles'), (939, f"{avg('sweep') * scale:.0f} cm", 'Est. downward sweep¹'), (1254, f'{rate(0):.1f} / {rate(1):.1f} m/s', 'Est. down / up speed¹')]:
     c.line((u - 28, 23, u - 28, 88), RULE, 2)
     label(c, u, 41, hdr, 32, MINT if u != 659 else WHITE, 'b')
     label(c, u, 78, sub, 19, SOFT)
@@ -46,10 +48,10 @@ def gx(i):
 
 def gy(v):
     return round(baseline - 2 * v)
-for i in range(0, N, 250):
-    u = gx(i)
+for tick_ms in range(0, int(capture_ms(N-1)) + 1, 250):
+    u = gx(tick_ms * CAPTURE_FPS / 1000)
     c.line((u, 834, u, 1011), RULE)
-    label(c, u, 1034, str(i), 18, SOFT, 'm', 'mm')
+    label(c, u, 1034, str(tick_ms), 18, SOFT, 'm', 'mm')
 for v in [40, 20, 0, -20, -40]:
     label(c, 99, gy(v), str(v), 17, SOFT, 'm', 'rm')
     c.line((startX, gy(v), endX, gy(v)), RULE)
@@ -79,7 +81,7 @@ for j, p in enumerate(phases):
     u1 = gx(p['end'])
     if p['complete']:
         v = speed(p)
-        topY = 1164 - round(v * 13)
+        topY = 1164 - round(v * 12)
         col = BLUE if j % 2 == 0 else MINT
         c.rectangle((u0 + 1, topY, u1 - 2, 1164), fill=col)
         label(c, (u0 + u1) // 2, round((topY + 1164) / 2), f'{v:.1f}', 19, DARK, 'b', 'mm')
@@ -99,7 +101,7 @@ def compose(i, im, stable, still=False):
     else:
         msg = ('Partial   ' if clipped[i] else '') + f'x {min(1279, round(x[i])):4d}    y {round(y[i]):4d} px'
     label(dr, lt + lw, 126, msg, 19, GOLD if clipped[i] and (not still) else SOFT, 'r' if still else 'm', 'rm')
-    label(dr, rt + rw, 126, f'{i:4d} ms capture   /   {i / 60:05.2f} s playback', 19, SOFT, 'm', 'rm')
+    label(dr, rt + rw, 126, f'{capture_ms(i):6.1f} ms capture   /   {i / PLAYBACK_FPS:05.2f} s playback', 19, SOFT, 'm', 'rm')
     if not still:
         u = gx(i)
         for a, b in [(842, 1011), (1097, 1165)]:
@@ -112,7 +114,7 @@ def compose(i, im, stable, still=False):
 
 
 if __name__ == '__main__':
-    title = 'Wing motion | 1000 fps | 47.5 cm length assumption'
+    title = f'Wing motion | {CAPTURE_FPS} fps | 47.5 cm length assumption'
     with encoder(dest / 'Motion-measurements.mp4', (WIDTH, HEIGHT), title) as stream:
         for i, a in enumerate(frames()):
             im = Image.fromarray(a).point(levels.tolist())

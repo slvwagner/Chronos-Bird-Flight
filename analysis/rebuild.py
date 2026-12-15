@@ -9,6 +9,8 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
+from timing import CAPTURE_FPS, PLAYBACK_FPS
+
 
 HERE = Path(__file__).resolve().parent
 SOURCE_SHA256 = "9c2208adbf7428f6af4489728c46cd7e9f4cefcacf25b04b92fde71727c553dc"
@@ -31,13 +33,16 @@ def rebuild(source, output):
                 [sys.executable, "-B", HERE / name], cwd=cache, env=env, check=True
             )
 
-        def transcode(target, filters, crf, *extra):
+        def natural_speed(clip, target):
+            filters = f"settb=1/{CAPTURE_FPS},setpts=N,fps={PLAYBACK_FPS}:round=near,format=yuv420p"
             subprocess.run(
                 [
                     "ffmpeg", "-nostdin", "-loglevel", "error",
-                    "-i", output / "Stabilized.mp4", "-vf", filters,
-                    "-c:v", "libx264", "-preset", "fast", "-crf", str(crf),
-                    "-movflags", "+faststart", *extra, target,
+                    "-i", output / clip, "-vf", filters,
+                    "-c:v", "libx264", "-preset", "fast", "-crf", "15",
+                    "-movflags", "+faststart", "-metadata",
+                    f"title=Bird flight | Natural speed | {CAPTURE_FPS} fps capture",
+                    output / target,
                 ],
                 cwd=cache, check=True,
             )
@@ -47,12 +52,8 @@ def rebuild(source, output):
         run("head_motion.py")
         run("head_video.py")
         run("render.py")
-        for rate in (1000, 1069):
-            transcode(
-                output / f"Real-time-{rate}fps.mp4",
-                f"settb=1/{rate},setpts=N,fps=60:round=near,format=yuv420p", 15,
-                "-metadata", f"title=Bird flight | Natural speed assuming {rate} fps",
-            )
+        natural_speed("Stabilized.mp4", f"Real-time-{CAPTURE_FPS}fps.mp4")
+        natural_speed("05-head/Head-stabilized.mp4", "05-head/Head-real-time.mp4")
         for script in ("tailplate.py", "panel.py", "motionvideo.py", "tailfilm.py", "buildmetrics.py"):
             run(script)
 

@@ -2,6 +2,7 @@
 import csv
 import numpy as np
 from extract import dest
+from timing import PLAYBACK_FPS, capture_ms
 from results import N, I, B, T, ready, gaps, pp, dd, clipped
 from tailmeasure import wide, tilt, valid, reference, rel, ctop, cbot, slope, offset, raw
 out = dest / '03-tail'
@@ -63,15 +64,15 @@ def reason(i):
 
 def export():
     with (out / 'Tail-frames.csv').open('w', encoding='utf8', newline='') as stream:
-        wr = csv.writer(stream)
-        wr.writerow(['frame_zero_based', 'playback_s', 'ms_at_1000fps', 'ms_at_1069fps', 'wingbeat', 'phase', 'bird_edge_clipped', 'tail_profile_px', 'tail_tilt_deg_tip_up_positive', 'bird_silhouette_height_px', 'measurement_status'])
+        wr = csv.writer(stream, lineterminator="\n")
+        wr.writerow(['frame_zero_based', 'playback_s', 'ms_at_1069fps', 'wingbeat', 'phase', 'bird_edge_clipped', 'tail_profile_px', 'tail_tilt_deg_tip_up_positive', 'bird_silhouette_height_px', 'measurement_status'])
         for i in I:
             j, s = phase(i)
-            wr.writerow([i, f'{i / 60:.6f}', i, f'{i * 1000 / 1069:.3f}', j or '', s, int(clipped[i]), f'{width[i]:.2f}' if eligible[i] else '', f'{angle[i]:.2f}' if resolved[i] else '', B[i] - T[i] if not clipped[i] and ready[i] else '', reason(i)])
+            wr.writerow([i, f'{i / PLAYBACK_FPS:.6f}', f'{capture_ms(i):.3f}', j or '', s, int(clipped[i]), f'{width[i]:.2f}' if eligible[i] else '', f'{angle[i]:.2f}' if resolved[i] else '', B[i] - T[i] if not clipped[i] and ready[i] else '', reason(i)])
     with (out / 'Downstroke-comparison.csv').open('w', encoding='utf8', newline='') as stream:
-        wr = csv.writer(stream)
-        wr.writerow(['downstroke', 'raised_frame', 'lowered_frame', 'midpoint_frame', 'playback_s', 'midpoint_profile_px', 'midpoint_tilt_deg', 'midpoint_silhouette_height_px', 'stroke_edge_clipping'])
+        wr = csv.writer(stream, lineterminator="\n")
+        wr.writerow(['downstroke', 'raised_frame', 'lowered_frame', 'midpoint_frame', 'playback_s', 'ms_at_1069fps', 'midpoint_profile_px', 'midpoint_tilt_deg', 'midpoint_silhouette_height_px', 'stroke_edge_clipping'])
         for j, (a, b, i) in enumerate(zip(pp, dd, mid), 1):
-            wr.writerow([j, a, b, i, f'{i / 60:.5f}', f'{width[i]:.2f}' if eligible[i] else '', f'{angle[i]:.2f}' if resolved[i] else '', B[i] - T[i], int(clipped[a:b + 1].any())])
+            wr.writerow([j, a, b, i, f'{i / PLAYBACK_FPS:.5f}', f'{capture_ms(i):.3f}', f'{width[i]:.2f}' if eligible[i] else '', f'{angle[i]:.2f}' if resolved[i] else '', B[i] - T[i], int(clipped[a:b + 1].any())])
 if __name__ == '__main__':
     export()

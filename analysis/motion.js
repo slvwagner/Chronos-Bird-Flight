@@ -2,6 +2,8 @@
 const $ = id => document.getElementById(id);
 const show = (id, text) => { $(id).textContent = text; };
 const D = JSON.parse($('measurements').textContent);
+const fps = D.captureFps, playback = D.playbackFps;
+show('capture',D.width+' × '+D.height+'   /   '+fps.toLocaleString('en-US')+' FPS');
 const video = $('vid'), phases = D.phases, last = D.v.length - 1;
 const cycleCount = phases.length / 2;
 const interval = (phases.at(-1).end - phases[0].start) / cycleCount;
@@ -12,11 +14,11 @@ const positionNames = {
   occluded:'Head obscured', frame_edge:'Outside frame or clipped'
 };
 const offset = D.center.map(([x,y]) => x == null || y == null ? null :
-  [x-640,512-y,Math.hypot(x-640,512-y)]);
+  [x-D.width/2,D.height/2-y,Math.hypot(x-D.width/2,D.height/2-y)]);
 const clipped = D.center.map((_,i) => D.clip.some(([a,b]) => i>=a && i<b));
 const limit = n => Math.min(last,Math.max(0,Math.round(n)));
 let frame = limit(Number(location.hash.match(/^#frame=(\d+)$/)?.[1] ?? 207));
-let metric = true, fps = 1000, lengthCM = 47.5, scale, unit, speedFactor, speedUnit;
+let metric = true, lengthCM = 47.5, scale, unit, speedFactor, speedUnit;
 let strokes = [];
 const fmt = (val, digits=1) => val == null ? '—' : val.toFixed(digits);
 const signed = v => (v>0 ? '+' : '') + fmt(v);
@@ -36,7 +38,6 @@ const cache = new Map();
 
 // Reuse the same bill-to-tail reference for every projected distance.
 function update(){
-  fps = Number($('fps').value);
   lengthCM = Number($('length').value);
   scale = metric ? lengthCM/D.reference : 1;
   unit = metric ? 'cm' : 'px';
@@ -52,7 +53,7 @@ function update(){
   show('speedTitle',(metric?'Estimated mean speed':'Mean speed')+' ('+speedUnit+')');
   $('cm').setAttribute('aria-pressed',String(metric));
   $('px').setAttribute('aria-pressed',String(!metric));
-  show('scale','Assumed length of '+lengthCM+' cm over '+D.reference+' pixels gives '+fmt(10*lengthCM/D.reference,2)+' mm per pixel. Changing the frame rate affects timing and speed only.');
+  show('scale','Assumed length of '+lengthCM+' cm over '+D.reference+' pixels gives '+fmt(10*lengthCM/D.reference,2)+' mm per pixel. At '+fps.toLocaleString('en-US')+' fps, the '+fmt((last+1)/fps,3)+' s recording plays '+fmt(fps/playback,2)+'× slower at '+playback+' fps.');
   const ref=$('species').value, range=ref==='crow'?[44,51]:[41,49];
   show('note','The first two downstrokes averaged '+fmt(mean(0))+' px. '+
     (ref==='own'?'The chosen scale gives about '+Math.round(toCM(mean(0)))+' cm.':
@@ -63,7 +64,7 @@ function update(){
     '. Rotation can make the tail look thinner even if the feathers stay spread.');
   show('liftText','The first three downstrokes show rises of '+
     D.lifts.map(([, ,rise])=>fmt(rise*scale)).join(' / ')+' '+unit+' relative to the head.');
-  $('liftJumps').innerHTML=D.lifts.map(([,peak],i)=>'<button data-jump="'+peak+'">Rise '+(i+1)+' · '+fmt(peak/60,2)+' s</button>').join('');
+  $('liftJumps').innerHTML=D.lifts.map(([,peak],i)=>'<button data-jump="'+peak+'">Rise '+(i+1)+' · '+fmt(ms(peak),1)+' ms</button>').join('');
   show('centerNote','The circle tracks the head. The cross marks frame center. Positive X points right and positive Y points up. '+
     (metric?'Centimetres use the same approximate scale as the wings. ':'')+
     'Offsets include camera motion and cannot establish distance flown.');
@@ -104,7 +105,7 @@ function exportFrames(){
   for(let i=0;i<=last;i++){
     const [hi,lo]=D.v[i]||[null,null], [h,tilt]=D.tail[i], [x,y,quality]=D.center[i];
     const distances=offset[i]||[null,null,null];
-    rows.push([i,cell(i/60,6),cell(ms(i)),fps,lengthCM,D.reference,+clipped[i],
+    rows.push([i,cell(i/playback,6),cell(ms(i)),fps,lengthCM,D.reference,+clipped[i],
       cell(hi),cell(lo),cell(toCM(hi)),cell(toCM(lo)),cell(h,2),cell(toCM(h)),cell(tilt,2),cell(x,2),cell(y,2),
       ...distances.map(n=>cell(n)),...distances.map(n=>cell(toCM(n))),quality,cell(D.rear[i]),cell(toCM(D.rear[i]))]);
   }
@@ -266,7 +267,7 @@ function drawViews(){
   const c=paint('cameraView',512,0);
   c.save();c.translate(270,216);
   if(offset[frame]){
-    const [dx,dy]=offset[frame],u=dx*540/1280,v=-dy*432/1024;
+    const [dx,dy]=offset[frame],u=dx*540/D.width,v=-dy*432/D.height;
     c.setLineDash([5,4]);c.strokeStyle='#122e40ab';c.lineWidth=1.5;
     c.beginPath();c.moveTo(0,0);c.lineTo(u,v);c.stroke();c.setLineDash([]);
     c.beginPath();c.arc(u,v,6,0,Math.PI*2);c.strokeStyle='#0a202a';c.lineWidth=3;c.stroke();
@@ -278,7 +279,7 @@ function drawViews(){
 function render(){
   $('seek').value=frame;
   show('stamp','Frame '+frame+' · '+fmt(ms(frame))+' ms');
-  show('clock',fmt(frame/60,2)+' s playback');
+  show('clock',fmt(frame/playback,2)+' s playback');
   const wing=D.v[frame], p=phases.find(s=>s.start<=frame&&frame<s.end);
   show('upper','Upper '+sizeText(wing?.[0]));show('lower','Lower '+sizeText(wing?.[1]));
   show('rearHeight',D.rear[frame]==null?'Unavailable':sizeText(D.rear[frame],true));
@@ -298,12 +299,12 @@ function render(){
 }
 function seek(n){
   video.pause();frame=limit(n);
-  if(video.readyState>=1)video.currentTime=(frame+.05)/60;
+  if(video.readyState>=1)video.currentTime=(frame+.05)/playback;
   render();
 }
 function tick(){
   if(video.paused)return;
-  const i=limit(Math.floor(video.currentTime*60));
+  const i=limit(Math.floor(video.currentTime*playback));
   if(i!==frame){frame=i;render()}
   requestAnimationFrame(tick);
 }
@@ -339,7 +340,6 @@ $('highest').onclick=()=>extreme(v=>-v[1]);
 $('cm').onclick=()=>{metric=true;update()};$('px').onclick=()=>{metric=false;update()};
 $('species').onchange=e=>{if(e.target.value!=='own')$('length').value=e.target.value==='rook'?45:47.5;update()};
 $('length').onchange=e=>{e.target.value=Math.min(200,Math.max(1,+e.target.value||lengthCM));$('species').value='own';update()};
-$('fps').onchange=update;
 $('export').onclick=()=>downloadCSV('Head-relative-wings',strokes);
 $('framesExport').onclick=()=>downloadCSV('Head-frames',exportFrames());
 window.onresize=()=>{drawGraphs();render()};

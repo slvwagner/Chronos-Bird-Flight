@@ -3,6 +3,7 @@
 import csv
 from report import build_report as render_page, head_study
 from extract import dest
+from timing import capture_ms, speed_m_s
 from scalemetrics import phases, anchor, avgSize
 
 
@@ -13,9 +14,9 @@ def build_report():
 def export_strokes():
     scale = avgSize / anchor
     with (dest / "Stroke-measurements.csv").open("w", newline="", encoding="utf8") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow([
-            "cycle", "phase", "start_frame", "end_frame", "duration_ms_at_1000fps",
+            "cycle", "phase", "start_frame", "end_frame", "duration_ms_at_1069fps",
             "vertical_sweep_px", "estimated_cm_at_47.5cm_body_length",
             "estimated_mean_vertical_m_per_s", "clipped_cycle",
         ])
@@ -26,11 +27,11 @@ def export_strokes():
                 measurements = [
                     round(sweep, 2),
                     round(sweep * scale, 2),
-                    round(sweep * scale * 10 / phase["frames"], 3),
+                    round(speed_m_s(sweep * scale, phase["frames"]), 3),
                 ]
             writer.writerow([
                 phase["cycle"], phase["phase"], phase["start"], phase["end"],
-                phase["frames"], *measurements, int(not phase["complete"]),
+                f'{capture_ms(phase["frames"]):.3f}', *measurements, int(not phase["complete"]),
             ])
 
 

@@ -7,6 +7,8 @@ import subprocess
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+from timing import CAPTURE_FPS, PLAYBACK_FPS, WIDTH, HEIGHT
+
 
 HERE = Path(__file__).resolve().parent
 
@@ -54,7 +56,8 @@ def head_study(root):
     beats = rows(root / "03-tail/Downstroke-comparison.csv")
     if len(profiles) != len(positions) or len(positions) != 2559:
         raise ValueError("Different frame counts in the source studies")
-    data = {"reference": 228, "tail": [], "center": [], "rear": [], "rearX": [], "v": [],
+    data = {"captureFps": CAPTURE_FPS, "playbackFps": PLAYBACK_FPS,
+            "width": WIDTH, "height": HEIGHT, "reference": 228, "tail": [], "center": [], "rear": [], "rearX": [], "v": [],
             "phases": [], "lifts": [], "midpoints": [int(b["midpoint_frame"]) for b in beats]}
     for i, (profile, pos) in enumerate(zip(profiles, positions)):
         if any(int(r["frame_zero_based"]) != i for r in (profile, pos)):

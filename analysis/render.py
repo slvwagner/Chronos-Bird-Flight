@@ -6,6 +6,7 @@ from PIL import Image
 import numpy as np
 
 from extract import frames, dest
+from timing import PLAYBACK_FPS
 from results import x, y, rec, filtersig
 
 
@@ -44,7 +45,7 @@ def encoder(path, size, title, *, gray=False, crf=17, gop=60):
     args = [
         'ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo',
         '-pixel_format', 'gray' if gray else 'rgb24',
-        '-video_size', f'{size[0]}x{size[1]}', '-framerate', '60', '-i', 'pipe:0',
+        '-video_size', f'{size[0]}x{size[1]}', '-framerate', str(PLAYBACK_FPS), '-i', 'pipe:0',
         *options, '-c:v', 'libx264', '-threads', '6' if gray else '8',
         '-preset', 'fast' if gray else 'veryfast', '-crf', str(crf), '-g', str(gop),
         '-movflags', '+faststart', '-metadata', 'title=' + title, str(path),

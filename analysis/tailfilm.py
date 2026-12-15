@@ -1,4 +1,5 @@
 """Render tail detail and the synchronized silhouette and tilt measurements."""
+from timing import CAPTURE_FPS, PLAYBACK_FPS, capture_ms
 import numpy as np
 from PIL import Image, ImageDraw
 
@@ -50,7 +51,7 @@ SIZE = (1600, 1160)
 canvas = Image.new('RGB', SIZE, DARK)
 dr = ImageDraw.Draw(canvas)
 label(dr, 40, 43, 'Tail motion in flight', 39, WHITE, 'b')
-label(dr, 437, 48, 'CHRONOS 1.4    /    03', 17, MINT, 'b')
+label(dr, 437, 48, 'CHRONOS 1.4    /    1280 × 1024    /    03', 17, MINT, 'b')
 dr.line((40, 82, 1560, 82), RULE)
 label(dr, 40, 109, 'Stabilized view', 22, WHITE, 'b')
 label(dr, 712, 109, 'Tail detail', 22, WHITE, 'b')
@@ -89,7 +90,7 @@ for a, b in zip(pp, dd):
 for j in range(0, N, 300):
     z = gx(j)
     dr.line((z, 776, z, 1085), RULE)
-    label(dr, z, 1116, str(j // 60), 18, SOFT, 'm', 'mm')
+    label(dr, z, 1116, str(j // PLAYBACK_FPS), 18, SOFT, 'm', 'mm')
 for yfun, nums, s in [(wy, [150, 0, -150], ''), (hy, [30, 15, 0], ''), (ay, [4, 0, -5, -10], '°')]:
     for num in nums:
         z = yfun(num)
@@ -129,7 +130,7 @@ notes = [
 def compose(i, stabilized):
     a = canvas.copy()
     d = ImageDraw.Draw(a)
-    label(d, 1560, 44, f'{i / 60:05.2f} s playback    /    {i:04d} ms at 1,000 fps', 22, SOFT, 'm', 'rm')
+    label(d, 1560, 44, f'{i / PLAYBACK_FPS:05.2f} s playback   /   {capture_ms(i):6.1f} ms at {CAPTURE_FPS:,} fps', 22, SOFT, 'm', 'rm')
     a.paste(stabilized.resize((640, 540), Image.Resampling.BICUBIC), (40, 135))
     m = eligible[i]
     v = resolved[i]
@@ -158,7 +159,7 @@ def compose(i, stabilized):
 
 
 if __name__ == '__main__':
-    title = 'Tail motion in flight | Chronos 1.4 | Projected tail height and tilt'
+    title = 'Tail motion in flight | Chronos 1.4 | 1069 fps | Projected tail height and tilt'
     with encoder(out / 'Tail-motion.mp4', SIZE, title, crf=16, gop=30) as stream:
         for i, a in enumerate(frames()):
             stream.write(compose(i, crop_frame(i, a)).tobytes())

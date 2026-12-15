@@ -5,6 +5,7 @@ import numpy as np
 
 from detect import filtersig
 from extract import dest
+from timing import PLAYBACK_FPS, WIDTH, HEIGHT, capture_ms
 from track import I, N, rec, hx, hy, hq, tx, ty, gaps
 
 folder = dest / "05-head"
@@ -53,7 +54,7 @@ def smooth_valid(values, sigma, minimum=1, linear=False):
 right = np.array([r[4] for r in rec])
 bottom = np.array([r[5] for r in rec])
 top = np.array([r[3] for r in rec])
-match = (hq >= .875) & (hx < 1280) & (right < 1280)
+match = (hq >= .875) & (hx < WIDTH) & (right < WIDTH)
 raw_center = np.full(N, np.nan)
 rear_raw = np.full(N, np.nan)
 for i in I[match]:
@@ -73,27 +74,27 @@ head_y = smooth_valid(hy + smooth_valid(correction, 4), 2.2, 11, True)
 tracked = np.isfinite(head_x) & np.isfinite(head_y)
 rear = smooth_valid(np.where(tracked, head_y-rear_raw, np.nan), 8, 21)
 rear_dx = smooth_valid(np.where(np.isfinite(rear), tx+64-head_x, np.nan), 8)
-wings = tracked & (bottom < 1024)
+wings = tracked & (bottom < HEIGHT)
 above = smooth_valid(np.where(wings, head_y-top, np.nan), 6)
 below = smooth_valid(np.where(wings, head_y-(bottom-1), np.nan), 6)
 
 
 def state(i):
     if not tracked[i]:
-        return "frame_edge" if right[i] in (0, 1280) else "occluded"
+        return "frame_edge" if right[i] in (0, WIDTH) else "occluded"
     return "head_contour" if np.isfinite(raw_center[i]) else "bill_estimate"
 
 
 def export():
     with (folder / "Head-frames.csv").open("w", encoding="utf8", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
-        writer.writerow(["frame_zero_based", "playback_s", "ms_at_1000fps", "ms_at_1069fps",
+        writer.writerow(["frame_zero_based", "playback_s", "ms_at_1069fps",
                          "head_x_px", "head_y_px", "head_tracking", "rear_above_head_px", "rear_dx_px",
                          "upper_edge_above_head_px", "lower_edge_above_head_px"])
         for i in I:
             def val(series):
                 return f"{series[i]:.3f}" if np.isfinite(series[i]) else ""
-            writer.writerow([i, f"{i/60:.6f}", i, f"{i/1.069:.3f}",
+            writer.writerow([i, f"{i / PLAYBACK_FPS:.6f}", f"{capture_ms(i):.3f}",
                              val(head_x), val(head_y), state(i), val(rear), val(rear_dx), val(above), val(below)])
 
 

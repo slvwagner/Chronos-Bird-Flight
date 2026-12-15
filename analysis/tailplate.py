@@ -1,4 +1,5 @@
 """Compare the tail across four consecutive downstroke midpoints."""
+from timing import CAPTURE_FPS, PLAYBACK_FPS, capture_ms
 from PIL import Image, ImageDraw
 
 from flighttail import mid, raw, width, ctop, cbot, angle, resolved, out
@@ -10,13 +11,13 @@ from results import T, B, y
 w, h = (1820, 1130)
 card = Image.new('RGB', (w, h), DARK)
 cg = ImageDraw.Draw(card)
-label(cg, 47, 35, 'CHRONOS 1.4     /     TAIL STUDY     /     03', 18, MINT, 'b')
+label(cg, 47, 35, f'CHRONOS 1.4     /     1280 × 1024     /     {CAPTURE_FPS:,} FPS     /     TAIL STUDY     /     03', 18, MINT, 'b')
 label(cg, 45, 91, 'The tail narrows as the wings overlap', 47, WHITE, 'b')
 label(cg, 46, 148, 'Four consecutive wingbeats, each shown halfway between the raised and lowered positions. The magnification is fixed across each row.', 23, SOFT)
 for j, i in enumerate(mid[:4]):
     left = 46 + j * 438
     label(cg, left, 211, 'Downstroke ' + str(j + 1), 24, WHITE, 'b')
-    label(cg, left + 414, 211, f'{i / 60:.2f} s', 21, SOFT, 'm', 'rm')
+    label(cg, left + 414, 211, f'{capture_ms(i):.1f} ms   /   {i / PLAYBACK_FPS:.2f} s', 18, SOFT, 'm', 'rm')
     im, stab = sample(i)
     crop = stab.crop((108, 104, 404, 328)).resize((414, 314), Image.Resampling.LANCZOS)
     card.paste(crop, (left, 240))
@@ -46,5 +47,5 @@ for j, i in enumerate(mid[:4]):
     label(cg, left + 414, 923, f'{angle[i]:+.1f}°' if resolved[i] else 'Too thin', 23, MINT if resolved[i] else SOFT, 'b', 'rm')
 cg.line((46, 969, w - 46, 969), RULE, 2)
 label(cg, 46, 1012, 'The first two dips repeat during the downstroke. The narrower tail later in the clip may reflect body rotation, feather movement, or both.', 22, WHITE)
-label(cg, 46, 1055, 'Times refer to playback. Heights use original pixels. Tilt is measured relative to the projected bill–tail line, with negative values for a lower tip.', 21, SOFT)
+label(cg, 46, 1055, 'Times show capture (ms) and playback (s). Heights use original pixels. Tilt is measured relative to the projected bill–tail line, with negative values for a lower tip.', 21, SOFT)
 card.save(out / 'Tail-comparison.png')

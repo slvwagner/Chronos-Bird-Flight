@@ -1,4 +1,5 @@
 """Render the image-plane trajectory, stabilized crop and wingbeat timeline."""
+from timing import CAPTURE_FPS, PLAYBACK_FPS, capture_ms, hz
 import functools
 import subprocess as sp
 
@@ -45,8 +46,13 @@ lw, rw, vh = (768, 728, 614)
 blank = Image.new('RGB', (tw, th), DARK)
 d = ImageDraw.Draw(blank)
 label(d, 40, 39, 'Bird flight', 40, WHITE, 'b')
-label(d, 42, 79, 'CHRONOS 1.4    /    1280 × 1024    /    60 FPS PLAYBACK', 17, SOFT, 'b')
-for u, hdr, sub in [(675, '340.8 frames', 'Mean over 6 wingbeats'), (995, '2.93 Hz', 'At 1,000 fps'), (1282, '3.14 Hz', 'At 1,069 fps  •  camera max.')]:
+label(d, 42, 79, f'CHRONOS 1.4    /    1280 × 1024    /    {CAPTURE_FPS:,} FPS CAPTURE', 17, SOFT, 'b')
+period_frames = (pp[-1] - pp[0]) / (len(pp) - 1)
+for u, hdr, sub in [
+    (675, f'{period_frames:.1f} frames', 'Mean over 6 wingbeats'),
+    (995, f'{capture_ms(period_frames):.1f} ms', 'Mean period'),
+    (1282, f'{hz(period_frames):.2f} Hz', 'Wingbeat frequency'),
+]:
     d.line((u - 28, 23, u - 28, 88), RULE, 2)
     label(d, u, 41, hdr, 32, MINT if u != 675 else WHITE, 'b')
     label(d, u, 78, sub, 19, SOFT)
@@ -70,7 +76,7 @@ def yy(v):
 for i in [0, 300, 600, 900, 1200, 1500, 1800, 2100, 2400]:
     u = xx(i)
     d.line((u, 842, u, 1009), RULE)
-    label(d, u, 1034, str(i // 60), 19, SOFT, 'm', 'mm')
+    label(d, u, 1034, str(i // PLAYBACK_FPS), 19, SOFT, 'm', 'mm')
 for v in [150, 0, -150]:
     gy = yy(v)
     label(d, 95, gy, str(v) if v else '0 px', 17, SOFT, 'm', 'rm')
@@ -91,7 +97,7 @@ pt = [(round(x[i] * lw / 1280), round(y[i] * vh / 1024)) for i in I]
 def path_image(i, im, still):
     p = im.resize((lw, vh), Image.Resampling.BILINEAR).convert('RGB')
     dr = ImageDraw.Draw(p)
-    # Highlight the most recent tenth of a second at 1,000 fps.
+    # Highlight the most recent tenth of a second at the capture rate.
     end = int(inds[-1]) if still else min(int(inds[-1]), int(i))
     start = int(inds[0])
     if end > start:
@@ -103,7 +109,7 @@ def path_image(i, im, still):
             if b > a:
                 dr.line(pt[a:b + 1], fill=GOLD, width=3)
         if not still and (not clipped[i]):
-            dr.line(pt[max(start, i - 97):end + 1], fill=MINT, width=3)
+            dr.line(pt[max(start, i - round(CAPTURE_FPS / 10) + 1):end + 1], fill=MINT, width=3)
         if still:
             for j, k in enumerate(pp):
                 u, v = pt[k]
@@ -126,7 +132,7 @@ def panel(i, im, stabilized, still=False):
     else:
         msg = ('Partial   ' if clipped[i] else '') + f'x {min(1279, round(x[i])):4d}    y {round(y[i]):4d} px'
     label(d, lt + lw, 126, msg, 19, GOLD if clipped[i] and (not still) else SOFT, 'r' if still else 'm', 'rm')
-    label(d, rt + rw, 126, f'Frame {i:04d}    /    {i / 60:05.2f} s', 19, SOFT, 'm', 'rm')
+    label(d, rt + rw, 126, f'{capture_ms(i):6.1f} ms capture   /   {i / PLAYBACK_FPS:05.2f} s playback', 19, SOFT, 'm', 'rm')
     u = xx(i)
     if still:
         return scene
@@ -135,13 +141,13 @@ def panel(i, im, stabilized, still=False):
     return scene
 
 def sample(i):
-    raw = sp.check_output(['ffmpeg', '-loglevel', 'error', '-ss', f'{i / 60:.7f}', '-i', source, '-frames:v', '1', '-vf', 'extractplanes=y', '-f', 'rawvideo', '-pix_fmt', 'gray', 'pipe:1'])
+    raw = sp.check_output(['ffmpeg', '-loglevel', 'error', '-ss', f'{i / PLAYBACK_FPS:.7f}', '-i', source, '-frames:v', '1', '-vf', 'extractplanes=y', '-f', 'rawvideo', '-pix_fmt', 'gray', 'pipe:1'])
     a = np.frombuffer(raw, np.uint8).reshape(1024, 1280)
     return (Image.fromarray(a).point(levels.tolist()), crop_frame(i, a))
 
 
 if __name__ == '__main__':
-    title = 'Bird flight | Chronos 1.4 | Body track and six wingbeat cycles'
+    title = 'Bird flight | Chronos 1.4 | 1069 fps | Body track and six wingbeat cycles'
     with encoder(dest / 'Flight-analysis.mp4', (tw, th), title) as stream:
         for i, a in enumerate(frames()):
             im = Image.fromarray(a).point(levels.tolist())

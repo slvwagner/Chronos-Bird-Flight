@@ -6,12 +6,13 @@ import subprocess as sp
 
 import numpy as np
 
+from timing import WIDTH, HEIGHT
+
 
 source = os.environ["FLIGHT_SOURCE"]
 dest = Path(os.environ["FLIGHT_OUTPUT"])
 dest.mkdir(parents=True, exist_ok=True)
 FRAME_COUNT = 2559
-WIDTH, HEIGHT = 1280, 1024
 
 
 def frames():

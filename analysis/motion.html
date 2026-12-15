@@ -61,11 +61,10 @@ video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
 </style></head>
 <body><main>
 <header>
-<div><div class="kicker">CHRONOS 1.4 &nbsp; / &nbsp; 2,559 FRAMES &nbsp; / &nbsp; 05</div><h1>Head-stabilized flight</h1></div>
+<div><div class="kicker">CHRONOS 1.4 &nbsp; / &nbsp; <span id="capture"></span> &nbsp; / &nbsp; 2,559 FRAMES &nbsp; / &nbsp; 05</div><h1>Head-stabilized flight</h1></div>
 <div class="settings">
 <label>Size reference<select id="species"><option value="crow">Rabenkrähe · 44–51 cm</option><option value="rook">Saatkrähe · 41–49 cm</option><option value="own">Custom length</option></select></label>
 <label>Length (cm)<input id="length" type="number" min="1" max="200" step="0.5" value="47.5"></label>
-<label>Capture rate<select id="fps"><option value="1000">1,000 fps</option><option value="1069">1,069 fps</option></select></label>
 </div></header>
 <section class="stats">
 <div><small>Mean frequency · six cycles</small><b id="frequency"></b></div>
@@ -138,7 +137,7 @@ video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
 <p><b class="info">Tail.</b> The yellow bracket measures the vertical silhouette 21–27 pixels forward of the tail tip, smoothed with a 21-frame median. The green line follows the local tail axis. Tilt is measured against the dashed bill–tail reference. I withheld tilt when the profile was too thin, the bird was clipped, or the reference was unreliable. The first two dips coincide with downstrokes. The wings overlap more as the tail narrows. A change in viewing angle or feather position could explain that pattern. This single view cannot establish steering force or direction.</p>
 <p><b class="info">Position.</b> The tracked point is the estimated head center. The image center is (640, 512) in the original 1280 × 1024 pixels. Raw coordinates increase right and down from the upper left. Offsets increase right and up from the center. The distance is the straight-line offset from that center. Camera motion contributes to every position. The centimetre scale assumes a fixed plane at the bird’s distance from the camera.</p>
 <p><b class="info">Wings.</b> The upper and lower traces show the silhouette relative to the head. A stroke spans one vertical extreme to the next. Its average projected speed is that distance divided by the elapsed time. Wing traces use Gaussian smoothing (σ = 6 frames). The frequency covers six cycles in 2,045 frame intervals. For comparison, the timing markers are the same as in the earlier study. Only the first three cycles have uninterrupted head and wing coverage.</p>
-<p>The scale comes from the first two nearly side-on cycles. Perspective, the carried object and unknown body size add uncertainty. The assumed lengths are the midpoints of the ranges published for the <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/rabenkraehe/">Rabenkrähe</a> and <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/saatkraehe/">Saatkrähe</a> by the Swiss Ornithological Institute. The recording rate was reported as 1,000 fps. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">Chronos 1.4</a> supports 1,069 fps at this resolution. Playback is 60 fps.</p>
+<p>The scale comes from the first two nearly side-on cycles. Perspective, the carried object and unknown body size add uncertainty. The assumed lengths are the midpoints of the ranges published for the <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/rabenkraehe/">Rabenkrähe</a> and <a href="https://www.vogelwarte.ch/de/voegel-der-schweiz/saatkraehe/">Saatkrähe</a> by the Swiss Ornithological Institute. The <a href="https://www.krontech.ca/product/chronos-1-4-high-speed-camera/">Chronos 1.4</a> recorded this clip at 1,069 fps and 1280 × 1024. Playback is 60 fps.</p>
 </details></main>
 <script type="application/json" id="measurements">@@DATA@@</script>
 <script>
