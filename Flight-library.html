@@ -24,9 +24,19 @@ aside{border-left:1px solid var(--line);padding-left:23px}aside p{font-size:15px
 details{margin-top:19px;border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:600}
 @media(max-width:960px){#display,.files{grid-template-columns:1fr}aside{border:0;padding:0}main{padding:18px 4% 38px}nav{gap:6px}nav button{padding:6px 9px;font-size:13px}.files{gap:12px}.tools{flex-wrap:wrap}.event{padding:10px 0}video{max-height:none}}
 #position{flex:1;min-width:130px;accent-color:var(--mint);cursor:pointer}#play{min-width:67px;color:#10232f;background:var(--mint);font-weight:650}#readout{min-width:98px}video{cursor:pointer}#film:focus-visible{outline:2px solid var(--mint)}@media(max-width:720px){#position{order:-1;flex-basis:100%}.tools button{padding:6px}.tools .wrap{gap:4px}}
+header .creation{margin:3px 0 0;border:0;padding:0;max-width:56ch}
+header .creation summary{color:var(--dim);font-size:14px;font-weight:400;cursor:pointer}
+header .creation summary::marker,header .creation time{color:var(--mint)}
+header .creation summary:hover{color:#fff}
+header .creation time{white-space:nowrap;font-weight:600}
+header .creation p{font-size:14px;color:var(--dim);margin:7px 0 0}
 </style></head>
 <body><main>
-<header><div><div class="label">CHRONOS 1.4 &nbsp; / &nbsp; 1280 × 1024 &nbsp; / &nbsp; 1,069 FPS &nbsp; / &nbsp; 09 OCT 2019</div><h1>Bird flight studies</h1></div><div class="wrap"><a href="Wing-motion.html">Head-stabilized viewer</a> &nbsp; <a href="#files">All files</a></div></header>
+<header><div><div class="label">CHRONOS 1.4 &nbsp; / &nbsp; 1280 × 1024 &nbsp; / &nbsp; 1,069 FPS &nbsp; / &nbsp; 09 OCT 2019</div><h1>Bird flight studies</h1>
+<details class="creation">
+<summary>Created with Codex · About <time datetime="PT1H32M">1 h 32 min</time> elapsed, including pauses</summary>
+<p>File timestamps show that the first interactive plot was ready about 16 minutes after frame extraction began. The total runs from that same start to the head-stabilized viewer at 1,069 fps. It includes rendering, revisions and pauses between requests.</p>
+</details></div><div class="wrap"><a href="Wing-motion.html">Head-stabilized viewer</a> &nbsp; <a href="#files">All files</a></div></header>
 <nav aria-label="Choose a view of the same frame">
 <a style="font-size:15px;padding:9px 6px" id="combined" href="Wing-motion.html#frame=207">05 &nbsp; Head-relative plots ↗</a>
 <button data-index="4" aria-pressed="true">05 &nbsp; Head lock</button>

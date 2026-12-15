@@ -58,10 +58,20 @@ video{position:absolute;width:1px;height:1px;pointer-events:none;opacity:0}
  .row{gap:4px}.legend{font-size:12px}.kicker{font-size:11px}#stamp{font-size:11px}#units button{font-size:12px;padding:3px 6px}.chips{gap:6px}.labels{gap:5px}
 }
 @media(max-width:520px){#clock{display:none}#species{width:150px}select,input[type=number]{padding:4px}label{font-size:12px}.stats small{font-size:12px}.stats b{font-size:19px}.chips button{font-size:12px}}
+header .creation{margin:3px 0 0;border:0;padding:0;max-width:56ch}
+header .creation summary{color:var(--dim);font-size:14px;font-weight:400;cursor:pointer}
+header .creation summary::marker,header .creation time{color:var(--mint)}
+header .creation summary:hover{color:#fff}
+header .creation time{white-space:nowrap;font-weight:600}
+header .creation p{font-size:14px;color:var(--dim);margin:7px 0 0}
 </style></head>
 <body><main>
 <header>
-<div><div class="kicker">CHRONOS 1.4 &nbsp; / &nbsp; <span id="capture"></span> &nbsp; / &nbsp; 2,559 FRAMES &nbsp; / &nbsp; 05</div><h1>Head-stabilized flight</h1></div>
+<div><div class="kicker">CHRONOS 1.4 &nbsp; / &nbsp; <span id="capture"></span> &nbsp; / &nbsp; 2,559 FRAMES &nbsp; / &nbsp; 05</div><h1>Head-stabilized flight</h1>
+<details class="creation">
+<summary>Created with Codex · About <time datetime="PT1H32M">1 h 32 min</time> elapsed, including pauses</summary>
+<p>File timestamps show that the first interactive plot was ready about 16 minutes after frame extraction began. The total runs from that same start to the head-stabilized viewer at 1,069 fps. It includes rendering, revisions and pauses between requests.</p>
+</details></div>
 <div class="settings">
 <label>Size reference<select id="species"><option value="crow">Rabenkrähe · 44–51 cm</option><option value="rook">Saatkrähe · 41–49 cm</option><option value="own">Custom length</option></select></label>
 <label>Length (cm)<input id="length" type="number" min="1" max="200" step="0.5" value="47.5"></label>
